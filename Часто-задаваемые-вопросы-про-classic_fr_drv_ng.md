@@ -1,0 +1,121 @@
+- [Как установить связь с ФР](#Connect)
+- [Как разорвать связь с ФР](#Disconnect)
+- [Как получить описание ошибки, которую вернул ФР](#Error)
+- [Как узнать состояние ФР](#Mode)
+- [Как напечатать чек продажи](#Sale)
+- [Как напечатать отчет с гашением](#Report)
+- [Как сделать внесение/выплату на ФР](#Income)
+
+### <a name="Connect">Как установить связь с ФР</a>
+ Связь с ФР устанавливается методом [Connect](connect)  
+Предварительно нужно заполнить свойства, отвечающие за параметры связи по TCP или COM-порту.  
+[Пример](Пример.Как-установить-связь)
+### <a name="Disconnect">Как разорвать связь с ФР</a>
+Связь с ФР разрывается методом [Disconnect](disconnect).  
+```C++
+classic_interface ci;
+int ret = ci.Disconnect();
+if (ci.Get_Connected() == false)
+    cout << "Связь с ФР разорвана";
+```
+### <a name="Error">Как получить описание ошибки, которую вернул ФР</a>
+Код ошибки возвращается вызванным методом, а также его содержит свойство [ResultCode](ResultCode).  
+Описании ошибки, произошедшей в последнем вызванном методе, содержит свойство [ResultCodeDescription](ResultCodeDescription).
+```C++
+classic_interface ci;
+int ret = ci.Beep();
+if (ret != 0){
+    std::string errDesc = ci.Get_ResultCodeDescription();
+    cout << "Ошибка:" << ret << ":" << errDesc;
+}
+```
+### <a name="Mode">Как узнать состояние ФР</a>
+Короткий и полный запросы состояния можно узнать с помощью методов [GetShortECRStatus](GetShortECRStatus) и [GetECRStatus](GetECRStatus) соответственно, предварительно заполнив свойство [Password](Password) (пароль оператора).  
+```C++
+classic_interface ci;
+ci.Set_Password(1);
+int ret = ci.GetECRStatus();
+if (ret == 0){
+    int mode = ci.Get_ECRMode();
+    cout << "Режим:" << mode;
+}
+```
+### <a name="Sale">Как напечатать чек продажи</a>  
+Если этот чек продажи - первый в смене, то нужно предварительно открыть смену методом [OpenSession](OpenSession).
+```C++
+classic_interface ci;
+ci.Set_Password(1);
+int ret = ci.GetECRStatus();
+if (ret != 0){
+    cout << "Ошибка " << ret;
+    return;
+}
+int mode = ci.Get_ECRMode();
+if (mode == 4)
+    ret = ci.OpenSession();
+```
+Для того, чтобы напечатать чек продажи в открытой смене, нужно использовать методы [Sale](Sale) и [CloseCheck](CloseCheck), заполнив используемые ими свойства.
+```C++
+classic_interface ci;
+ci.Set_Password(1);
+ci.Set_Quantity(1); //задаем количество товара в единицах или кг
+ci.Set_Price(3000); //задаем цену в копейках
+ci.Set_Tax1(0); //задаем налоги
+ci.Set_Tax2(0);
+ci.Set_Tax3(0);
+ci.Set_Tax4(0);
+ci.Set_StringForPrinting("Булка"); //задаем название товара
+int ret = ci.Sale();
+if (ret != 0){
+    cout << "Ошибка продажи" << ret;
+    return;
+}
+ci.Set_Summ1(20000); //задаем сумму наличных
+ci.Set_StringForPrinting("строка закрытия"); //задаем необязательную строку
+ret = ci.CloseCheck();
+if (ret != 0){
+    cout << "Ошибка закрытия чека" << ret;
+    return;
+}
+ci.WaitForPrinting(); //дожидаемся окончания печати чека
+```
+Для того, чтобы на следующую поданную команду ФР не выдавал ошибку 80 "Идет печать результатов выполнения предыдущей команды", необходимо дождаться окончания печати документа с помощью метода [WaitForPrinting](WaitForPrinting)
+### <a name="Report">Как напечатать отчет с гашением</a>
+Метод [PrintReportWithCleaning](PrintReportWithCleaning) снимает Z-отчет. Предварительно необходимо заполнить пароль системного администратора в свойстве [SysAdminPassword](SysAdminPassword).
+```C++
+classic_interface ci;
+ci.Set_SysAdminPassword(30);
+int ret = ci.PrintReportWithCleaning();
+if (ret != 0){
+    cout << "Ошибка снятия отчета с гашением" << ret;
+    return;
+}
+ci.WaitForPrinting(); //дожидаемся окончания печати отчета
+```
+### <a name="Income">Как сделать внесение/выплату на ФР</a>
+Внесение и выплата денежных сумм в ФР делаются методами [CashIncome](CashIncome) и [CashOutcome](CashOutcome) соответственно.  
+Предварительно нужно заполнить сумму внесения/выплаты (свойство [Summ1](Summ1)) и пароль оператора (свойство [Password](Password)).  
+Внесение:
+```C++
+classic_interface ci;
+ci.Set_Password(1);
+ci.Set_Summ1(10000);
+int ret = ci.CashIncome();
+if (ret != 0){
+    cout << "Ошибка внесения" << ret;
+    return;
+}
+ret = ci.WaitForPrinting();
+```
+Выплата:
+```C++
+classic_interface ci;
+ci.Set_Password(1);
+ci.Set_Summ1(9999);
+int ret = ci.CashOutcome();
+if (ret != 0){
+    cout << "Ошибка выплаты" << ret;
+    return;
+}
+ret = ci.WaitForPrinting();
+```
