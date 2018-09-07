@@ -5,6 +5,9 @@
 - [Как напечатать чек продажи](#Sale)
 - [Как напечатать отчет с гашением](#Report)
 - [Как сделать внесение/выплату на ФР](#Income)
+- [В каком случае необходимо дожидаться окончания печати](#WaitForPrint)
+- [Печать текстовых строк до, после и внутри чека](#PrintString)
+- [Как поменять значения в таблицах ФР](#EditTable)
 
 ### <a name="Connect">Как установить связь с ФР</a>
  Связь с ФР устанавливается методом [Connect](connect)  
@@ -79,7 +82,6 @@ if (ret != 0){
 }
 ci.WaitForPrinting(); //дожидаемся окончания печати чека
 ```
-Для того, чтобы на следующую поданную команду ФР не выдавал ошибку 80 "Идет печать результатов выполнения предыдущей команды", необходимо дождаться окончания печати документа с помощью метода [WaitForPrinting](WaitForPrinting)
 ### <a name="Report">Как напечатать отчет с гашением</a>
 Метод [PrintReportWithCleaning](PrintReportWithCleaning) снимает Z-отчет. Предварительно необходимо заполнить пароль системного администратора в свойстве [SysAdminPassword](SysAdminPassword).
 ```C++
@@ -119,3 +121,18 @@ if (ret != 0){
 }
 ret = ci.WaitForPrinting();
 ```
+### <a name="WaitForPrint">В каком случае необходимо дожидаться окончания печати</a>
+При выполнении ряда команд, ФР на некоторое время занят печатью.  
+И если в этот момент ФР дать новую команду, то он вернет ошибку 80 "Идет печать результатов выполнения предыдущей команды".  
+Для того, чтобы этого не произошло, необходимо дождаться окончания печати документа с помощью метода [WaitForPrinting](WaitForPrinting).  
+Это необходимо делать после команд закрытия чека [CloseCheck](CloseCheck), [CloseCheckEx](CloseCheck), [FnCloseCheckEx](FnCloseCheckEx), после печати отчетов [PrintReportWithCleaning](PrintReportWithCleaning), [PrintReportWithoutCleaning](PrintReportWithoutCleaning), операций внесения/выплаты [CashIncome](CashIncome), [CashOutcome](CashOutcome).
+  
+Для команд открытия смены [OpenSession](OpenSession), открытия чека [OpenCheck](OpenSession), продажи [Sale](Sale) или [FnOperation](FnOperation), печати строки [PrintString](PrintString)/[PrintWideString](PrintWideString)/[PrintStringWithFont](PrintStringWithFont) и др., подавать команду [WaitForPrinting](WaitForPrinting) не нужно. После вызова OpenCheck касса все печатающие команды складывает в буфер, и печать начинается только после вызова CloseCheck.
+
+### <a name="PrintString">Печать текстовых строк до, после и внутри чека</a>
+По умолчанию перед чеком печатается так называемое "клише", внутри чека печатается по строке перед каждой операцией и перед закрытием чека, а после чека печатается т.н. рекламный текст.  
+Текст клише и рекламного текста задается в Таблице4 (первые три поля для рекламного текста, 4-14 - для клише). Настройки их печати задаются в Таблице1 (см. [Редактирование таблиц](#EditTable)).  
+  
+Текст строки перед операцией и перед закрытием чека задается с помощью свойства [StringForPrinting](StringForPrinting). Если это значение пустое, то строка в чеке отсутствует.  
+  
+Если возникает необходимость напечатать дополнительные строки внутри чека или после него, то нужно применять методы печати строки [PrintString](PrintString)/[PrintWideString](PrintWideString)/[PrintStringWithFont](PrintStringWithFont).
