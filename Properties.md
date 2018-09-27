@@ -298,7 +298,7 @@
 
 Используется методами:[PrintBarCode](Methods#group___base_methods_1gae0cf3dbe4168e844d0a146545021ba81)
 
-#### `[`TBarcodeAlignment'](#classclassic__interface_1aea44d022b388983319024d29f2b5db21)'BarcodeAlignment<a name="group___properties_1gaa856db022cefb02162c91ba32804fe63"></a> 
+#### [TBarcodeAlignment](#classclassic__interface_1aea44d022b388983319024d29f2b5db21) BarcodeAlignment<a name="group___properties_1gaa856db022cefb02162c91ba32804fe63"></a> 
 
 Выравнивание штрих-кода
 
@@ -316,7 +316,7 @@
 
 Методы доступа:[Get_BarcodeDataLength](#group___properties_1gade2d8050d415653b931210107b9fcbd4), [Set_BarcodeDataLength](#group___unimplemented_1gaa642aac54f8e5c80fbb3df0a426c5986)
 
-####  std::string BarcodeHex<a name="group___properties_1gad263ba2d96725b0dfee632ae47022fb8) 
+####  std::string BarcodeHex<a name="group___properties_1gad263ba2d96725b0dfee632ae47022fb8"></a> 
 
 Строка с двоичными данными штрих-кода
 
@@ -368,7 +368,7 @@
 
 Методы доступа:[Get_BarcodeParameter4](#group___properties_1gaddea6c45388afdfe4a1216a96a1ceb1d), [Set_BarcodeParameter4](#group___properties_1gabbf5fe540a2f0929723267c2fce84c86)
 
-####  int BarcodeParameter5<a name="group___properties_1ga273087d96bff363719e6553794b81b52) 
+####  int BarcodeParameter5<a name="group___properties_1ga273087d96bff363719e6553794b81b52"></a> 
 
 Параметр штрих-кода 5.
 
