@@ -163,17 +163,16 @@
 Метод может вызываться в любом режиме. Не меняет режима ККМ.
 
 Используемые свойства:
-
-* [Password](#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
+* [[Password|Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1]] - пароль оператора.
 
 Модифицируемые свойства:
 
-* [OperatorNumber](#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован.
+* [OperatorNumber](wiki/Properties#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован.
 
 #### Returns
 Код ошибки
 
-#### `public int `[`Buy`](#group___base_methods_1ga52404824a9fcd8b525b5ebeb64101310)`()` <a name="group___base_methods_1ga52404824a9fcd8b525b5ebeb64101310}
+#### `public int `[`Buy`](#group___base_methods_1ga52404824a9fcd8b525b5ebeb64101310)`()` <a name="group___base_methods_1ga52404824a9fcd8b525b5ebeb64101310"></a>
 
 Покупка.
 
