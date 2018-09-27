@@ -167,7 +167,7 @@
 
 Модифицируемые свойства:
 
-* [OperatorNumber](wiki/Properties#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован.
+* [OperatorNumber](Properties#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован.
 
 #### Returns
 Код ошибки
