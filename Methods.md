@@ -183,27 +183,27 @@
 
 Используемые свойства:
 
-* [Password](PropertiesProperties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора,
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора,
 
-* [Quantity](PropertiesProperties#group___properties_1gae814bb9f78a2fe4e9add2ddbec374975) - количество товара,
+* [Quantity](Properties#group___properties_1gae814bb9f78a2fe4e9add2ddbec374975) - количество товара,
 
-* [Price](PropertiesProperties#group___properties_1gac626984dc492a9261fe787c046582a29) - цена за единицу товара,
+* [Price](Properties#group___properties_1gac626984dc492a9261fe787c046582a29) - цена за единицу товара,
 
-* [Department](PropertiesProperties#group___properties_1ga25e8f3455a02458e60cbd624000c751b) - номер отдела (секции),
+* [Department](Properties#group___properties_1ga25e8f3455a02458e60cbd624000c751b) - номер отдела (секции),
 
-* [Tax1](PropertiesProperties#group___properties_1ga3b9ea82ac2519a8e9d835df83ec7a5b1) - 1-ый номер налоговой группы,
+* [Tax1](Properties#group___properties_1ga3b9ea82ac2519a8e9d835df83ec7a5b1) - 1-ый номер налоговой группы,
 
-* [Tax2](PropertiesProperties#group___properties_1gab3463493b1f908451766ff50536680c2) - 2-ой номер налоговой группы,
+* [Tax2](Properties#group___properties_1gab3463493b1f908451766ff50536680c2) - 2-ой номер налоговой группы,
 
-* [Tax3](PropertiesProperties#group___properties_1ga27a6a3f63052954ba8bf8743bd6e1fea) - 3-ий номер налоговой группы,
+* [Tax3](Properties#group___properties_1ga27a6a3f63052954ba8bf8743bd6e1fea) - 3-ий номер налоговой группы,
 
-* [Tax4](PropertiesProperties#group___properties_1ga12902f137b37325f78b19a17f9b5b1a8) - 4-ый номер налоговой группы,
+* [Tax4](Properties#group___properties_1ga12902f137b37325f78b19a17f9b5b1a8) - 4-ый номер налоговой группы,
 
-* [StringForPrinting](PropertiesProperties#group___properties_1ga6464258ce5e87133cb41f79db27213b5) - строка символов для печати на чеке в строке, идущей перед строкой, содержащей цену(сумму) и/или количество.
+* [StringForPrinting](Properties#group___properties_1ga6464258ce5e87133cb41f79db27213b5) - строка символов для печати на чеке в строке, идущей перед строкой, содержащей цену(сумму) и/или количество.
 
 Модифицируемые свойства:
 
-* [OperatorNumber](PropertiesProperties#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован.
+* [OperatorNumber](Properties#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован.
 
 #### Returns
 Код ошибки
@@ -220,11 +220,11 @@
 
 Используемые свойства:
 
-* [Password](PropertiesProperties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
 
 Модифицируемые свойства:
 
-* [OperatorNumber](PropertiesProperties#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован.
+* [OperatorNumber](Properties#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован.
 
 #### Returns
 Код ошибки
@@ -239,15 +239,15 @@
 
 Используемые свойства:
 
-* [Password](PropertiesProperties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора,
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора,
 
-* [Summ1](PropertiesProperties#group___properties_1ga3b78ea2fbea5d412d5a1b8e1c64f1d29) - вносимая сумма.
+* [Summ1](Properties#group___properties_1ga3b78ea2fbea5d412d5a1b8e1c64f1d29) - вносимая сумма.
 
 Модифицируемые свойства:
 
-* [OperatorNumber](PropertiesProperties#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован
+* [OperatorNumber](Properties#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован
 
-* [OpenDocumentNumber](PropertiesProperties#group___properties_1ga082b090db914cc21878bc6b4fa5f429a) - cквозной номер последнего документа ККМ
+* [OpenDocumentNumber](Properties#group___properties_1ga082b090db914cc21878bc6b4fa5f429a) - cквозной номер последнего документа ККМ
 
 #### Returns
 Код ошибки
@@ -262,15 +262,15 @@
 
 Используемые свойства:
 
-* [Password](PropertiesProperties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора,
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора,
 
-* [Summ1](PropertiesProperties#group___properties_1ga3b78ea2fbea5d412d5a1b8e1c64f1d29) - вносимая сумма.
+* [Summ1](Properties#group___properties_1ga3b78ea2fbea5d412d5a1b8e1c64f1d29) - вносимая сумма.
 
 Модифицируемые свойства:
 
-* [OperatorNumber](PropertiesProperties#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован
+* [OperatorNumber](Properties#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован
 
-* [OpenDocumentNumber](PropertiesProperties#group___properties_1ga082b090db914cc21878bc6b4fa5f429a) - cквозной номер последнего документа ККМ.
+* [OpenDocumentNumber](Properties#group___properties_1ga082b090db914cc21878bc6b4fa5f429a) - cквозной номер последнего документа ККМ.
 
 #### Returns
 Код ошибки
@@ -285,23 +285,23 @@
 
 Используемые свойства:
 
-* [Password](PropertiesProperties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора,
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора,
 
-* [Summ1](PropertiesProperties#group___properties_1ga3b78ea2fbea5d412d5a1b8e1c64f1d29) - денежная сумма, на которую регистрируется надбавка,
+* [Summ1](Properties#group___properties_1ga3b78ea2fbea5d412d5a1b8e1c64f1d29) - денежная сумма, на которую регистрируется надбавка,
 
-* [Tax1](PropertiesProperties#group___properties_1ga3b9ea82ac2519a8e9d835df83ec7a5b1) - 1-ый номер налоговой группы,
+* [Tax1](Properties#group___properties_1ga3b9ea82ac2519a8e9d835df83ec7a5b1) - 1-ый номер налоговой группы,
 
-* [Tax2](PropertiesProperties#group___properties_1gab3463493b1f908451766ff50536680c2) - 2-ой номер налоговой группы,
+* [Tax2](Properties#group___properties_1gab3463493b1f908451766ff50536680c2) - 2-ой номер налоговой группы,
 
-* [Tax3](PropertiesProperties#group___properties_1ga27a6a3f63052954ba8bf8743bd6e1fea) - 3-ий номер налоговой группы,
+* [Tax3](Properties#group___properties_1ga27a6a3f63052954ba8bf8743bd6e1fea) - 3-ий номер налоговой группы,
 
-* [Tax4](PropertiesProperties#group___properties_1ga12902f137b37325f78b19a17f9b5b1a8) - 4-ый номер налоговой группы,
+* [Tax4](Properties#group___properties_1ga12902f137b37325f78b19a17f9b5b1a8) - 4-ый номер налоговой группы,
 
-* [StringForPrinting](PropertiesProperties#group___properties_1ga6464258ce5e87133cb41f79db27213b5) - Строка символов для печати на чеке в строке, идущей перед строкой, содержащей цену(сумму) и/или количество.
+* [StringForPrinting](Properties#group___properties_1ga6464258ce5e87133cb41f79db27213b5) - Строка символов для печати на чеке в строке, идущей перед строкой, содержащей цену(сумму) и/или количество.
 
 Модифицируемые свойства:
 
-* [OperatorNumber](PropertiesProperties#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован.
+* [OperatorNumber](Properties#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован.
 
 #### Returns
 Код ошибки
@@ -316,13 +316,13 @@
 
 Используемые свойства:
 
-* [Password](PropertiesProperties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
 
 Модифицируемые свойства:
 
-* [OperatorNumber](PropertiesProperties#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован,
+* [OperatorNumber](Properties#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован,
 
-* [Summ1](PropertiesProperties#group___properties_1ga3b78ea2fbea5d412d5a1b8e1c64f1d29) - подытог текущего чека. 
+* [Summ1](Properties#group___properties_1ga3b78ea2fbea5d412d5a1b8e1c64f1d29) - подытог текущего чека. 
 
 #### Returns
 Код ошибки
@@ -333,7 +333,7 @@
 
 Очистить код ошибки
 
-Устанавливает значения свойств [ResultCode](PropertiesProperties#group___properties_1gaa80cbc9da382cd9be76d05f400556cf5) и [ResultCodeDescription](PropertiesProperties#group___properties_1ga21bb38376b6409821ac21acdc1e7a311) в 0 и "Ошибок нет"
+Устанавливает значения свойств [ResultCode](Properties#group___properties_1gaa80cbc9da382cd9be76d05f400556cf5) и [ResultCodeDescription](Properties#group___properties_1ga21bb38376b6409821ac21acdc1e7a311) в 0 и "Ошибок нет"
 
 #### Returns
 Код ошибки
@@ -348,31 +348,31 @@
 
 Используемые свойства:
 
-* [Password](PropertiesProperties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора,
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора,
 
-* [Summ1](PropertiesProperties#group___properties_1ga3b78ea2fbea5d412d5a1b8e1c64f1d29) - сумма наличных клиента,
+* [Summ1](Properties#group___properties_1ga3b78ea2fbea5d412d5a1b8e1c64f1d29) - сумма наличных клиента,
 
-* [Summ2](PropertiesProperties#group___properties_1gae72561e31be15f48c238c6d405237446) - сумма клиента типа оплаты 2,
+* [Summ2](Properties#group___properties_1gae72561e31be15f48c238c6d405237446) - сумма клиента типа оплаты 2,
 
-* [Summ3](PropertiesProperties#group___properties_1ga6aa74e872033dd4becbfb8a7eb10fec8) - сумма клиента типа оплаты 3,
+* [Summ3](Properties#group___properties_1ga6aa74e872033dd4becbfb8a7eb10fec8) - сумма клиента типа оплаты 3,
 
-* [Summ4](PropertiesProperties#group___properties_1ga1427c65b8ab695dc9acfe81b6ad29a7c) - сумма клиента типа оплаты 4,
+* [Summ4](Properties#group___properties_1ga1427c65b8ab695dc9acfe81b6ad29a7c) - сумма клиента типа оплаты 4,
 
-* [DiscountOnCheck](PropertiesProperties#group___properties_1ga72dd817a0379223b6386aab0a6f31154) - Скидка на чек,
+* [DiscountOnCheck](Properties#group___properties_1ga72dd817a0379223b6386aab0a6f31154) - Скидка на чек,
 
-* [Tax1](PropertiesProperties#group___properties_1ga3b9ea82ac2519a8e9d835df83ec7a5b1) - 1-ый номер налоговой группы,
+* [Tax1](Properties#group___properties_1ga3b9ea82ac2519a8e9d835df83ec7a5b1) - 1-ый номер налоговой группы,
 
-* [Tax2](PropertiesProperties#group___properties_1gab3463493b1f908451766ff50536680c2) - 2-ой номер налоговой группы,
+* [Tax2](Properties#group___properties_1gab3463493b1f908451766ff50536680c2) - 2-ой номер налоговой группы,
 
-* [Tax3](PropertiesProperties#group___properties_1ga27a6a3f63052954ba8bf8743bd6e1fea) - 3-ий номер налоговой группы,
+* [Tax3](Properties#group___properties_1ga27a6a3f63052954ba8bf8743bd6e1fea) - 3-ий номер налоговой группы,
 
-* [Tax4](PropertiesProperties#group___properties_1ga12902f137b37325f78b19a17f9b5b1a8) - 4-ый номер налоговой группы,
+* [Tax4](Properties#group___properties_1ga12902f137b37325f78b19a17f9b5b1a8) - 4-ый номер налоговой группы,
 
-* [StringForPrinting](PropertiesProperties#group___properties_1ga6464258ce5e87133cb41f79db27213b5) - Строка символов для печати на чеке в строке, идущей перед строкой, содержащей сумму.
+* [StringForPrinting](Properties#group___properties_1ga6464258ce5e87133cb41f79db27213b5) - Строка символов для печати на чеке в строке, идущей перед строкой, содержащей сумму.
 
 Модифицируемые свойства:
 
-* [OperatorNumber](PropertiesProperties#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован,
+* [OperatorNumber](Properties#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован,
 
 * [Change](Properties#group___properties_1ga26a131727825b870ea7565e8c4b7c202) - сдача.
 
