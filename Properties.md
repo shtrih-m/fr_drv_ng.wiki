@@ -41,7 +41,7 @@
 `std::string `[`ComputerName`](#group___properties_1ga6046eaa296c09da436f6dd209e379779) | Имя компьютера
 `bool `[`Connected`](#group___properties_1gae1ffa191751e6b146f8577a181c90db6) | Прочитать/Установить состояние соединения
 `int `[`ConnectionTimeout`](#group___properties_1ga6d5e4cd604542e3919fbb72c5d5d12b7) | Таймаут подключения.
-``[`TConnectionType`](#classclassic__interface_1afb1ceaa017836b6d4e0afaabc7c4e231)` `[`ConnectionType`](#group___properties_1ga8fcf59a045332990a484287abcfc0ce2) | Тип подключения к устройству
+[`TConnectionType`](#classclassic__interface_1afb1ceaa017836b6d4e0afaabc7c4e231) [`ConnectionType`](#group___properties_1ga8fcf59a045332990a484287abcfc0ce2) | Тип подключения к устройству
 `std::string `[`ConnectionURI`](#group___properties_1ga3dedb31f84703128282da2dea9b5debb) | URI для соединения с ККТ
 `int64_t `[`ContentsOfCashRegister`](#group___properties_1ga4bf37ba40391ce0f28b91e1f7cc98e2b) | Содержимое денежного регистра
 `int `[`ContentsOfOperationRegister`](#group___properties_1ga170b83665f39454e55b293a67dd286bf) | Содержимое операционного регистра
@@ -628,7 +628,7 @@ HEX строка, при передаче преобразуется в двои
 
 Методы доступа:[Get_ConnectionTimeout](#group___properties_1ga1f17de66276f841ab5f8bf240a92b1d7), [Set_ConnectionTimeout](#group___properties_1ga023a2b11eda81b3f2daa6a80a1ab7d51)
 
-#### ``[`TConnectionType'](#classclassic__interface_1afb1ceaa017836b6d4e0afaabc7c4e231)` ConnectionType<a name="group___properties_1ga8fcf59a045332990a484287abcfc0ce2"></a> 
+#### [TConnectionType](#classclassic__interface_1afb1ceaa017836b6d4e0afaabc7c4e231) ConnectionType<a name="group___properties_1ga8fcf59a045332990a484287abcfc0ce2"></a> 
 
 Тип подключения к устройству
 
@@ -645,6 +645,7 @@ URI для соединения с ККТ
 Параметры соединения передаются после путя в схеме после символа '?' в виде key=value. Разделяются '&'
 
 Общие параметры: 
+
 параметр  |описание  |возможные значения
 --------- | --------- | ---------
 protocol  |тип протокола  |v1 - стандартный протокол ФР, v2 - альтернативный протокол.  |v1
@@ -652,6 +653,7 @@ timeout  |таймаут соединения/исполнения команд�
 byte_timeout  |таймаут приёма байта по протоколу в миллисекундах  |число  |500
 
 Поддерживаемые схемы: 
+
 схема  |описание  |путь  |спец. пар
 --------- | --------- | --------- | ---------
 tcp  |tcp сокет  |ip:[port] по умолчанию порт 7778  |
@@ -780,7 +782,7 @@ EmailПользователя
 
 для моделей, поддерживаемых отложенную печать
 
-Используется методами:[PrintString](Methods#group___base_methods_1ga0d640642449312dabb64a9387d69b062), [PrintStringWithFont](Methods#group___base_methods_1gac5e40ec05a7e39f02513805a6f7ca0e6), #PrintWideS
+Используется методами:[PrintString](Methods#group___base_methods_1ga0d640642449312dabb64a9387d69b062), [PrintStringWithFont](Methods#group___base_methods_1gac5e40ec05a7e39f02513805a6f7ca0e6), [PrintWideString](Methods#group___base_methods_1ga725eaca6dddeb76eb900288ddde19cb4)
 
 Методы доступа:[Get_DelayedPrint](#group___properties_1gab8b2ed781ac640e8df5a37a121aa2d14), [Set_DelayedPrint](#group___properties_1ga26ecb021e3522cbce290ca9e13f0c9a9)
 
@@ -1195,7 +1197,7 @@ FALSE – ЭКЛЗ нет, TRUE – ЭКЛЗ есть.
 
 Методы доступа:[Get_FileName](#group___properties_1ga281d9f18150ae328d4deafde85b59271), [Set_FileName](#group___properties_1ga599c25d0cee4c42e41b97cdd01b00579)
 
-#### `[`TFinishDocumentMode'](#classclassic__interface_1aa52a121fdefdf3090ece9c6c5c5813c2)` FinishDocumentMode<a name="group___properties_1ga01a900ae13f1fdd3c6ad2d5c9f594e9a"></a> 
+#### [TFinishDocumentMode](#classclassic__interface_1aa52a121fdefdf3090ece9c6c5c5813c2) FinishDocumentMode<a name="group___properties_1ga01a900ae13f1fdd3c6ad2d5c9f594e9a"></a> 
 
 Режим завершения документа
 
