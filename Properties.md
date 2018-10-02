@@ -1,10 +1,4 @@
-# Summary
-
- Members                        | Descriptions                                
---------------------------------|---------------------------------------------
-`class `[`classic_interface`](#classclassic__interface) | 
-
-# class `classic_interface` 
+Свойства класса [`classic_interface`](#classclassic__interface) 
 
 ## Summary
 
@@ -288,7 +282,7 @@
 
 Для работы необходимо выставить поле "Режим обмена с ОФД" в 0. (Таблица 21: "Сетевые интерфейсы", Поле: 2) настройка вступает в силу после перезапуска ККТ.
 
-Методы доступа:[Get_AutoEoD](#group___properties_1gac766a3c5f24f22b8ce8f7e634b3e44c8), [Set_AutoEoD](#group___properties_1ga564be3a6b75907584fa1c6f0e74fb018)
+Методы доступа:[Get_AutoEoD](Getters_Setters#group___properties_1gac766a3c5f24f22b8ce8f7e634b3e44c8), [Set_AutoEoD](Getters_Setters#group___properties_1ga564be3a6b75907584fa1c6f0e74fb018)
 
 ####  std::string BarCode<a name="group___properties_1ga4b92dbeea0587cfc982db96e7a1dab3a"></a> 
 
