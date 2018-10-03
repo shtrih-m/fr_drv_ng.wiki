@@ -4,7 +4,7 @@
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`public bool `[`Get_AutoEoD`](#group___properties_1gac766a3c5f24f22b8ce8f7e634b3e44c8)`() const`            | Возвращает значение свойства [AutoEoD](Properties#group___properties_1gae17ff90b0d20fbdac4f125047c20744d).
+`public bool `<a name = "group___properties_1gac766a3c5f24f22b8ce8f7e634b3e44c8">[`Get_AutoEoD`](#group___properties_1gac766a3c5f24f22b8ce8f7e634b3e44c8)`() const`  </a>          | Возвращает значение свойства [AutoEoD](Properties#group___properties_1gae17ff90b0d20fbdac4f125047c20744d).
 `public std::string `[`Get_BarCode`](#group___properties_1ga3effa410614c5f0c3002831dc081ee77)`() const`            | Возвращает значение свойства [BarCode](Properties#group___properties_1ga4b92dbeea0587cfc982db96e7a1dab3a).
 `public TBarcodeAlignment `[`Get_BarcodeAlignment`](#group___properties_1gaee6a7370f26eeca6aa66a5ff6e9bac79)`() const`            | Возвращает значение свойства [BarcodeAlignment](Properties#group___properties_1gaa856db022cefb02162c91ba32804fe63).
 `public int `[`Get_BarcodeDataLength`](#group___properties_1gade2d8050d415653b931210107b9fcbd4)`() const`            | Возвращает значение свойства [BarcodeDataLength](Properties#group___properties_1gad9682d5c5819f7aff03e055873e6db48).
