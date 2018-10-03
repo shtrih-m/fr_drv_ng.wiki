@@ -381,7 +381,7 @@
 
 Используется методами: [Print2DBarcode](Methods#group___base_methods_1ga3f44da1d9ef61dfd488ae5a91ef2378c), [LoadAndPrint2DBarcode](Methods#group___base_methods_1ga444bdaa69dbfaec59edfc2c369d049c1)
 
-Методы доступа: [Get_BarcodeStartBlockNumber](#group___properties_1gaac353e221a0e716c11076bca6fae014d), [Set_BarcodeStartBlockNumber](#group___properties_1gaaef408f83c452f9fb2f3b7c134709146)
+Методы доступа: [Get_BarcodeStartBlockNumber](Getters_Setters#group___properties_1gaac353e221a0e716c11076bca6fae014d), [Set_BarcodeStartBlockNumber](Getters_Setters#group___properties_1gaaef408f83c452f9fb2f3b7c134709146)
 
 ####  int BarcodeType<a name="group___properties_1gaf910ba9077524c95e29fc7a5c2e66e6b"></a> 
 
@@ -411,7 +411,7 @@
 
 Используется методами: [PrintBarcodeGraph](#group___unimplemented_1gab194de7288cd6808c801f96b3470d412), [PrintBarcodeLine](Methods#group___base_methods_1ga5a19e7e0593b11752c67db3ed75acf63), [Print2DBarcode](Methods#group___base_methods_1ga3f44da1d9ef61dfd488ae5a91ef2378c)
 
-Методы доступа: [Get_BarcodeType](#group___properties_1gaf8eb0e6e2b5800ac56ad46a902829adb), [Set_BarcodeType](Getters_Setters#group___properties_1gad86e3a48a772aaeb03352858d1e1a964)
+Методы доступа: [Get_BarcodeType](Getters_Setters#group___properties_1gaf8eb0e6e2b5800ac56ad46a902829adb), [Set_BarcodeType](Getters_Setters#group___properties_1gad86e3a48a772aaeb03352858d1e1a964)
 
 ####  int BarWidth<a name="group___properties_1ga5ac91eeb16ee2b4d1dbf05d2a17a193b"></a> 
 
