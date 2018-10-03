@@ -1726,7 +1726,7 @@ FALSE – рычаг термоголовки операционного жур�
 
 Дата последней закрытой смены при запросе диапазона дат и смен или завершающая дата при вызове отчетов ККМ.
 
-Методы доступа:[Get_LastSessionDate](#group___properties_1gaabb6b75c45597e90c1fccdd765555f44), [Set_LastSessionDate](#group___properties_1ga437a1a6c0d09095d7f65f3ea7933af7e)
+Методы доступа:[Get_LastSessionDate](Getters_Setters#group___properties_1gaabb6b75c45597e90c1fccdd765555f44), [Set_LastSessionDate](#group___properties_1ga437a1a6c0d09095d7f65f3ea7933af7e)
 
 Используется методами:[FiscalReportForDatesRange](Methods#group___base_methods_1ga15d918a807462c245523cd4fde3e8888)
 
