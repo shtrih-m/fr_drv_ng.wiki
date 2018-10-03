@@ -4,263 +4,263 @@
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`bool `[`AutoEoD`](Getters_Setters#group___properties_1gae17ff90b0d20fbdac4f125047c20744d) | Автоматичесий обмен с ОФД средствами драйвера
-`std::string `[`BarCode`](Getters_Setters#group___properties_1ga4b92dbeea0587cfc982db96e7a1dab3a) | Штрих-код, печатаемый на чеке
-[`TBarcodeAlignment`](#classclassic__interface_1aea44d022b388983319024d29f2b5db21)` `[`BarcodeAlignment`](Getters_Setters#group___properties_1gaa856db022cefb02162c91ba32804fe63) | Выравнивание штрих-кода
-`int `[`BarcodeDataLength`](Getters_Setters#group___properties_1gad9682d5c5819f7aff03e055873e6db48) | Длина данных штрих-кода
-`std::string `[`BarcodeHex`](Getters_Setters#group___properties_1gad263ba2d96725b0dfee632ae47022fb8) | Строка с двоичными данными штрих-кода
-`int `[`BarcodeParameter1`](Getters_Setters#group___properties_1gad22bb8addd2009d32a7c0e634a87bdc9) | Параметр штрих-кода 1.
-`int `[`BarcodeParameter2`](Getters_Setters#group___properties_1ga3f41517cc7af9d527ca263ed686c2671) | Параметр штрих-кода 2.
-`int `[`BarcodeParameter3`](Getters_Setters#group___properties_1ga9bf642228f289326d3c9a524876b4b7b) | Параметр штрих-кода 3.
-`int `[`BarcodeParameter4`](Getters_Setters#group___properties_1ga9ad6225ae554c470a8b663c450b89527) | Параметр штрих-кода 4.
-`int `[`BarcodeParameter5`](Getters_Setters#group___properties_1ga273087d96bff363719e6553794b81b52) | Параметр штрих-кода 5.
-`int `[`BarcodeStartBlockNumber`](Getters_Setters#group___properties_1gafa9e3d69d6f11d9872fb8ea9e2ed20a5) | Номер начального блока данных
-`int `[`BarcodeType`](Getters_Setters#group___properties_1gaf910ba9077524c95e29fc7a5c2e66e6b) | Тип штрих-кода
-`int `[`BarWidth`](Getters_Setters#group___properties_1ga5ac91eeb16ee2b4d1dbf05d2a17a193b) | Ширина вертикальной линии в штрих-коде
-`double `[`BatteryVoltage`](Getters_Setters#group___properties_1ga7a1c48d39f588a82726c30f5d186a954) | Напряжение на батарейке
-`int `[`BaudRate`](Getters_Setters#group___properties_1ga7e4c828dee1575dd1499bb5965fd11fa) | Скорость обмена.
-`std::vector< uint8_t > `[`BlockData`](Getters_Setters#group___properties_1gafcbf4dd6dd67abe7ea7666a64a6cac00) | Блок данных для загрузки
-`std::string `[`BlockDataHex`](Getters_Setters#group___properties_1ga19bf75fed4b9ad0d6ddc4235d64416e4) | Блок данных для загрузки, в виде HEX строки
-`int `[`BlockNumber`](Getters_Setters#group___properties_1ga76d4dacae9956518c656467fd28ca820) | Номер блока
-`int `[`BlockType`](Getters_Setters#group___properties_1ga0c12d5550a8d81180bcb43fa4b14093e) | Тип блока
-`int `[`CalculationSign`](Getters_Setters#group___properties_1gade588e032ba5ae65c0cb21420f129eb6) | Признак расчета
-`bool `[`CapGetShortECRStatus`](Getters_Setters#group___properties_1gaf5fe8306f1bdc536b19fbf8e77dd2689) | Поддерживается короткий запрос состояния.
-`bool `[`CarryStrings`](Getters_Setters#group___properties_1ga0071462d26326a00cb3ddc0721971aa7) | Переносить строки при печати
-`bool `[`CenterImage`](Getters_Setters#group___properties_1ga9de6fb1ff0d1d153c45c79118fc9f71b) | Центрировать картинку
-`int64_t `[`Change`](Getters_Setters#group___properties_1ga26a131727825b870ea7565e8c4b7c202) | Сдача
-`int `[`CharHeight`](Getters_Setters#group___properties_1ga6c185a72fe9bc2d870c460b8422b3868) | Высота символа
-`int `[`CharWidth`](Getters_Setters#group___properties_1ga4e6d15d56faa0c35b8407a403ef673f8) | Ширина символа
-`int `[`CheckType`](Getters_Setters#group___properties_1ga8c8729c0e051e112febacd4f7f9ee91d) | Тип чека
-`int `[`ComNumber`](Getters_Setters#group___properties_1gaf4922492ad150779fd11ad90b7afaa4e) | Номер Com-порта
-`std::string `[`ComputerName`](Getters_Setters#group___properties_1ga6046eaa296c09da436f6dd209e379779) | Имя компьютера
-`bool `[`Connected`](Getters_Setters#group___properties_1gae1ffa191751e6b146f8577a181c90db6) | Прочитать/Установить состояние соединения
-`int `[`ConnectionTimeout`](Getters_Setters#group___properties_1ga6d5e4cd604542e3919fbb72c5d5d12b7) | Таймаут подключения.
-[`TConnectionType`](#classclassic__interface_1afb1ceaa017836b6d4e0afaabc7c4e231) [`ConnectionType`](Getters_Setters#group___properties_1ga8fcf59a045332990a484287abcfc0ce2) | Тип подключения к устройству
-`std::string `[`ConnectionURI`](Getters_Setters#group___properties_1ga3dedb31f84703128282da2dea9b5debb) | URI для соединения с ККТ
-`int64_t `[`ContentsOfCashRegister`](Getters_Setters#group___properties_1ga4bf37ba40391ce0f28b91e1f7cc98e2b) | Содержимое денежного регистра
-`int `[`ContentsOfOperationRegister`](Getters_Setters#group___properties_1ga170b83665f39454e55b293a67dd286bf) | Содержимое операционного регистра
-`int `[`CorrectionType`](Getters_Setters#group___properties_1gad1b31d0c95b9d0b5d0d3a95b926f3ced) | Тип коррекции
-`std::string `[`CustomerEmail`](Getters_Setters#group___properties_1gafe45016c6cf01291471bcc9397ac957f) | EmailПользователя
-`bool `[`CutType`](Getters_Setters#group___properties_1ga9e0468f9acab4e8b26833c1fdf1e856c) | Тип отрезки
-`std::string `[`DataBlock`](Getters_Setters#group___properties_1ga7913507dc093d5bb1d82d49947f89387) | Блок данных
-`int `[`DataBlockNumber`](Getters_Setters#group___properties_1gacc89be6ef19ff11f31fff204cb2509f9) | Номер блока данных
-`int `[`DataLength`](Getters_Setters#group___properties_1ga4c03c2fe55abd4add6e08a32124620ce) | Длина данных
-`std::time_t `[`Date`](Getters_Setters#group___properties_1gac615d3fb1b2a7b1b4c27516bcfbe73ff) | Внутренняя дата ККМ
-`std::time_t `[`Date2`](Getters_Setters#group___properties_1ga7b6e8b75b8e4dc66cfdd77f2a128f1a1) | Дата2.
-`bool `[`DelayedPrint`](Getters_Setters#group___properties_1gab17493ec9f1255323f90696b3ef83a79) | Отложенная печать
-`int `[`Department`](Getters_Setters#group___properties_1ga25e8f3455a02458e60cbd624000c751b) | Номер отдела (секции)
-`int `[`DeviceCode`](Getters_Setters#group___properties_1gad7c51d2b274bf1494a0d60720ac94d10) | Код устройства
-`std::string `[`DeviceCodeDescription`](Getters_Setters#group___properties_1gac11c8c2af183bd1fc41730ce208a908a) | Описание устройства
-`double `[`DiscountOnCheck`](Getters_Setters#group___properties_1ga72dd817a0379223b6386aab0a6f31154) | Скидка на чек
-`int `[`DocumentCount`](Getters_Setters#group___properties_1gaf0473f99633d93f45b98a0ea09440ac5) | Количество документов
-`std::string `[`DocumentName`](Getters_Setters#group___properties_1ga23255d12354d740aa5950ae7c319ccaf) | Наименование документа
-`uint32_t `[`DocumentNumber`](Getters_Setters#group___properties_1gaccf93f1f9c3126d523ebfbb9a198ff59) | Номер документа
-`int `[`DocumentType`](Getters_Setters#group___properties_1gaac0bfa8c1cdea3a5e9d44e58793663f8) | Тип документа ФН
-`int `[`DrawerNumber`](Getters_Setters#group___properties_1ga60505541a005fef9ad90538f7518fbf0) | Номер денежного ящика
-`uint32_t `[`DriverBuild`](Getters_Setters#group___properties_1ga366d41d32ab633cfce9647f20fae4329) | Номер сборки драйвера
-`uint32_t `[`DriverMajorVersion`](Getters_Setters#group___properties_1ga3c4f9b1de78faac33085d5f8c4b0474d) | Номер версии драйвера
-`uint32_t `[`DriverMinorVersion`](Getters_Setters#group___properties_1ga717cd7238f161106cf646cce3edbc2ad) | Номер подверсии драйвера
-`uint32_t `[`DriverRelease`](Getters_Setters#group___properties_1ga717ba5bca4329ef4aa650f65d55b7025) | Номер релиза драйвера
-`std::string `[`DriverVersion`](Getters_Setters#group___properties_1ga783a5ab5a8ab2677de7b6e8e3a1c0bdf) | Версия драйвера
-`int `[`ECRAdvancedMode`](Getters_Setters#group___properties_1ga9260d083cef522c0fdf65497048473ff) | Подрежим ККМ
-`std::string `[`ECRAdvancedModeDescription`](Getters_Setters#group___properties_1ga17875ec96538b23f04dcfeca47883b92) | Описание подрежима ККМ
-`int `[`ECRBuild`](Getters_Setters#group___properties_1ga99e625264f8e5635c85729e3c8ddbf21) | Номер сборки ПО ККМ
-`int `[`ECRFlags`](Getters_Setters#group___properties_1gae257f21d2b3aa04fc3c4933356c0a06d) | Флаги ККМ
-`int `[`ECRMode`](Getters_Setters#group___properties_1ga0f80872fbeb283d084a49f389865a98e) | Режим ККМ
-`int `[`ECRMode8Status`](Getters_Setters#group___properties_1ga70a3383d7c63181fb9e91029fdf60409) | Статус 8 режима
-`std::string `[`ECRModeDescription`](Getters_Setters#group___properties_1gaefbe4cd3b875c58e2982de54924346aa) | Описание режима ККМ
-`int `[`ECRModeStatus`](Getters_Setters#group___properties_1gaf1b7ecb28d5d6b089af38e456df944e9) | Статус режима
-`std::time_t `[`ECRSoftDate`](Getters_Setters#group___properties_1ga119909c2ac02f50778e91f05f2e65da6) | Дата ПО ККМ
-`std::string `[`ECRSoftVersion`](Getters_Setters#group___properties_1gaf3f5e419754f0cfd62356858cedb8fdd) | Версия ПО ККТ
-`bool `[`EKLZIsPresent`](Getters_Setters#group___properties_1ga1e89a55941f34ac8e05dbbae2c1990d9) | ЭКЛЗ есть
-`int `[`EKLZResultCode`](Getters_Setters#group___properties_1ga27d0169261e3e22cf81dda5233645c4b) | Код ошибки ЭКЛЗ
-`bool `[`EmailAddress`](Getters_Setters#group___properties_1gadbeb573984a805d54d7e006761eaef0c) | Еmail отправителя
-`int `[`ErrorCode`](Getters_Setters#group___properties_1ga5ff36a24ca4cf258b1a3a7648fe28122) | Код ошибки
-`std::string `[`ErrorDescription`](Getters_Setters#group___properties_1gae91f853b77baf093a8ebdfa0b4f9e88c) | Описание ошибки
-`std::string `[`FieldName`](Getters_Setters#group___properties_1gaee098ac349bfb2adfeb404151f7906e8) | Название поля
-`int `[`FieldNumber`](Getters_Setters#group___properties_1ga4cb689bda2268d0f61303793ed83d373) | Номер поля
-`int `[`FieldSize`](Getters_Setters#group___properties_1ga7e3f157d28349bac5cdcfb5851610de3) | Размер поля
-`bool `[`FieldType`](Getters_Setters#group___properties_1gac4606d6530ecebd5a3ef1ce16b195a37) | Тип поля
-`std::string `[`FileName`](Getters_Setters#group___properties_1gad386d85fb8b46c18bdf5625d110152bb) | Имя файла
-[`TFinishDocumentMode`](#classclassic__interface_1aa52a121fdefdf3090ece9c6c5c5813c2)` `[`FinishDocumentMode`](Getters_Setters#group___properties_1ga01a900ae13f1fdd3c6ad2d5c9f594e9a) | Режим завершения документа
-`int `[`FirstLineNumber`](Getters_Setters#group___properties_1ga30273c8603305862c127c17416f34917) | Номер первой линии
-`std::time_t `[`FirstSessionDate`](Getters_Setters#group___properties_1ga72e84737db283fbd9ccd3b39f92b1345) | Дата первой смены
-`int `[`FirstSessionNumber`](Getters_Setters#group___properties_1gaaf6a0033038909ddbef52c00ab5b1b2c) | Номер первой смены
-`uint32_t `[`FiscalSign`](Getters_Setters#group___properties_1ga13904644ef4bed7bb13650de7e453896) | Фискальный признак.
-`std::string `[`FiscalSignAsString`](Getters_Setters#group___properties_1ga26eabd86b4ca8d1d04fb94731d661803) | Фискальный признак документа в виде строки
-`std::string `[`FiscalSignOFD`](Getters_Setters#group___properties_1gab4bd3b93b20b2ee14fa58281a139117d) | Фискальный признак ОФД
-`bool `[`FM1IsPresent`](Getters_Setters#group___properties_1ga0239af188b634d2836ddbdf1e569238d) | ФП1 есть
-`bool `[`FM2IsPresent`](Getters_Setters#group___properties_1ga70bec8adfda42e498a4c0618930d6f54) | ФП2 есть
-`int `[`FMBuild`](Getters_Setters#group___properties_1ga519684e7b11b3651f41306ab15a15182) | Сборка ФП
-`int `[`FMFlags`](Getters_Setters#group___properties_1gaaf74416322daf9f53b3a638c48756358) | Флаги ФП
-`bool `[`FMOverflow`](Getters_Setters#group___properties_1ga666512055f658d695f1011a612ad1ed2) | Переполнение ФП
-`int `[`FMResultCode`](Getters_Setters#group___properties_1ga9e9f1763bd130be5b6a2467c255ac3ce) | Код ошибки ФП
-`std::time_t `[`FMSoftDate`](Getters_Setters#group___properties_1ga311a2f6b050af597b31162679edd076d) | Дата ПО ФП
-`std::string `[`FMSoftVersion`](Getters_Setters#group___properties_1ga66dbd8aebd4b9e25729106e9fdde6e41) | Версия ПО ФП
-`int `[`FNCurrentDocument`](Getters_Setters#group___properties_1gaff8cbe3832055db6a57b61026fc97164) | Текущий документ ФН
-`int `[`FNDocumentData`](Getters_Setters#group___properties_1gad5b5c652f08486943e4361a7368c7e67) | Данные документа ФН
-`int `[`FNLifeState`](Getters_Setters#group___properties_1ga542cac64476ec8a6c18a8fc66f751238) | Состояние жизни ФН
-`int `[`FNSessionState`](Getters_Setters#group___properties_1ga0431a9a398f15b87ebc5be3bfe399783) | Состояние смены ФН
-`int `[`FNSoftType`](Getters_Setters#group___properties_1ga6e04a875c107f886f123ae9e5768c295) | Тип программного обеспечения ФН
-`std::string `[`FNSoftVersion`](Getters_Setters#group___properties_1ga6ddd6c8f92b8a13b9656fb683c2cc32d) | ФН версия
-`int `[`FNWarningFlags`](Getters_Setters#group___properties_1ga1fae5eee07e5cda77c47e5d681cf181e) | Флаги предупреждения ФН
-`int `[`FontCount`](Getters_Setters#group___properties_1gad778b2d8a5b80cc261a2a7d98eff8ff1) | Количество шрифтов
-`int `[`FontType`](Getters_Setters#group___properties_1ga531c8f124e4e5e5d5bdffaa9cbd6db4d) | Тип шрифта
-`int `[`FreeRecordInFM`](Getters_Setters#group___properties_1ga643ec6da2277ff7ecbb80a8dfc9037d4) | Количество свободных записей в ФП
-`int `[`FreeRegistration`](Getters_Setters#group___properties_1ga874f4db4e827ed2dc7f5f810a910ce31) | Количество оставшихся перерегистраций
-`std::string `[`GTIN`](Getters_Setters#group___properties_1gaf0f531376f02c18deeebf4db9df632a6) | Код маркировки товара
-`int `[`InfoExchangeStatus`](Getters_Setters#group___properties_1ga5b8b805fccc5bc42a108cdff8805ed3a) | Статус информационного обмена
-`std::string `[`INN`](Getters_Setters#group___properties_1ga6b484429951e9fc28bd16b9cd87776ab) | ИНН
-`std::string `[`IPAddress`](Getters_Setters#group___properties_1ga602f794dea1ade895214d1ab5dd50a2d) | IP адрес
-`bool `[`IsBatteryLow`](Getters_Setters#group___properties_1ga4fd0b50eaff821a521ce2be9bb6c296a) | Низкое напряжение на батарее
-`bool `[`IsDrawerOpen`](Getters_Setters#group___properties_1ga29b96e6485d097cf49bf1a09c2d67816) | Денежный ящик открыт
-`bool `[`IsEKLZOverflow`](Getters_Setters#group___properties_1gac6f00807c1765d454afef247268219de) | Переполнение ЭКЛЗ
-`bool `[`IsFM24HoursOver`](Getters_Setters#group___properties_1ga3c936a6db02dec62493c2f92df3beb2c) | 24 часа в ФП кончились
-`bool `[`IsFMSessionOpen`](Getters_Setters#group___properties_1ga051332d00aed8ac0ed056dd59da313ea) | Смена в ФП открыта
-`bool `[`IsLastFMRecordCorrupted`](Getters_Setters#group___properties_1gabb0930fccf6080f105be132b7440183e) | Последняя запись в ФП испорчена
-`bool `[`IsPrinterLeftSensorFailure`](Getters_Setters#group___properties_1ga44df969fd301a1fb54da3a8201c62b5a) | Отказ левого датчика печатающего механизма
-`bool `[`IsPrinterRightSensorFailure`](Getters_Setters#group___properties_1gaa2db88a07f2a924e56537180d7a928f2) | Отказ правого датчика печатающего механизма
-`bool `[`JournalRibbonIsPresent`](Getters_Setters#group___properties_1gaff74dbdff4aa2bb8c4d8b09304f1c5de) | Рулон операционного журнала есть
-`bool `[`JournalRibbonLever`](Getters_Setters#group___properties_1ga2e8b5bd876fd4754bb1b4dd6051872f7) | Рычаг термоголовки операционного журнала
-`bool `[`JournalRibbonOpticalSensor`](Getters_Setters#group___properties_1gafaa185f720ddeebb06b3b7a9eb759090) | Оптический датчик операционного журнала
-`std::string `[`KKTRegistrationNumber`](Getters_Setters#group___properties_1ga222bf2fe1ebe04dd720ef0d67671d285) | Регистрационный номер ККТ
-`int `[`LastLineNumber`](Getters_Setters#group___properties_1ga744b69023c66e796342399773d14a113) | Номер последней линии
-`std::time_t `[`LastSessionDate`](Getters_Setters#group___properties_1ga0827c6858dc5645a6939c3a037b7ceba) | Дата последней смены
-`int `[`LastSessionNumber`](Getters_Setters#group___properties_1ga6a55f42fec0fe611a871c8ec6629e0db) | Номер последней смены
-`std::string `[`License`](Getters_Setters#group___properties_1gac91d0ac1f858504fb2eb207c076ed95b) | Лицензия
-`bool `[`LicenseIsPresent`](Getters_Setters#group___properties_1ga3b3faeb91c69362caa1e2a639767af4b) | Лицензия есть
-`bool `[`LidPositionSensor`](Getters_Setters#group___properties_1ga51bd1861090b0ecfff029e0038d0e544) | Датчик крышки корпуса
-`std::string `[`LineData`](Getters_Setters#group___properties_1ga5bb24c678cca8db303569a2164c605f8) | Графическая информация
-`std::string `[`LineDataHex`](Getters_Setters#group___properties_1gabdb1e9f5fa20d7d572f0eed25d08d155) | Графическая информация HEX.
-`int `[`LineNumber`](Getters_Setters#group___properties_1gad0a811b2f409073c515f133a987b4121) | Номер линии
-`bool `[`LineSwapBytes`](Getters_Setters#group___properties_1gad1556a7bba81b678e3e89292f30ce367) | Переворачивать байты при печати линии
-`int `[`LogicalNumber`](Getters_Setters#group___properties_1gac50764c5755aa43bfd580923ed467676) | Номер в зале
-`int `[`MarkingType`](Getters_Setters#group___properties_1gabdf9dd0d02784a4ef4bd89730ba496ab) | Тип маркировки товара
-`int `[`MAXValueOfField`](Getters_Setters#group___properties_1ga74cddf11c0452fe8becf520cb21078cb) | Максимальное значение поля
-`int `[`MessageCount`](Getters_Setters#group___properties_1gaeba57bd8e6d2f8ed15419c3b498f46b3) | Количество сообщений
-`int `[`MessageState`](Getters_Setters#group___properties_1ga3199f997c149048e5a26e34b69515de6) | Состояние сообщения
-`int `[`MINValueOfField`](Getters_Setters#group___properties_1ga741a2b3527352092cbf617f4061fcf59) | Минимальное значение поля
-`int `[`ModelParamCount`](Getters_Setters#group___properties_1ga08bcb3317351607f50aac6bba79abbbd) | Количество параметров модели
-`bool `[`ModelParamNumber`](Getters_Setters#group___properties_1ga124f79ea58fdb420bc4a1437f9b9efbe) | Номер параметра модели
-`bool `[`ModelParamValue`](Getters_Setters#group___properties_1ga6f731a277019bd7407d1a3d64946f2b1) | Значение параметра модели.
-`std::string `[`NameCashReg`](Getters_Setters#group___properties_1gaea5e9e703d3bf84f9471879ceb880ef0) | Название денежного регистра
-`std::string `[`NameCashRegEx`](Getters_Setters#group___properties_1ga6a65974f3f3bdaf8033e2910168dca09) | Имя расширенного денежного регистра
-`std::string `[`NameOperationReg`](Getters_Setters#group___properties_1gaf64f749f1820789668fb70294a9236d2) | Название операционного регистра
-`int `[`NewPasswordTI`](Getters_Setters#group___properties_1ga0bde93863a3542c7504c547c8eebd0c5) | Новый пароль НИ
-`uint32_t `[`NewSCPassword`](Getters_Setters#group___properties_1gaeaedc9765c92a31541173e1ae5a90927) | Новый пароль ЦТО
-`bool `[`OFDTicketReceived`](Getters_Setters#group___properties_1ga9308989079a8e3e92638c64adff668d4) | Получена ли квитанция из ОФД
-`int `[`OpenDocumentNumber`](Getters_Setters#group___properties_1ga082b090db914cc21878bc6b4fa5f429a) | Сквозной номер документа
-`int `[`OperationType`](Getters_Setters#group___properties_1gac8de020d0736a035e36292c47458858e) | Тип операции
-`int `[`OperatorNumber`](Getters_Setters#group___properties_1ga3a66e87b5b90efab035ce356125493bb) | Порядковый номер оператора, чей пароль был введен
-`uint32_t `[`Password`](Getters_Setters#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) | Пароль для исполнения метода драйвера
-`int `[`PaymentItemSign`](Getters_Setters#group___properties_1ga8579b8d1cca2f6015428abb95d1f7ff4) | Признак предмета расчета
-`int `[`PaymentTypeSign`](Getters_Setters#group___properties_1gadd0f8ac33dacda1e13622262994e253d) | Признак способа расчета
-`bool `[`PointPosition`](Getters_Setters#group___properties_1gad35ce9a101ce8cabc9054214d8b7ca54) | Положение точки
-`int `[`PortNumber`](Getters_Setters#group___properties_1ga9ae86a3514cba0e464401a23bea14be8) | Номер порта
-`double `[`PowerSourceVoltage`](Getters_Setters#group___properties_1gad3c3d9f843fe03bacd59d5ee9381f2be) | Напряжение источника питания
-`bool `[`PresenterIn`](Getters_Setters#group___properties_1ga217de8834e31d4a651f97006e0e61481) | Вход накопителя
-`bool `[`PresenterOut`](Getters_Setters#group___properties_1ga21ad950d2ade6135462f68403c91cc87) | Выход накопителя
-`int64_t `[`Price`](Getters_Setters#group___properties_1gac626984dc492a9261fe787c046582a29) | Цена
-`int `[`PrintBarcodeText`](Getters_Setters#group___properties_1ga3b4e13e831759297a0818e4b0ba8f8f3) | Печать текста штрих-кода
-`int `[`PrintWidth`](Getters_Setters#group___properties_1ga35d9d2f39eff42283b9815d452292668) | Ширина печати
-`int `[`ProtocolType`](Getters_Setters#group___properties_1ga08aea3e5990ace4e5f4209fc6c5ba9e1) | Тип протокола.
-`double `[`Quantity`](Getters_Setters#group___properties_1gae814bb9f78a2fe4e9add2ddbec374975) | Количество
-`int `[`QuantityOfOperations`](Getters_Setters#group___properties_1gaa28f4dc55a04baf0a2a75fe480b9b134) | Количество операций
-`bool `[`QuantityPointPosition`](Getters_Setters#group___properties_1ga8c4ec802038c1c3f6736029e0528a4ab) | Положение точки в количестве
-`int `[`ReceiptNumber`](Getters_Setters#group___properties_1ga92a06def2b034c92049049ace2a89f45) | Номер чека
-`bool `[`ReceiptRibbonIsPresent`](Getters_Setters#group___properties_1ga1049c26016c17173e49cd96ffa175418) | Рулон чековой ленты есть
-`bool `[`ReceiptRibbonLever`](Getters_Setters#group___properties_1gaca0f56870b04ec1d07c17bec2ebefaec) | Рычаг термоголовки чековой ленты
-`bool `[`ReceiptRibbonOpticalSensor`](Getters_Setters#group___properties_1gaa2f3c364e88edc530831a57127aa26bf) | Оптический датчик чековой ленты
-`bool `[`ReconnectPort`](Getters_Setters#group___properties_1ga6af34a909568335446e745ca8e8dcadc) | Переподключать соединение в случае отсутствия связи.
-`int `[`RegisterNumber`](Getters_Setters#group___properties_1gabcb5e2218cd292d08e684f5176279161) | Номер регистра
-`int `[`RegistrationNumber`](Getters_Setters#group___properties_1gad883d00ab08f0c16eabfbb842524a7d6) | Количество перерегистраций
-`int `[`RegistrationReasonCode`](Getters_Setters#group___properties_1ga01f90fa001f9c26aaa176822b79e13a1) | Код причины перерегистрации
-`bool `[`ReportType`](Getters_Setters#group___properties_1ga54b90800c63e7744a7d1c5485f7568ae) | Тип отчёта
-`int `[`ReportTypeInt`](Getters_Setters#group___properties_1gafa398ecf9159c774cc9d6bac7589d1c7) | Тип отчета
-`int `[`RequestType`](Getters_Setters#group___properties_1ga4f02124cd8c40b0f3b37bb0b79977941) | Тип запроса
-`int `[`ResultCode`](Getters_Setters#group___properties_1gaa80cbc9da382cd9be76d05f400556cf5) | Код ошибки
-`std::string `[`ResultCodeDescription`](Getters_Setters#group___properties_1ga21bb38376b6409821ac21acdc1e7a311) | Описание кода ошибки
-`std::string `[`RNM`](Getters_Setters#group___properties_1gab0ab67d93a73bd04342af7fc26c334c2) | РНМ
-`int `[`RoundingSumm`](Getters_Setters#group___properties_1gad369aa0091126bbf115d648b10faadf3) | Сумма округления
-`int `[`RowNumber`](Getters_Setters#group___properties_1gac048d4ec406d94f795937f6c98cef123) | Номер ряда
-`int `[`RunningPeriod`](Getters_Setters#group___properties_1ga21196e28b3afa8b140f19af1156120d1) | Период прогона
-`uint32_t `[`SCPassword`](Getters_Setters#group___properties_1ga055b7a4bb233b13f89be9a1f66b64891) | Пароль ЦТО.
-`std::string `[`SerialNumber`](Getters_Setters#group___properties_1gaa32777d960697ab6c945a6501b1827fe) | Заводской номер
-`int `[`SessionNumber`](Getters_Setters#group___properties_1gaf553f965df1812894895877cb4d43da0) | Номер смены
-`bool `[`ShowProgress`](Getters_Setters#group___properties_1gaaefa0960a59890f92368f03fb796e26b) | Показывать прогресс
-`bool `[`SkipPrint`](Getters_Setters#group___properties_1ga4e67b10329adca88a8f624588db0f850) | Не печатать чек
-`int `[`SKNOStatus`](Getters_Setters#group___properties_1ga2ee36a0c5ea7bdc08ec9227bfded5964) | Статус СКНО
-`bool `[`SlipDocumentIsMoving`](Getters_Setters#group___properties_1ga3bc36beefe338b84037d611151520c58) | Подкладной документ проходит
-`bool `[`SlipDocumentIsPresent`](Getters_Setters#group___properties_1ga64edbded5f00be83bcb2df674966ad4d) | Подкладной документ есть
-`std::string `[`StringForPrinting`](Getters_Setters#group___properties_1ga6464258ce5e87133cb41f79db27213b5) | Строка для печати
-`int `[`StringQuantity`](Getters_Setters#group___properties_1ga1e085fa78324a8a1f3641c3dc268ea06) | Количество строк
-`int64_t `[`Summ1`](Getters_Setters#group___properties_1ga3b78ea2fbea5d412d5a1b8e1c64f1d29) | Сумма1.
-`int64_t `[`Summ10`](Getters_Setters#group___properties_1gac32b675993b12f9f363654ed6f883dc0) | Сумма10.
-`int64_t `[`Summ11`](Getters_Setters#group___properties_1ga7fd22c7997758962c197d46de61eeffe) | Сумма11.
-`int64_t `[`Summ12`](Getters_Setters#group___properties_1ga938dad2c1564af35e514989dc4296625) | Сумма12.
-`int64_t `[`Summ13`](Getters_Setters#group___properties_1ga61a458c2448665929f94045992b4f7fe) | Сумма13.
-`int64_t `[`Summ14`](Getters_Setters#group___properties_1ga5bccaa379c46bbb5a49b0ff18167156d) | Сумма14.
-`int64_t `[`Summ15`](Getters_Setters#group___properties_1ga1d5b05fefc64523cc5de518e30703951) | Сумма15.
-`int64_t `[`Summ16`](Getters_Setters#group___properties_1gab578653a3da1248e92b5c4a1e572446c) | Сумма16.
-`bool `[`Summ1Enabled`](Getters_Setters#group___properties_1ga7ea720f192e5048458edfc4113c76387) | Сумма1 вкл
-`int64_t `[`Summ2`](Getters_Setters#group___properties_1gae72561e31be15f48c238c6d405237446) | Сумма2.
-`int64_t `[`Summ3`](Getters_Setters#group___properties_1ga6aa74e872033dd4becbfb8a7eb10fec8) | Сумма3.
-`int64_t `[`Summ4`](Getters_Setters#group___properties_1ga1427c65b8ab695dc9acfe81b6ad29a7c) | Сумма4.
-`int64_t `[`Summ5`](Getters_Setters#group___properties_1gaaa413f918ef3ce78926c42b4849aaae5) | Сумма5.
-`int64_t `[`Summ6`](Getters_Setters#group___properties_1gacadcc50af0653404274b90cd6aa16f1c) | Сумма6.
-`int64_t `[`Summ7`](Getters_Setters#group___properties_1gabcf5ffaf4ad76016ce20f3e73c361796) | Сумма7.
-`int64_t `[`Summ8`](Getters_Setters#group___properties_1gad0454ca0bbf08b3afd37d2eb0570b254) | Сумма8.
-`int64_t `[`Summ9`](Getters_Setters#group___properties_1gaa25f0adf4dd0ef8493899cfdefaede2d) | Сумма9.
-`int `[`SwapBytesMode`](Getters_Setters#group___properties_1gaf01e4c0410b7684daf7fef29eb54cb07) | Режим переворачивания байта
-`uint32_t `[`SysAdminPassword`](Getters_Setters#group___properties_1gad42a337ed27635456e0329b2836ea2fa) | Пароль системного администратора.
-`std::string `[`TableName`](Getters_Setters#group___properties_1gaef22f403b4d48bf4bf7b733ab4e65279) | Название таблицы
-`int `[`TableNumber`](Getters_Setters#group___properties_1gad68b86360e0bb5c873486657593dc0d2) | Номер таблицы
-`int `[`TagID`](Getters_Setters#group___properties_1ga279fcccff50e14570aa7c10f8ec3d831) | Идентификатор STLV-тега
-`int `[`TagNumber`](Getters_Setters#group___properties_1gabe8221e301f5a8f0a240ba10de05ed5f) | Номер тега
-`int `[`TagType`](Getters_Setters#group___properties_1ga9d13eb74d5ea42cb2e3a14a7f2ee1822) | Тип тега
-`std::string `[`TagValueBin`](Getters_Setters#group___properties_1gaad248f6356391a221b66b26ab437540e) | Значение тега с бинарными данными
-`std::time_t `[`TagValueDateTime`](Getters_Setters#group___properties_1ga85f591e34184b62d10463f943706c40a) | Значение тега с датой и временем
-`double `[`TagValueFVLN`](Getters_Setters#group___properties_1gaec5ab07f394d955b02af1409214e2e66) | Значение тега с плавающей запятой
-`int `[`TagValueInt`](Getters_Setters#group___properties_1ga2225c0cc66cd59ff7ae4e3311c98deff) | Значение целочисленного тега
-`int `[`TagValueLength`](Getters_Setters#group___properties_1gab98ffdfbf5de1d6531ef117740378f21) | Количество байт длины значения тега
-`std::string `[`TagValueStr`](Getters_Setters#group___properties_1gad7a895238bbb2dc60630f7f1107f9ce2) | Строковое значение тега
-`int `[`Tax1`](Getters_Setters#group___properties_1ga3b9ea82ac2519a8e9d835df83ec7a5b1) | Налог1.
-`int `[`Tax2`](Getters_Setters#group___properties_1gab3463493b1f908451766ff50536680c2) | Налог2.
-`int `[`Tax3`](Getters_Setters#group___properties_1ga27a6a3f63052954ba8bf8743bd6e1fea) | Налог3.
-`int `[`Tax4`](Getters_Setters#group___properties_1ga12902f137b37325f78b19a17f9b5b1a8) | Налог4.
-`int `[`TaxType`](Getters_Setters#group___properties_1ga9d77bd41c785a8738cb015c4824b342f) | Код налогообложения
-`int64_t `[`TaxValue`](Getters_Setters#group___properties_1ga1614328b324a50e74b7601e2255e84af) | Сумма налога
-`int64_t `[`TaxValue1`](Getters_Setters#group___properties_1gaab81feb3f7dad4d277ae24ba9858caa9) | Значение налога 1.
-`int64_t `[`TaxValue2`](Getters_Setters#group___properties_1ga2338801f6d30e903009b377c7ff15e38) | Значение налога 2.
-`int64_t `[`TaxValue3`](Getters_Setters#group___properties_1ga91a8e70fcf9f598a3ad6608f6119bc00) | Значение налога 3.
-`int64_t `[`TaxValue4`](Getters_Setters#group___properties_1gaf97f61e092455223ca53ee90bceb9a1f) | Значение налога 4.
-`int64_t `[`TaxValue5`](Getters_Setters#group___properties_1ga4245895b0baa243241ce9dbde46c956f) | Значение налога 5.
-`int64_t `[`TaxValue6`](Getters_Setters#group___properties_1gaab60ad9b855484028103df3b7d05801d) | Значение налога 6.
-`bool `[`TaxValueEnabled`](Getters_Setters#group___properties_1gab43c70068f2161777d97b26b7b586c52) | Значение налога1 вкл
-`int `[`TCPPort`](Getters_Setters#group___properties_1ga166035cf8962a2b2f63580742cb94dd6) | Порт TCP.
-`std::time_t `[`Time`](Getters_Setters#group___properties_1gab79182d92947d482f5416b0869d8ca96) | Время
-`std::time_t `[`Time2`](Getters_Setters#group___properties_1gaae83c7d5b17dc251e6d2a16b11bbe609) | Время2.
-`int `[`Timeout`](Getters_Setters#group___properties_1gaff72342cdd17b70e3492fea137e098a2) | Тайм-аут приема байта
-`std::string `[`TimeStr`](Getters_Setters#group___properties_1gaf1b548156a331805cb75ad375a9c01ef) | Время cтрока
-`std::vector< uint8_t > `[`TLVData`](Getters_Setters#group___properties_1ga6af40dabb609ba89f9a173f0c09ff563) | Данные TLV.
-`std::string `[`TransferBytes`](Getters_Setters#group___properties_1ga2544be7b682bacc0635b22e9d850db91) | Посылаемые байты
-`bool `[`TypeOfLastEntryFM`](Getters_Setters#group___properties_1ga17c9da66f4d43c074e436b9226365237) | Тип последней записи ФП
-`bool `[`TypeOfSumOfEntriesFM`](Getters_Setters#group___properties_1ga15bf4da50ad8b73df6b8e524701b0779) | Тип суммы записей ФП
-`int `[`UCodePage`](Getters_Setters#group___properties_1gafdb1c7155b329a55fc5d748d21fb8c69) | Кодовая страница
-`std::string `[`UDescription`](Getters_Setters#group___properties_1ga24f47dd70f42fa150d3c86b7e5e563a8) | Название устройства
-`int `[`UMajorProtocolVersion`](Getters_Setters#group___properties_1gadf85fa929a78d9a159581ede8d44410c) | Версия протокола
-`int `[`UMajorType`](Getters_Setters#group___properties_1ga1a25392080f3d6898d7a8f003c2b8954) | Тип устрйоства
-`int `[`UMinorProtocolVersion`](Getters_Setters#group___properties_1ga3c466baf35a25fe4ae39e09863598263) | Подверсия протокола
-`int `[`UMinorType`](Getters_Setters#group___properties_1ga7d0cfe2ce2667717908baeddccb08c09) | Подтип устройства
-`int `[`UModel`](Getters_Setters#group___properties_1ga62703cf9187afe6acfdbc2e90c97d185) | Модель устройства
-`bool `[`UseIPAddress`](Getters_Setters#group___properties_1ga4f6e6c91a01d4ea7977c718222d278b3) | Использовать IP адрес
-`bool `[`UseJournalRibbon`](Getters_Setters#group___properties_1ga388b9d3758d551e62bf07a981ae564ab) | Использовать ленту операционного журнала
-`bool `[`UseReceiptRibbon`](Getters_Setters#group___properties_1ga68f90c0a96ac48b90b078d1a02bb47b9) | Использовать чековую ленту
-`bool `[`UseSlipDocument`](Getters_Setters#group___properties_1gaaf34291bc156ce429d52a6d11c4a39d3) | Использовать подкладной документ
-`int `[`ValueOfFieldInteger`](Getters_Setters#group___properties_1ga05a9bf198ba74a0e9a073c6b1b98a950) | Значение поля целое
-`std::string `[`ValueOfFieldString`](Getters_Setters#group___properties_1ga1fdc714fb8b2e2b9bcbb46693df3f0b7) | Значение поля строка
-`int `[`WaitForPrintingDelay`](Getters_Setters#group___properties_1gae78871457f286240fde576cd9be0602a) | Задержка ожидания печати.
-`int `[`WorkMode`](Getters_Setters#group___properties_1ga74ca576dec504e454333aacb1bd40f1f) | Режим работы
+`bool `[`AutoEoD`](#group___properties_1gae17ff90b0d20fbdac4f125047c20744d) | Автоматичесий обмен с ОФД средствами драйвера
+`std::string `[`BarCode`](#group___properties_1ga4b92dbeea0587cfc982db96e7a1dab3a) | Штрих-код, печатаемый на чеке
+[`TBarcodeAlignment`](#classclassic__interface_1aea44d022b388983319024d29f2b5db21)` `[`BarcodeAlignment`](#group___properties_1gaa856db022cefb02162c91ba32804fe63) | Выравнивание штрих-кода
+`int `[`BarcodeDataLength`](#group___properties_1gad9682d5c5819f7aff03e055873e6db48) | Длина данных штрих-кода
+`std::string `[`BarcodeHex`](#group___properties_1gad263ba2d96725b0dfee632ae47022fb8) | Строка с двоичными данными штрих-кода
+`int `[`BarcodeParameter1`](#group___properties_1gad22bb8addd2009d32a7c0e634a87bdc9) | Параметр штрих-кода 1.
+`int `[`BarcodeParameter2`](#group___properties_1ga3f41517cc7af9d527ca263ed686c2671) | Параметр штрих-кода 2.
+`int `[`BarcodeParameter3`](#group___properties_1ga9bf642228f289326d3c9a524876b4b7b) | Параметр штрих-кода 3.
+`int `[`BarcodeParameter4`](#group___properties_1ga9ad6225ae554c470a8b663c450b89527) | Параметр штрих-кода 4.
+`int `[`BarcodeParameter5`](#group___properties_1ga273087d96bff363719e6553794b81b52) | Параметр штрих-кода 5.
+`int `[`BarcodeStartBlockNumber`](#group___properties_1gafa9e3d69d6f11d9872fb8ea9e2ed20a5) | Номер начального блока данных
+`int `[`BarcodeType`](#group___properties_1gaf910ba9077524c95e29fc7a5c2e66e6b) | Тип штрих-кода
+`int `[`BarWidth`](#group___properties_1ga5ac91eeb16ee2b4d1dbf05d2a17a193b) | Ширина вертикальной линии в штрих-коде
+`double `[`BatteryVoltage`](#group___properties_1ga7a1c48d39f588a82726c30f5d186a954) | Напряжение на батарейке
+`int `[`BaudRate`](#group___properties_1ga7e4c828dee1575dd1499bb5965fd11fa) | Скорость обмена.
+`std::vector< uint8_t > `[`BlockData`](#group___properties_1gafcbf4dd6dd67abe7ea7666a64a6cac00) | Блок данных для загрузки
+`std::string `[`BlockDataHex`](#group___properties_1ga19bf75fed4b9ad0d6ddc4235d64416e4) | Блок данных для загрузки, в виде HEX строки
+`int `[`BlockNumber`](#group___properties_1ga76d4dacae9956518c656467fd28ca820) | Номер блока
+`int `[`BlockType`](#group___properties_1ga0c12d5550a8d81180bcb43fa4b14093e) | Тип блока
+`int `[`CalculationSign`](#group___properties_1gade588e032ba5ae65c0cb21420f129eb6) | Признак расчета
+`bool `[`CapGetShortECRStatus`](#group___properties_1gaf5fe8306f1bdc536b19fbf8e77dd2689) | Поддерживается короткий запрос состояния.
+`bool `[`CarryStrings`](#group___properties_1ga0071462d26326a00cb3ddc0721971aa7) | Переносить строки при печати
+`bool `[`CenterImage`](#group___properties_1ga9de6fb1ff0d1d153c45c79118fc9f71b) | Центрировать картинку
+`int64_t `[`Change`](#group___properties_1ga26a131727825b870ea7565e8c4b7c202) | Сдача
+`int `[`CharHeight`](#group___properties_1ga6c185a72fe9bc2d870c460b8422b3868) | Высота символа
+`int `[`CharWidth`](#group___properties_1ga4e6d15d56faa0c35b8407a403ef673f8) | Ширина символа
+`int `[`CheckType`](#group___properties_1ga8c8729c0e051e112febacd4f7f9ee91d) | Тип чека
+`int `[`ComNumber`](#group___properties_1gaf4922492ad150779fd11ad90b7afaa4e) | Номер Com-порта
+`std::string `[`ComputerName`](#group___properties_1ga6046eaa296c09da436f6dd209e379779) | Имя компьютера
+`bool `[`Connected`](#group___properties_1gae1ffa191751e6b146f8577a181c90db6) | Прочитать/Установить состояние соединения
+`int `[`ConnectionTimeout`](#group___properties_1ga6d5e4cd604542e3919fbb72c5d5d12b7) | Таймаут подключения.
+[`TConnectionType`](#classclassic__interface_1afb1ceaa017836b6d4e0afaabc7c4e231) [`ConnectionType`](#group___properties_1ga8fcf59a045332990a484287abcfc0ce2) | Тип подключения к устройству
+`std::string `[`ConnectionURI`](#group___properties_1ga3dedb31f84703128282da2dea9b5debb) | URI для соединения с ККТ
+`int64_t `[`ContentsOfCashRegister`](#group___properties_1ga4bf37ba40391ce0f28b91e1f7cc98e2b) | Содержимое денежного регистра
+`int `[`ContentsOfOperationRegister`](#group___properties_1ga170b83665f39454e55b293a67dd286bf) | Содержимое операционного регистра
+`int `[`CorrectionType`](#group___properties_1gad1b31d0c95b9d0b5d0d3a95b926f3ced) | Тип коррекции
+`std::string `[`CustomerEmail`](#group___properties_1gafe45016c6cf01291471bcc9397ac957f) | EmailПользователя
+`bool `[`CutType`](#group___properties_1ga9e0468f9acab4e8b26833c1fdf1e856c) | Тип отрезки
+`std::string `[`DataBlock`](#group___properties_1ga7913507dc093d5bb1d82d49947f89387) | Блок данных
+`int `[`DataBlockNumber`](#group___properties_1gacc89be6ef19ff11f31fff204cb2509f9) | Номер блока данных
+`int `[`DataLength`](#group___properties_1ga4c03c2fe55abd4add6e08a32124620ce) | Длина данных
+`std::time_t `[`Date`](#group___properties_1gac615d3fb1b2a7b1b4c27516bcfbe73ff) | Внутренняя дата ККМ
+`std::time_t `[`Date2`](#group___properties_1ga7b6e8b75b8e4dc66cfdd77f2a128f1a1) | Дата2.
+`bool `[`DelayedPrint`](#group___properties_1gab17493ec9f1255323f90696b3ef83a79) | Отложенная печать
+`int `[`Department`](#group___properties_1ga25e8f3455a02458e60cbd624000c751b) | Номер отдела (секции)
+`int `[`DeviceCode`](#group___properties_1gad7c51d2b274bf1494a0d60720ac94d10) | Код устройства
+`std::string `[`DeviceCodeDescription`](#group___properties_1gac11c8c2af183bd1fc41730ce208a908a) | Описание устройства
+`double `[`DiscountOnCheck`](#group___properties_1ga72dd817a0379223b6386aab0a6f31154) | Скидка на чек
+`int `[`DocumentCount`](#group___properties_1gaf0473f99633d93f45b98a0ea09440ac5) | Количество документов
+`std::string `[`DocumentName`](#group___properties_1ga23255d12354d740aa5950ae7c319ccaf) | Наименование документа
+`uint32_t `[`DocumentNumber`](#group___properties_1gaccf93f1f9c3126d523ebfbb9a198ff59) | Номер документа
+`int `[`DocumentType`](#group___properties_1gaac0bfa8c1cdea3a5e9d44e58793663f8) | Тип документа ФН
+`int `[`DrawerNumber`](#group___properties_1ga60505541a005fef9ad90538f7518fbf0) | Номер денежного ящика
+`uint32_t `[`DriverBuild`](#group___properties_1ga366d41d32ab633cfce9647f20fae4329) | Номер сборки драйвера
+`uint32_t `[`DriverMajorVersion`](#group___properties_1ga3c4f9b1de78faac33085d5f8c4b0474d) | Номер версии драйвера
+`uint32_t `[`DriverMinorVersion`](#group___properties_1ga717cd7238f161106cf646cce3edbc2ad) | Номер подверсии драйвера
+`uint32_t `[`DriverRelease`](#group___properties_1ga717ba5bca4329ef4aa650f65d55b7025) | Номер релиза драйвера
+`std::string `[`DriverVersion`](#group___properties_1ga783a5ab5a8ab2677de7b6e8e3a1c0bdf) | Версия драйвера
+`int `[`ECRAdvancedMode`](#group___properties_1ga9260d083cef522c0fdf65497048473ff) | Подрежим ККМ
+`std::string `[`ECRAdvancedModeDescription`](#group___properties_1ga17875ec96538b23f04dcfeca47883b92) | Описание подрежима ККМ
+`int `[`ECRBuild`](#group___properties_1ga99e625264f8e5635c85729e3c8ddbf21) | Номер сборки ПО ККМ
+`int `[`ECRFlags`](#group___properties_1gae257f21d2b3aa04fc3c4933356c0a06d) | Флаги ККМ
+`int `[`ECRMode`](#group___properties_1ga0f80872fbeb283d084a49f389865a98e) | Режим ККМ
+`int `[`ECRMode8Status`](#group___properties_1ga70a3383d7c63181fb9e91029fdf60409) | Статус 8 режима
+`std::string `[`ECRModeDescription`](#group___properties_1gaefbe4cd3b875c58e2982de54924346aa) | Описание режима ККМ
+`int `[`ECRModeStatus`](#group___properties_1gaf1b7ecb28d5d6b089af38e456df944e9) | Статус режима
+`std::time_t `[`ECRSoftDate`](#group___properties_1ga119909c2ac02f50778e91f05f2e65da6) | Дата ПО ККМ
+`std::string `[`ECRSoftVersion`](#group___properties_1gaf3f5e419754f0cfd62356858cedb8fdd) | Версия ПО ККТ
+`bool `[`EKLZIsPresent`](#group___properties_1ga1e89a55941f34ac8e05dbbae2c1990d9) | ЭКЛЗ есть
+`int `[`EKLZResultCode`](#group___properties_1ga27d0169261e3e22cf81dda5233645c4b) | Код ошибки ЭКЛЗ
+`bool `[`EmailAddress`](#group___properties_1gadbeb573984a805d54d7e006761eaef0c) | Еmail отправителя
+`int `[`ErrorCode`](#group___properties_1ga5ff36a24ca4cf258b1a3a7648fe28122) | Код ошибки
+`std::string `[`ErrorDescription`](#group___properties_1gae91f853b77baf093a8ebdfa0b4f9e88c) | Описание ошибки
+`std::string `[`FieldName`](#group___properties_1gaee098ac349bfb2adfeb404151f7906e8) | Название поля
+`int `[`FieldNumber`](#group___properties_1ga4cb689bda2268d0f61303793ed83d373) | Номер поля
+`int `[`FieldSize`](#group___properties_1ga7e3f157d28349bac5cdcfb5851610de3) | Размер поля
+`bool `[`FieldType`](#group___properties_1gac4606d6530ecebd5a3ef1ce16b195a37) | Тип поля
+`std::string `[`FileName`](#group___properties_1gad386d85fb8b46c18bdf5625d110152bb) | Имя файла
+[`TFinishDocumentMode`](#classclassic__interface_1aa52a121fdefdf3090ece9c6c5c5813c2)` `[`FinishDocumentMode`](#group___properties_1ga01a900ae13f1fdd3c6ad2d5c9f594e9a) | Режим завершения документа
+`int `[`FirstLineNumber`](#group___properties_1ga30273c8603305862c127c17416f34917) | Номер первой линии
+`std::time_t `[`FirstSessionDate`](#group___properties_1ga72e84737db283fbd9ccd3b39f92b1345) | Дата первой смены
+`int `[`FirstSessionNumber`](#group___properties_1gaaf6a0033038909ddbef52c00ab5b1b2c) | Номер первой смены
+`uint32_t `[`FiscalSign`](#group___properties_1ga13904644ef4bed7bb13650de7e453896) | Фискальный признак.
+`std::string `[`FiscalSignAsString`](#group___properties_1ga26eabd86b4ca8d1d04fb94731d661803) | Фискальный признак документа в виде строки
+`std::string `[`FiscalSignOFD`](#group___properties_1gab4bd3b93b20b2ee14fa58281a139117d) | Фискальный признак ОФД
+`bool `[`FM1IsPresent`](#group___properties_1ga0239af188b634d2836ddbdf1e569238d) | ФП1 есть
+`bool `[`FM2IsPresent`](#group___properties_1ga70bec8adfda42e498a4c0618930d6f54) | ФП2 есть
+`int `[`FMBuild`](#group___properties_1ga519684e7b11b3651f41306ab15a15182) | Сборка ФП
+`int `[`FMFlags`](#group___properties_1gaaf74416322daf9f53b3a638c48756358) | Флаги ФП
+`bool `[`FMOverflow`](#group___properties_1ga666512055f658d695f1011a612ad1ed2) | Переполнение ФП
+`int `[`FMResultCode`](#group___properties_1ga9e9f1763bd130be5b6a2467c255ac3ce) | Код ошибки ФП
+`std::time_t `[`FMSoftDate`](#group___properties_1ga311a2f6b050af597b31162679edd076d) | Дата ПО ФП
+`std::string `[`FMSoftVersion`](#group___properties_1ga66dbd8aebd4b9e25729106e9fdde6e41) | Версия ПО ФП
+`int `[`FNCurrentDocument`](#group___properties_1gaff8cbe3832055db6a57b61026fc97164) | Текущий документ ФН
+`int `[`FNDocumentData`](#group___properties_1gad5b5c652f08486943e4361a7368c7e67) | Данные документа ФН
+`int `[`FNLifeState`](#group___properties_1ga542cac64476ec8a6c18a8fc66f751238) | Состояние жизни ФН
+`int `[`FNSessionState`](#group___properties_1ga0431a9a398f15b87ebc5be3bfe399783) | Состояние смены ФН
+`int `[`FNSoftType`](#group___properties_1ga6e04a875c107f886f123ae9e5768c295) | Тип программного обеспечения ФН
+`std::string `[`FNSoftVersion`](#group___properties_1ga6ddd6c8f92b8a13b9656fb683c2cc32d) | ФН версия
+`int `[`FNWarningFlags`](#group___properties_1ga1fae5eee07e5cda77c47e5d681cf181e) | Флаги предупреждения ФН
+`int `[`FontCount`](#group___properties_1gad778b2d8a5b80cc261a2a7d98eff8ff1) | Количество шрифтов
+`int `[`FontType`](#group___properties_1ga531c8f124e4e5e5d5bdffaa9cbd6db4d) | Тип шрифта
+`int `[`FreeRecordInFM`](#group___properties_1ga643ec6da2277ff7ecbb80a8dfc9037d4) | Количество свободных записей в ФП
+`int `[`FreeRegistration`](#group___properties_1ga874f4db4e827ed2dc7f5f810a910ce31) | Количество оставшихся перерегистраций
+`std::string `[`GTIN`](#group___properties_1gaf0f531376f02c18deeebf4db9df632a6) | Код маркировки товара
+`int `[`InfoExchangeStatus`](#group___properties_1ga5b8b805fccc5bc42a108cdff8805ed3a) | Статус информационного обмена
+`std::string `[`INN`](#group___properties_1ga6b484429951e9fc28bd16b9cd87776ab) | ИНН
+`std::string `[`IPAddress`](#group___properties_1ga602f794dea1ade895214d1ab5dd50a2d) | IP адрес
+`bool `[`IsBatteryLow`](#group___properties_1ga4fd0b50eaff821a521ce2be9bb6c296a) | Низкое напряжение на батарее
+`bool `[`IsDrawerOpen`](#group___properties_1ga29b96e6485d097cf49bf1a09c2d67816) | Денежный ящик открыт
+`bool `[`IsEKLZOverflow`](#group___properties_1gac6f00807c1765d454afef247268219de) | Переполнение ЭКЛЗ
+`bool `[`IsFM24HoursOver`](#group___properties_1ga3c936a6db02dec62493c2f92df3beb2c) | 24 часа в ФП кончились
+`bool `[`IsFMSessionOpen`](#group___properties_1ga051332d00aed8ac0ed056dd59da313ea) | Смена в ФП открыта
+`bool `[`IsLastFMRecordCorrupted`](#group___properties_1gabb0930fccf6080f105be132b7440183e) | Последняя запись в ФП испорчена
+`bool `[`IsPrinterLeftSensorFailure`](#group___properties_1ga44df969fd301a1fb54da3a8201c62b5a) | Отказ левого датчика печатающего механизма
+`bool `[`IsPrinterRightSensorFailure`](#group___properties_1gaa2db88a07f2a924e56537180d7a928f2) | Отказ правого датчика печатающего механизма
+`bool `[`JournalRibbonIsPresent`](#group___properties_1gaff74dbdff4aa2bb8c4d8b09304f1c5de) | Рулон операционного журнала есть
+`bool `[`JournalRibbonLever`](#group___properties_1ga2e8b5bd876fd4754bb1b4dd6051872f7) | Рычаг термоголовки операционного журнала
+`bool `[`JournalRibbonOpticalSensor`](#group___properties_1gafaa185f720ddeebb06b3b7a9eb759090) | Оптический датчик операционного журнала
+`std::string `[`KKTRegistrationNumber`](#group___properties_1ga222bf2fe1ebe04dd720ef0d67671d285) | Регистрационный номер ККТ
+`int `[`LastLineNumber`](#group___properties_1ga744b69023c66e796342399773d14a113) | Номер последней линии
+`std::time_t `[`LastSessionDate`](#group___properties_1ga0827c6858dc5645a6939c3a037b7ceba) | Дата последней смены
+`int `[`LastSessionNumber`](#group___properties_1ga6a55f42fec0fe611a871c8ec6629e0db) | Номер последней смены
+`std::string `[`License`](#group___properties_1gac91d0ac1f858504fb2eb207c076ed95b) | Лицензия
+`bool `[`LicenseIsPresent`](#group___properties_1ga3b3faeb91c69362caa1e2a639767af4b) | Лицензия есть
+`bool `[`LidPositionSensor`](#group___properties_1ga51bd1861090b0ecfff029e0038d0e544) | Датчик крышки корпуса
+`std::string `[`LineData`](#group___properties_1ga5bb24c678cca8db303569a2164c605f8) | Графическая информация
+`std::string `[`LineDataHex`](#group___properties_1gabdb1e9f5fa20d7d572f0eed25d08d155) | Графическая информация HEX.
+`int `[`LineNumber`](#group___properties_1gad0a811b2f409073c515f133a987b4121) | Номер линии
+`bool `[`LineSwapBytes`](#group___properties_1gad1556a7bba81b678e3e89292f30ce367) | Переворачивать байты при печати линии
+`int `[`LogicalNumber`](#group___properties_1gac50764c5755aa43bfd580923ed467676) | Номер в зале
+`int `[`MarkingType`](#group___properties_1gabdf9dd0d02784a4ef4bd89730ba496ab) | Тип маркировки товара
+`int `[`MAXValueOfField`](#group___properties_1ga74cddf11c0452fe8becf520cb21078cb) | Максимальное значение поля
+`int `[`MessageCount`](#group___properties_1gaeba57bd8e6d2f8ed15419c3b498f46b3) | Количество сообщений
+`int `[`MessageState`](#group___properties_1ga3199f997c149048e5a26e34b69515de6) | Состояние сообщения
+`int `[`MINValueOfField`](#group___properties_1ga741a2b3527352092cbf617f4061fcf59) | Минимальное значение поля
+`int `[`ModelParamCount`](#group___properties_1ga08bcb3317351607f50aac6bba79abbbd) | Количество параметров модели
+`bool `[`ModelParamNumber`](#group___properties_1ga124f79ea58fdb420bc4a1437f9b9efbe) | Номер параметра модели
+`bool `[`ModelParamValue`](#group___properties_1ga6f731a277019bd7407d1a3d64946f2b1) | Значение параметра модели.
+`std::string `[`NameCashReg`](#group___properties_1gaea5e9e703d3bf84f9471879ceb880ef0) | Название денежного регистра
+`std::string `[`NameCashRegEx`](#group___properties_1ga6a65974f3f3bdaf8033e2910168dca09) | Имя расширенного денежного регистра
+`std::string `[`NameOperationReg`](#group___properties_1gaf64f749f1820789668fb70294a9236d2) | Название операционного регистра
+`int `[`NewPasswordTI`](#group___properties_1ga0bde93863a3542c7504c547c8eebd0c5) | Новый пароль НИ
+`uint32_t `[`NewSCPassword`](#group___properties_1gaeaedc9765c92a31541173e1ae5a90927) | Новый пароль ЦТО
+`bool `[`OFDTicketReceived`](#group___properties_1ga9308989079a8e3e92638c64adff668d4) | Получена ли квитанция из ОФД
+`int `[`OpenDocumentNumber`](#group___properties_1ga082b090db914cc21878bc6b4fa5f429a) | Сквозной номер документа
+`int `[`OperationType`](#group___properties_1gac8de020d0736a035e36292c47458858e) | Тип операции
+`int `[`OperatorNumber`](#group___properties_1ga3a66e87b5b90efab035ce356125493bb) | Порядковый номер оператора, чей пароль был введен
+`uint32_t `[`Password`](#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) | Пароль для исполнения метода драйвера
+`int `[`PaymentItemSign`](#group___properties_1ga8579b8d1cca2f6015428abb95d1f7ff4) | Признак предмета расчета
+`int `[`PaymentTypeSign`](#group___properties_1gadd0f8ac33dacda1e13622262994e253d) | Признак способа расчета
+`bool `[`PointPosition`](#group___properties_1gad35ce9a101ce8cabc9054214d8b7ca54) | Положение точки
+`int `[`PortNumber`](#group___properties_1ga9ae86a3514cba0e464401a23bea14be8) | Номер порта
+`double `[`PowerSourceVoltage`](#group___properties_1gad3c3d9f843fe03bacd59d5ee9381f2be) | Напряжение источника питания
+`bool `[`PresenterIn`](#group___properties_1ga217de8834e31d4a651f97006e0e61481) | Вход накопителя
+`bool `[`PresenterOut`](#group___properties_1ga21ad950d2ade6135462f68403c91cc87) | Выход накопителя
+`int64_t `[`Price`](#group___properties_1gac626984dc492a9261fe787c046582a29) | Цена
+`int `[`PrintBarcodeText`](#group___properties_1ga3b4e13e831759297a0818e4b0ba8f8f3) | Печать текста штрих-кода
+`int `[`PrintWidth`](#group___properties_1ga35d9d2f39eff42283b9815d452292668) | Ширина печати
+`int `[`ProtocolType`](#group___properties_1ga08aea3e5990ace4e5f4209fc6c5ba9e1) | Тип протокола.
+`double `[`Quantity`](#group___properties_1gae814bb9f78a2fe4e9add2ddbec374975) | Количество
+`int `[`QuantityOfOperations`](#group___properties_1gaa28f4dc55a04baf0a2a75fe480b9b134) | Количество операций
+`bool `[`QuantityPointPosition`](#group___properties_1ga8c4ec802038c1c3f6736029e0528a4ab) | Положение точки в количестве
+`int `[`ReceiptNumber`](#group___properties_1ga92a06def2b034c92049049ace2a89f45) | Номер чека
+`bool `[`ReceiptRibbonIsPresent`](#group___properties_1ga1049c26016c17173e49cd96ffa175418) | Рулон чековой ленты есть
+`bool `[`ReceiptRibbonLever`](#group___properties_1gaca0f56870b04ec1d07c17bec2ebefaec) | Рычаг термоголовки чековой ленты
+`bool `[`ReceiptRibbonOpticalSensor`](#group___properties_1gaa2f3c364e88edc530831a57127aa26bf) | Оптический датчик чековой ленты
+`bool `[`ReconnectPort`](#group___properties_1ga6af34a909568335446e745ca8e8dcadc) | Переподключать соединение в случае отсутствия связи.
+`int `[`RegisterNumber`](#group___properties_1gabcb5e2218cd292d08e684f5176279161) | Номер регистра
+`int `[`RegistrationNumber`](#group___properties_1gad883d00ab08f0c16eabfbb842524a7d6) | Количество перерегистраций
+`int `[`RegistrationReasonCode`](#group___properties_1ga01f90fa001f9c26aaa176822b79e13a1) | Код причины перерегистрации
+`bool `[`ReportType`](#group___properties_1ga54b90800c63e7744a7d1c5485f7568ae) | Тип отчёта
+`int `[`ReportTypeInt`](#group___properties_1gafa398ecf9159c774cc9d6bac7589d1c7) | Тип отчета
+`int `[`RequestType`](#group___properties_1ga4f02124cd8c40b0f3b37bb0b79977941) | Тип запроса
+`int `[`ResultCode`](#group___properties_1gaa80cbc9da382cd9be76d05f400556cf5) | Код ошибки
+`std::string `[`ResultCodeDescription`](#group___properties_1ga21bb38376b6409821ac21acdc1e7a311) | Описание кода ошибки
+`std::string `[`RNM`](#group___properties_1gab0ab67d93a73bd04342af7fc26c334c2) | РНМ
+`int `[`RoundingSumm`](#group___properties_1gad369aa0091126bbf115d648b10faadf3) | Сумма округления
+`int `[`RowNumber`](#group___properties_1gac048d4ec406d94f795937f6c98cef123) | Номер ряда
+`int `[`RunningPeriod`](#group___properties_1ga21196e28b3afa8b140f19af1156120d1) | Период прогона
+`uint32_t `[`SCPassword`](#group___properties_1ga055b7a4bb233b13f89be9a1f66b64891) | Пароль ЦТО.
+`std::string `[`SerialNumber`](#group___properties_1gaa32777d960697ab6c945a6501b1827fe) | Заводской номер
+`int `[`SessionNumber`](#group___properties_1gaf553f965df1812894895877cb4d43da0) | Номер смены
+`bool `[`ShowProgress`](#group___properties_1gaaefa0960a59890f92368f03fb796e26b) | Показывать прогресс
+`bool `[`SkipPrint`](#group___properties_1ga4e67b10329adca88a8f624588db0f850) | Не печатать чек
+`int `[`SKNOStatus`](#group___properties_1ga2ee36a0c5ea7bdc08ec9227bfded5964) | Статус СКНО
+`bool `[`SlipDocumentIsMoving`](#group___properties_1ga3bc36beefe338b84037d611151520c58) | Подкладной документ проходит
+`bool `[`SlipDocumentIsPresent`](#group___properties_1ga64edbded5f00be83bcb2df674966ad4d) | Подкладной документ есть
+`std::string `[`StringForPrinting`](#group___properties_1ga6464258ce5e87133cb41f79db27213b5) | Строка для печати
+`int `[`StringQuantity`](#group___properties_1ga1e085fa78324a8a1f3641c3dc268ea06) | Количество строк
+`int64_t `[`Summ1`](#group___properties_1ga3b78ea2fbea5d412d5a1b8e1c64f1d29) | Сумма1.
+`int64_t `[`Summ10`](#group___properties_1gac32b675993b12f9f363654ed6f883dc0) | Сумма10.
+`int64_t `[`Summ11`](#group___properties_1ga7fd22c7997758962c197d46de61eeffe) | Сумма11.
+`int64_t `[`Summ12`](#group___properties_1ga938dad2c1564af35e514989dc4296625) | Сумма12.
+`int64_t `[`Summ13`](#group___properties_1ga61a458c2448665929f94045992b4f7fe) | Сумма13.
+`int64_t `[`Summ14`](#group___properties_1ga5bccaa379c46bbb5a49b0ff18167156d) | Сумма14.
+`int64_t `[`Summ15`](#group___properties_1ga1d5b05fefc64523cc5de518e30703951) | Сумма15.
+`int64_t `[`Summ16`](#group___properties_1gab578653a3da1248e92b5c4a1e572446c) | Сумма16.
+`bool `[`Summ1Enabled`](#group___properties_1ga7ea720f192e5048458edfc4113c76387) | Сумма1 вкл
+`int64_t `[`Summ2`](#group___properties_1gae72561e31be15f48c238c6d405237446) | Сумма2.
+`int64_t `[`Summ3`](#group___properties_1ga6aa74e872033dd4becbfb8a7eb10fec8) | Сумма3.
+`int64_t `[`Summ4`](#group___properties_1ga1427c65b8ab695dc9acfe81b6ad29a7c) | Сумма4.
+`int64_t `[`Summ5`](#group___properties_1gaaa413f918ef3ce78926c42b4849aaae5) | Сумма5.
+`int64_t `[`Summ6`](#group___properties_1gacadcc50af0653404274b90cd6aa16f1c) | Сумма6.
+`int64_t `[`Summ7`](#group___properties_1gabcf5ffaf4ad76016ce20f3e73c361796) | Сумма7.
+`int64_t `[`Summ8`](#group___properties_1gad0454ca0bbf08b3afd37d2eb0570b254) | Сумма8.
+`int64_t `[`Summ9`](#group___properties_1gaa25f0adf4dd0ef8493899cfdefaede2d) | Сумма9.
+`int `[`SwapBytesMode`](#group___properties_1gaf01e4c0410b7684daf7fef29eb54cb07) | Режим переворачивания байта
+`uint32_t `[`SysAdminPassword`](#group___properties_1gad42a337ed27635456e0329b2836ea2fa) | Пароль системного администратора.
+`std::string `[`TableName`](#group___properties_1gaef22f403b4d48bf4bf7b733ab4e65279) | Название таблицы
+`int `[`TableNumber`](#group___properties_1gad68b86360e0bb5c873486657593dc0d2) | Номер таблицы
+`int `[`TagID`](#group___properties_1ga279fcccff50e14570aa7c10f8ec3d831) | Идентификатор STLV-тега
+`int `[`TagNumber`](#group___properties_1gabe8221e301f5a8f0a240ba10de05ed5f) | Номер тега
+`int `[`TagType`](#group___properties_1ga9d13eb74d5ea42cb2e3a14a7f2ee1822) | Тип тега
+`std::string `[`TagValueBin`](#group___properties_1gaad248f6356391a221b66b26ab437540e) | Значение тега с бинарными данными
+`std::time_t `[`TagValueDateTime`](#group___properties_1ga85f591e34184b62d10463f943706c40a) | Значение тега с датой и временем
+`double `[`TagValueFVLN`](#group___properties_1gaec5ab07f394d955b02af1409214e2e66) | Значение тега с плавающей запятой
+`int `[`TagValueInt`](#group___properties_1ga2225c0cc66cd59ff7ae4e3311c98deff) | Значение целочисленного тега
+`int `[`TagValueLength`](#group___properties_1gab98ffdfbf5de1d6531ef117740378f21) | Количество байт длины значения тега
+`std::string `[`TagValueStr`](#group___properties_1gad7a895238bbb2dc60630f7f1107f9ce2) | Строковое значение тега
+`int `[`Tax1`](#group___properties_1ga3b9ea82ac2519a8e9d835df83ec7a5b1) | Налог1.
+`int `[`Tax2`](#group___properties_1gab3463493b1f908451766ff50536680c2) | Налог2.
+`int `[`Tax3`](#group___properties_1ga27a6a3f63052954ba8bf8743bd6e1fea) | Налог3.
+`int `[`Tax4`](#group___properties_1ga12902f137b37325f78b19a17f9b5b1a8) | Налог4.
+`int `[`TaxType`](#group___properties_1ga9d77bd41c785a8738cb015c4824b342f) | Код налогообложения
+`int64_t `[`TaxValue`](#group___properties_1ga1614328b324a50e74b7601e2255e84af) | Сумма налога
+`int64_t `[`TaxValue1`](#group___properties_1gaab81feb3f7dad4d277ae24ba9858caa9) | Значение налога 1.
+`int64_t `[`TaxValue2`](#group___properties_1ga2338801f6d30e903009b377c7ff15e38) | Значение налога 2.
+`int64_t `[`TaxValue3`](#group___properties_1ga91a8e70fcf9f598a3ad6608f6119bc00) | Значение налога 3.
+`int64_t `[`TaxValue4`](#group___properties_1gaf97f61e092455223ca53ee90bceb9a1f) | Значение налога 4.
+`int64_t `[`TaxValue5`](#group___properties_1ga4245895b0baa243241ce9dbde46c956f) | Значение налога 5.
+`int64_t `[`TaxValue6`](#group___properties_1gaab60ad9b855484028103df3b7d05801d) | Значение налога 6.
+`bool `[`TaxValueEnabled`](#group___properties_1gab43c70068f2161777d97b26b7b586c52) | Значение налога1 вкл
+`int `[`TCPPort`](#group___properties_1ga166035cf8962a2b2f63580742cb94dd6) | Порт TCP.
+`std::time_t `[`Time`](#group___properties_1gab79182d92947d482f5416b0869d8ca96) | Время
+`std::time_t `[`Time2`](#group___properties_1gaae83c7d5b17dc251e6d2a16b11bbe609) | Время2.
+`int `[`Timeout`](#group___properties_1gaff72342cdd17b70e3492fea137e098a2) | Тайм-аут приема байта
+`std::string `[`TimeStr`](#group___properties_1gaf1b548156a331805cb75ad375a9c01ef) | Время cтрока
+`std::vector< uint8_t > `[`TLVData`](#group___properties_1ga6af40dabb609ba89f9a173f0c09ff563) | Данные TLV.
+`std::string `[`TransferBytes`](#group___properties_1ga2544be7b682bacc0635b22e9d850db91) | Посылаемые байты
+`bool `[`TypeOfLastEntryFM`](#group___properties_1ga17c9da66f4d43c074e436b9226365237) | Тип последней записи ФП
+`bool `[`TypeOfSumOfEntriesFM`](#group___properties_1ga15bf4da50ad8b73df6b8e524701b0779) | Тип суммы записей ФП
+`int `[`UCodePage`](#group___properties_1gafdb1c7155b329a55fc5d748d21fb8c69) | Кодовая страница
+`std::string `[`UDescription`](#group___properties_1ga24f47dd70f42fa150d3c86b7e5e563a8) | Название устройства
+`int `[`UMajorProtocolVersion`](#group___properties_1gadf85fa929a78d9a159581ede8d44410c) | Версия протокола
+`int `[`UMajorType`](#group___properties_1ga1a25392080f3d6898d7a8f003c2b8954) | Тип устрйоства
+`int `[`UMinorProtocolVersion`](#group___properties_1ga3c466baf35a25fe4ae39e09863598263) | Подверсия протокола
+`int `[`UMinorType`](#group___properties_1ga7d0cfe2ce2667717908baeddccb08c09) | Подтип устройства
+`int `[`UModel`](#group___properties_1ga62703cf9187afe6acfdbc2e90c97d185) | Модель устройства
+`bool `[`UseIPAddress`](#group___properties_1ga4f6e6c91a01d4ea7977c718222d278b3) | Использовать IP адрес
+`bool `[`UseJournalRibbon`](#group___properties_1ga388b9d3758d551e62bf07a981ae564ab) | Использовать ленту операционного журнала
+`bool `[`UseReceiptRibbon`](#group___properties_1ga68f90c0a96ac48b90b078d1a02bb47b9) | Использовать чековую ленту
+`bool `[`UseSlipDocument`](#group___properties_1gaaf34291bc156ce429d52a6d11c4a39d3) | Использовать подкладной документ
+`int `[`ValueOfFieldInteger`](#group___properties_1ga05a9bf198ba74a0e9a073c6b1b98a950) | Значение поля целое
+`std::string `[`ValueOfFieldString`](#group___properties_1ga1fdc714fb8b2e2b9bcbb46693df3f0b7) | Значение поля строка
+`int `[`WaitForPrintingDelay`](#group___properties_1gae78871457f286240fde576cd9be0602a) | Задержка ожидания печати.
+`int `[`WorkMode`](#group___properties_1ga74ca576dec504e454333aacb1bd40f1f) | Режим работы
 `enum `[`Barcode2DType`](#classclassic__interface_1a0288d8d3ab3c5b4a1fc256414a6b6cb8) | The Barcode2DType enum.
 `enum `[`BarcodeLineType`](#classclassic__interface_1a5c1f7e49f3f600dc822a4ce86f452b41) | The BarcodeLineType enum Тип штрих-кода для метода PrintBacodeLine.
 `enum `[`BarcodeTextPosition`](#classclassic__interface_1a564410b88723f47b06580380f8a67b16) | The BarcodeTextPosition enum Положение текста при печати штрих-кода. Используется методами [PrintBarcodeLine](Methods#group___base_methods_1ga5a19e7e0593b11752c67db3ed75acf63).
@@ -360,7 +360,7 @@
 
 Используется методами: [Print2DBarcode](Methods#group___base_methods_1ga3f44da1d9ef61dfd488ae5a91ef2378c), [LoadAndPrint2DBarcode](Methods#group___base_methods_1ga444bdaa69dbfaec59edfc2c369d049c1)
 
-Методы доступа: [Get_BarcodeParameter4](Getters_Setters#group___properties_1gaddea6c45388afdfe4a1216a96a1ceb1d), [Set_BarcodeParameter4](Getters_Setters#group___properties_1gabbf5fe540a2f0929723267c2fce84c86)
+Методы доступа: [Get_BarcodeParameter4](#group___properties_1gaddea6c45388afdfe4a1216a96a1ceb1d), [Set_BarcodeParameter4](#group___properties_1gabbf5fe540a2f0929723267c2fce84c86)
 
 ####  int BarcodeParameter5<a name="group___properties_1ga273087d96bff363719e6553794b81b52"></a> 
 
@@ -371,7 +371,7 @@
 
 Используется методами: [Print2DBarcode](Methods#group___base_methods_1ga3f44da1d9ef61dfd488ae5a91ef2378c), [LoadAndPrint2DBarcode](Methods#group___base_methods_1ga444bdaa69dbfaec59edfc2c369d049c1)
 
-Методы доступа: [Get_BarcodeParameter5](Getters_Setters#group___properties_1ga81fdff3ec41bc20a63b8cf67aef69f0f), [Set_BarcodeParameter5](Getters_Setters#group___properties_1ga26e9d9cbaff0ff639584776ffc16ca08)
+Методы доступа: [Get_BarcodeParameter5](#group___properties_1ga81fdff3ec41bc20a63b8cf67aef69f0f), [Set_BarcodeParameter5](#group___properties_1ga26e9d9cbaff0ff639584776ffc16ca08)
 
 ####  int BarcodeStartBlockNumber<a name="group___properties_1gafa9e3d69d6f11d9872fb8ea9e2ed20a5"></a> 
 
@@ -381,7 +381,7 @@
 
 Используется методами: [Print2DBarcode](Methods#group___base_methods_1ga3f44da1d9ef61dfd488ae5a91ef2378c), [LoadAndPrint2DBarcode](Methods#group___base_methods_1ga444bdaa69dbfaec59edfc2c369d049c1)
 
-Методы доступа: [Get_BarcodeStartBlockNumber](Getters_Setters#group___properties_1gaac353e221a0e716c11076bca6fae014d), [Set_BarcodeStartBlockNumber](Getters_Setters#group___properties_1gaaef408f83c452f9fb2f3b7c134709146)
+Методы доступа: [Get_BarcodeStartBlockNumber](#group___properties_1gaac353e221a0e716c11076bca6fae014d), [Set_BarcodeStartBlockNumber](#group___properties_1gaaef408f83c452f9fb2f3b7c134709146)
 
 ####  int BarcodeType<a name="group___properties_1gaf910ba9077524c95e29fc7a5c2e66e6b"></a> 
 
@@ -411,7 +411,7 @@
 
 Используется методами: [PrintBarcodeGraph](#group___unimplemented_1gab194de7288cd6808c801f96b3470d412), [PrintBarcodeLine](Methods#group___base_methods_1ga5a19e7e0593b11752c67db3ed75acf63), [Print2DBarcode](Methods#group___base_methods_1ga3f44da1d9ef61dfd488ae5a91ef2378c)
 
-Методы доступа: [Get_BarcodeType](Getters_Setters#group___properties_1gaf8eb0e6e2b5800ac56ad46a902829adb), [Set_BarcodeType](Getters_Setters#group___properties_1gad86e3a48a772aaeb03352858d1e1a964)
+Методы доступа: [Get_BarcodeType](#group___properties_1gaf8eb0e6e2b5800ac56ad46a902829adb), [Set_BarcodeType](Getters_Setters#group___properties_1gad86e3a48a772aaeb03352858d1e1a964)
 
 ####  int BarWidth<a name="group___properties_1ga5ac91eeb16ee2b4d1dbf05d2a17a193b"></a> 
 
@@ -465,7 +465,7 @@
 
 Блок данных для загрузки, в виде HEX строки
 
-HEX строка, при передаче преобразуется в двоичные данные и помещается в [BlockData](Getters_Setters#group___properties_1gafcbf4dd6dd67abe7ea7666a64a6cac00)
+HEX строка, при передаче преобразуется в двоичные данные и помещается в [BlockData](#group___properties_1gafcbf4dd6dd67abe7ea7666a64a6cac00)
 
 Методы доступа: [Get_BlockDataHex](Getters_Setters#group___properties_1ga59ea2c46eb1da0e799dda6ab1335b8ba), [Set_BlockDataHex](Getters_Setters#group___properties_1ga83686a05c0960ce3b482e2dcceb4a594)
 
@@ -821,7 +821,7 @@ EmailПользователя
 
 Описание устройства
 
-Свойство содержит строку с описанием кода внутреннего устройства ККМ (см. описание свойства [DeviceCode](Getters_Setters#group___properties_1gad7c51d2b274bf1494a0d60720ac94d10)).
+Свойство содержит строку с описанием кода внутреннего устройства ККМ (см. описание свойства [DeviceCode](#group___properties_1gad7c51d2b274bf1494a0d60720ac94d10)).
 
 Модифицируется методами: [GetData](Methods#group___base_methods_1ga5c4e6bdc276abc65fb1c077f08fd0202)
 
@@ -965,7 +965,7 @@ Cтрока с версией драйвера.
 
 Описание подрежима ККМ
 
-Свойство содержит строку с описанием на русском языке подрежима ККМ (см. столбец «Описание подрежима ККМ» в описании свойства [ECRAdvancedMode](Getters_Setters#group___properties_1ga9260d083cef522c0fdf65497048473ff))
+Свойство содержит строку с описанием на русском языке подрежима ККМ (см. столбец «Описание подрежима ККМ» в описании свойства [ECRAdvancedMode](#group___properties_1ga9260d083cef522c0fdf65497048473ff))
 
 Методы доступа: [Get_ECRAdvancedModeDescription](Getters_Setters#group___properties_1ga069d25ea07100e0ccca087e8a01710da)
 
@@ -985,7 +985,7 @@ Cтрока с версией драйвера.
 
 Флаги ККМ
 
-Признаки (флаги) ККМ. Раскладывается в следующее битовое поле: [JournalRibbonIsPresent](Getters_Setters#group___properties_1gaff74dbdff4aa2bb8c4d8b09304f1c5de), [ReceiptRibbonIsPresent](Getters_Setters#group___properties_1ga1049c26016c17173e49cd96ffa175418) , [SlipDocumentIsPresent](Getters_Setters#group___properties_1ga64edbded5f00be83bcb2df674966ad4d), [SlipDocumentIsMoving](Getters_Setters#group___properties_1ga3bc36beefe338b84037d611151520c58), [PointPosition](Getters_Setters#group___properties_1gad35ce9a101ce8cabc9054214d8b7ca54), [EKLZIsPresent](Getters_Setters#group___properties_1ga1e89a55941f34ac8e05dbbae2c1990d9), [JournalRibbonOpticalSensor](Getters_Setters#group___properties_1gafaa185f720ddeebb06b3b7a9eb759090), [ReceiptRibbonOpticalSensor](Getters_Setters#group___properties_1gaa2f3c364e88edc530831a57127aa26bf), [JournalRibbonLever](Getters_Setters#group___properties_1ga2e8b5bd876fd4754bb1b4dd6051872f7), [ReceiptRibbonLever](Getters_Setters#group___properties_1gaca0f56870b04ec1d07c17bec2ebefaec), [LidPositionSensor](Getters_Setters#group___properties_1ga51bd1861090b0ecfff029e0038d0e544), [IsDrawerOpen](Getters_Setters#group___properties_1ga29b96e6485d097cf49bf1a09c2d67816), [IsPrinterRightSensorFailure](Getters_Setters#group___properties_1gaa2db88a07f2a924e56537180d7a928f2), [IsPrinterLeftSensorFailure](Getters_Setters#group___properties_1ga44df969fd301a1fb54da3a8201c62b5a), [IsEKLZOverflow](Getters_Setters#group___properties_1gac6f00807c1765d454afef247268219de), [QuantityPointPosition](Getters_Setters#group___properties_1ga8c4ec802038c1c3f6736029e0528a4ab).
+Признаки (флаги) ККМ. Раскладывается в следующее битовое поле: [JournalRibbonIsPresent](#group___properties_1gaff74dbdff4aa2bb8c4d8b09304f1c5de), [ReceiptRibbonIsPresent](#group___properties_1ga1049c26016c17173e49cd96ffa175418) , [SlipDocumentIsPresent](#group___properties_1ga64edbded5f00be83bcb2df674966ad4d), [SlipDocumentIsMoving](#group___properties_1ga3bc36beefe338b84037d611151520c58), [PointPosition](#group___properties_1gad35ce9a101ce8cabc9054214d8b7ca54), [EKLZIsPresent](#group___properties_1ga1e89a55941f34ac8e05dbbae2c1990d9), [JournalRibbonOpticalSensor](#group___properties_1gafaa185f720ddeebb06b3b7a9eb759090), [ReceiptRibbonOpticalSensor](#group___properties_1gaa2f3c364e88edc530831a57127aa26bf), [JournalRibbonLever](#group___properties_1ga2e8b5bd876fd4754bb1b4dd6051872f7), [ReceiptRibbonLever](#group___properties_1gaca0f56870b04ec1d07c17bec2ebefaec), [LidPositionSensor](#group___properties_1ga51bd1861090b0ecfff029e0038d0e544), [IsDrawerOpen](#group___properties_1ga29b96e6485d097cf49bf1a09c2d67816), [IsPrinterRightSensorFailure](#group___properties_1gaa2db88a07f2a924e56537180d7a928f2), [IsPrinterLeftSensorFailure](#group___properties_1ga44df969fd301a1fb54da3a8201c62b5a), [IsEKLZOverflow](#group___properties_1gac6f00807c1765d454afef247268219de), [QuantityPointPosition](#group___properties_1ga8c4ec802038c1c3f6736029e0528a4ab).
 
 Методы доступа: [Get_ECRFlags](Getters_Setters#group___properties_1ga05e14863b5721f155c0f95f79483a893)
 
@@ -1050,7 +1050,7 @@ Cтрока с версией драйвера.
 
 Статус режима
 
-Свойство содержит номер статуса текущего режима ККМ. Может использоваться вместо свойства [ECRMode8Status](Getters_Setters#group___properties_1ga70a3383d7c63181fb9e91029fdf60409), так как является его «расширенной» версией для описания статуса не только 8-го режима, но и всех остальных Находясь в режимах 8, 13 и 14, ККМ может быть в одном из состояний: 
+Свойство содержит номер статуса текущего режима ККМ. Может использоваться вместо свойства [ECRMode8Status](#group___properties_1ga70a3383d7c63181fb9e91029fdf60409), так как является его «расширенной» версией для описания статуса не только 8-го режима, но и всех остальных Находясь в режимах 8, 13 и 14, ККМ может быть в одном из состояний: 
 Статус режима|Режим 8|Режим 13|Режим 14
 --------- | --------- | --------- | ---------
 0|Открыт документ продажи|Открыт фискальный подкладной документ продажи|Ожидание загрузки ПД
@@ -1303,14 +1303,14 @@ FALSE – ФП2 нет, TRUE – ФП2 есть.
 
 № бита  |значение  |соответствующее свойство
 --------- | --------- | ---------
-0  |признак наличия ФП 1  |[FM1IsPresent](Getters_Setters#group___properties_1ga0239af188b634d2836ddbdf1e569238d)
-1  |признак наличия ФП 2  |[FM2IsPresent](Getters_Setters#group___properties_1ga70bec8adfda42e498a4c0618930d6f54)
-2  |признак введённой лицензии  |[LicenseIsPresent](Getters_Setters#group___properties_1ga3b3faeb91c69362caa1e2a639767af4b)
-3  |признак переполнения ФП  |[FMOverflow](Getters_Setters#group___properties_1ga666512055f658d695f1011a612ad1ed2)
-4  |признак пониженного напряжения на батарейке ФП  |[IsBatteryLow](Getters_Setters#group___properties_1ga4fd0b50eaff821a521ce2be9bb6c296a)
-5  |признак испорченности последней записи ФП  |[IsLastFMRecordCorrupted](Getters_Setters#group___properties_1gabb0930fccf6080f105be132b7440183e)
-6  |признак того, что последняя запись в ФП испорчена  |[IsFMSessionOpen](Getters_Setters#group___properties_1ga051332d00aed8ac0ed056dd59da313ea)
-7  |признак того, что 24 часа в ФП истекли  |[IsFM24HoursOver](Getters_Setters#group___properties_1ga3c936a6db02dec62493c2f92df3beb2c)
+0  |признак наличия ФП 1  |[FM1IsPresent](#group___properties_1ga0239af188b634d2836ddbdf1e569238d)
+1  |признак наличия ФП 2  |[FM2IsPresent](#group___properties_1ga70bec8adfda42e498a4c0618930d6f54)
+2  |признак введённой лицензии  |[LicenseIsPresent](#group___properties_1ga3b3faeb91c69362caa1e2a639767af4b)
+3  |признак переполнения ФП  |[FMOverflow](#group___properties_1ga666512055f658d695f1011a612ad1ed2)
+4  |признак пониженного напряжения на батарейке ФП  |[IsBatteryLow](#group___properties_1ga4fd0b50eaff821a521ce2be9bb6c296a)
+5  |признак испорченности последней записи ФП  |[IsLastFMRecordCorrupted](#group___properties_1gabb0930fccf6080f105be132b7440183e)
+6  |признак того, что последняя запись в ФП испорчена  |[IsFMSessionOpen](#group___properties_1ga051332d00aed8ac0ed056dd59da313ea)
+7  |признак того, что 24 часа в ФП истекли  |[IsFM24HoursOver](#group___properties_1ga3c936a6db02dec62493c2f92df3beb2c)
 
 Методы доступа: [Get_FMFlags](Getters_Setters#group___properties_1ga3b37683f24f936d9d601b5cef73bfe86)
 
@@ -1794,7 +1794,7 @@ TRUE – крышка корпуса не установлена; FALSE – кр
 
 Графическая информация HEX.
 
-Преобразуем преобразует строку вида "AA BB CC" в двоичные данные и помещает в [LineData](Getters_Setters#group___properties_1ga5bb24c678cca8db303569a2164c605f8)
+Преобразуем преобразует строку вида "AA BB CC" в двоичные данные и помещает в [LineData](#group___properties_1ga5bb24c678cca8db303569a2164c605f8)
 
 Методы доступа: [Get_LineDataHex](Getters_Setters#group___properties_1gadf9fe2cc76121f9c3b742560d368c7e2), [Set_LineDataHex](Getters_Setters#group___properties_1gafef4a6a65375284f698706aae0be8e6e)
 
@@ -1844,7 +1844,7 @@ TRUE – крышка корпуса не установлена; FALSE – кр
 
 Максимальное значение поля
 
-Максимальное значение поля внутренней таблицы настроек ККМ, если данное поле типа BIN (числовое) (см. свойство [FieldType](Getters_Setters#group___properties_1gac4606d6530ecebd5a3ef1ce16b195a37)).
+Максимальное значение поля внутренней таблицы настроек ККМ, если данное поле типа BIN (числовое) (см. свойство [FieldType](#group___properties_1gac4606d6530ecebd5a3ef1ce16b195a37)).
 
 Методы доступа: [Get_MAXValueOfField](Getters_Setters#group___properties_1gae97cbbf1690879fb042abfbe092c106a)
 
@@ -1878,7 +1878,7 @@ TRUE – крышка корпуса не установлена; FALSE – кр
 
 Минимальное значение поля
 
-Минимальное значение поля внутренней таблицы настроек ККМ, если данное поле типа BIN (числовое) (см. свойство [FieldType](Getters_Setters#group___properties_1gac4606d6530ecebd5a3ef1ce16b195a37)).
+Минимальное значение поля внутренней таблицы настроек ККМ, если данное поле типа BIN (числовое) (см. свойство [FieldType](#group___properties_1gac4606d6530ecebd5a3ef1ce16b195a37)).
 
 Методы доступа: [Get_MINValueOfField](Getters_Setters#group___properties_1gab60d7c42110432d8a52ca682fc62d3f0)
 
@@ -2722,7 +2722,7 @@ FALSE – подкладного документа нет, TRUE – подкл�
 
 Используется методами: [SysAdminCancelCheck](Methods#group___base_methods_1ga2a018a7ab6cb289b1af74fb2048a6e76), службой EoD 
 
-**See also**: [AutoEoD](Getters_Setters#group___properties_1gae17ff90b0d20fbdac4f125047c20744d)
+**See also**: [AutoEoD](#group___properties_1gae17ff90b0d20fbdac4f125047c20744d)
 
 ####  std::string TableName<a name="group___properties_1gaef22f403b4d48bf4bf7b733ab4e65279"></a>  
 
@@ -2730,7 +2730,7 @@ FALSE – подкладного документа нет, TRUE – подкл�
 
 Наименование внутренней таблицы настроек ККМ – строка символов в кодировке WIN1251.
 
-Возможные значения см [TableNumber](Getters_Setters#group___properties_1gad68b86360e0bb5c873486657593dc0d2)
+Возможные значения см [TableNumber](#group___properties_1gad68b86360e0bb5c873486657593dc0d2)
 
 Используется методами: [GetTableStruct](Methods#group___base_methods_1ga13f81d22b3c18b32d548884355cf1c51)
 
@@ -3069,7 +3069,7 @@ FALSE – подкладного документа нет, TRUE – подкл�
 
 Время cтрока
 
-Строковое представление свойства [Time](Getters_Setters#group___properties_1gab79182d92947d482f5416b0869d8ca96)
+Строковое представление свойства [Time](#group___properties_1gab79182d92947d482f5416b0869d8ca96)
 
 Методы доступа: [Get_TimeStr](Getters_Setters#group___properties_1ga7b4c3d230b87ec950f25e79ffb3ccb7f), [Set_TimeStr](Getters_Setters#group___properties_1gaefa193f1e5b85556f395ed3f698961e6)
 
@@ -3262,9 +3262,9 @@ FALSE – не производить операцию над подкладны
 
 Значение поля целое
 
-Значение поля внутренней таблицы настроек ККМ, если данное поле типа BIN (числовое)(см. свойство [FieldType](Getters_Setters#group___properties_1gac4606d6530ecebd5a3ef1ce16b195a37)).
+Значение поля внутренней таблицы настроек ККМ, если данное поле типа BIN (числовое)(см. свойство [FieldType](#group___properties_1gac4606d6530ecebd5a3ef1ce16b195a37)).
 
-Диапазон значений: минимальное – см. свойство [MINValueOfField](Getters_Setters#group___properties_1ga741a2b3527352092cbf617f4061fcf59), максимальное – см. свойство [MAXValueOfField](Getters_Setters#group___properties_1ga74cddf11c0452fe8becf520cb21078cb).
+Диапазон значений: минимальное – см. свойство [MINValueOfField](#group___properties_1ga741a2b3527352092cbf617f4061fcf59), максимальное – см. свойство [MAXValueOfField](#group___properties_1ga74cddf11c0452fe8becf520cb21078cb).
 
 Используется методами: [WriteTable](Methods#group___base_methods_1ga83df009f846e41e399a47f4e2c843a97)
 
@@ -3276,7 +3276,7 @@ FALSE – не производить операцию над подкладны
 
 Значение поля строка
 
-Значение поля внутренней таблицы настроек ККМ, если данное поле типа CHAR (строка) (см. свойство [FieldType](Getters_Setters#group___properties_1gac4606d6530ecebd5a3ef1ce16b195a37)).
+Значение поля внутренней таблицы настроек ККМ, если данное поле типа CHAR (строка) (см. свойство [FieldType](#group___properties_1gac4606d6530ecebd5a3ef1ce16b195a37)).
 
 Используется методами: [WriteTable](Methods#group___base_methods_1ga83df009f846e41e399a47f4e2c843a97)
 
