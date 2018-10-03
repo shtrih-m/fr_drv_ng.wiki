@@ -298,7 +298,7 @@
 
 Задает выравнивание штрих-кода
 
-Используется методами: [PrintBarcodeGraph](#group___unimplemented_1gab194de7288cd6808c801f96b3470d412), [PrintBarcodeLine](Methods#group___base_methods_1ga5a19e7e0593b11752c67db3ed75acf63).
+Используется методами: [PrintBarcodeGraph](Unimplemented-Methods#group___unimplemented_1gab194de7288cd6808c801f96b3470d412), [PrintBarcodeLine](Methods#group___base_methods_1ga5a19e7e0593b11752c67db3ed75acf63).
 
 Методы доступа: [Get_BarcodeAlignment](Getters_Setters#group___properties_1gaee6a7370f26eeca6aa66a5ff6e9bac79), [Set_BarcodeAlignment](Getters_Setters#group___properties_1ga4e0534c902d65a2b639a04cbef2ed3d5)
 
@@ -308,7 +308,7 @@
 
 Используется методами: [Print2DBarcode](Methods#group___base_methods_1ga3f44da1d9ef61dfd488ae5a91ef2378c)
 
-Методы доступа: [Get_BarcodeDataLength](Getters_Setters#group___properties_1gade2d8050d415653b931210107b9fcbd4), [Set_BarcodeDataLength](#group___unimplemented_1gaa642aac54f8e5c80fbb3df0a426c5986)
+Методы доступа: [Get_BarcodeDataLength](Getters_Setters#group___properties_1gade2d8050d415653b931210107b9fcbd4), [Set_BarcodeDataLength](Unimplemented-Methods#group___unimplemented_1gaa642aac54f8e5c80fbb3df0a426c5986)
 
 ####  std::string BarcodeHex<a name="group___properties_1gad263ba2d96725b0dfee632ae47022fb8"></a> 
 
@@ -389,7 +389,7 @@
 
 Задает тип штрих-кода. Допустимые значения:
 
-Для методов [PrintBarcodeGraph](#group___unimplemented_1gab194de7288cd6808c801f96b3470d412), [PrintBarcodeLine](Methods#group___base_methods_1ga5a19e7e0593b11752c67db3ed75acf63):
+Для методов [PrintBarcodeGraph](Unimplemented-Methods#group___unimplemented_1gab194de7288cd6808c801f96b3470d412), [PrintBarcodeLine](Methods#group___base_methods_1ga5a19e7e0593b11752c67db3ed75acf63):
 
 Значение свойства  |Тип штрих-кода
 --------- | ---------
@@ -409,7 +409,7 @@
 2  |AZTEC
 3  |QR code
 
-Используется методами: [PrintBarcodeGraph](#group___unimplemented_1gab194de7288cd6808c801f96b3470d412), [PrintBarcodeLine](Methods#group___base_methods_1ga5a19e7e0593b11752c67db3ed75acf63), [Print2DBarcode](Methods#group___base_methods_1ga3f44da1d9ef61dfd488ae5a91ef2378c)
+Используется методами: [PrintBarcodeGraph](Unimplemented-Methods#group___unimplemented_1gab194de7288cd6808c801f96b3470d412), [PrintBarcodeLine](Methods#group___base_methods_1ga5a19e7e0593b11752c67db3ed75acf63), [Print2DBarcode](Methods#group___base_methods_1ga3f44da1d9ef61dfd488ae5a91ef2378c)
 
 Методы доступа: [Get_BarcodeType](Getters_Setters#group___properties_1gaf8eb0e6e2b5800ac56ad46a902829adb), [Set_BarcodeType](Getters_Setters#group___properties_1gad86e3a48a772aaeb03352858d1e1a964)
 
@@ -419,7 +419,7 @@
 
 Задает ширину штриха в точках. Рекомендуемое значение – 2.
 
-Используется методами: [PrintBarcodeGraph](#group___unimplemented_1gab194de7288cd6808c801f96b3470d412), [PrintBarcodeLine](Methods#group___base_methods_1ga5a19e7e0593b11752c67db3ed75acf63).
+Используется методами: [PrintBarcodeGraph](Unimplemented-Methods#group___unimplemented_1gab194de7288cd6808c801f96b3470d412), [PrintBarcodeLine](Methods#group___base_methods_1ga5a19e7e0593b11752c67db3ed75acf63).
 
 Методы доступа: [Get_BarWidth](Getters_Setters#group___properties_1gab81bb6a87d1524fd20da524494fc3dd6), [Set_BarWidth](Getters_Setters#group___properties_1ga06461d9fdd712a1b7fde16634be1a531)
 
@@ -1784,11 +1784,11 @@ TRUE – крышка корпуса не установлена; FALSE – кр
 
 Графическая информация
 
-Строка символов, в которую были преобразованы точки некоторой строки графического изображения, записываемого в ККМ (когда используется методами [LoadLineData](#group___unimplemented_1ga0bd1c880b992c2c7a79a2e6726e94751), [LoadLineDataEx](#group___unimplemented_1gaf2684f884f889663b3fc5f7d5f15e46c) и [PrintLine](Methods#group___base_methods_1ga822f62333ad62e9e0bc861a12da07f9f)), и строка символов, в которую были преобразованы все точки графического изображения, записываемого в ККМ (в случае метода [WideLoadLineData](#group___unimplemented_1gafcea40ff13608bb6532f189d6693da45)). Длина строки: для методов [LoadLineData](#group___unimplemented_1ga0bd1c880b992c2c7a79a2e6726e94751) и [LoadLineDataEx](#group___unimplemented_1gaf2684f884f889663b3fc5f7d5f15e46c) – 40 символов (каждый символ описывает 8 пикселей); для метода [WideLoadLineData](#group___unimplemented_1gafcea40ff13608bb6532f189d6693da45) – размер зависит от размера изображения, но не превышает 48 кбайт. Если соответствующий бит «0» – точки нет, если же бит «1» – точка есть.
+Строка символов, в которую были преобразованы точки некоторой строки графического изображения, записываемого в ККМ (когда используется методами [LoadLineData](Unimplemented-Methods#group___unimplemented_1ga0bd1c880b992c2c7a79a2e6726e94751), [LoadLineDataEx](Unimplemented-Methods#group___unimplemented_1gaf2684f884f889663b3fc5f7d5f15e46c) и [PrintLine](Methods#group___base_methods_1ga822f62333ad62e9e0bc861a12da07f9f)), и строка символов, в которую были преобразованы все точки графического изображения, записываемого в ККМ (в случае метода [WideLoadLineData](Unimplemented-Methods#group___unimplemented_1gafcea40ff13608bb6532f189d6693da45)). Длина строки: для методов [LoadLineData](Unimplemented-Methods#group___unimplemented_1ga0bd1c880b992c2c7a79a2e6726e94751) и [LoadLineDataEx](Unimplemented-Methods#group___unimplemented_1gaf2684f884f889663b3fc5f7d5f15e46c) – 40 символов (каждый символ описывает 8 пикселей); для метода [WideLoadLineData](Unimplemented-Methods#group___unimplemented_1gafcea40ff13608bb6532f189d6693da45) – размер зависит от размера изображения, но не превышает 48 кбайт. Если соответствующий бит «0» – точки нет, если же бит «1» – точка есть.
 
 Методы доступа: [Get_LineData](Getters_Setters#group___properties_1gabe0f946f83ac70ced0973aae8dbe0466), [Set_LineData](Getters_Setters#group___properties_1gad7f7a3f5cc77a700e4f96fc1396964ce)
 
-Используется методами:## [LoadLineData](#group___unimplemented_1ga0bd1c880b992c2c7a79a2e6726e94751), [LoadLineDataEx](#group___unimplemented_1gaf2684f884f889663b3fc5f7d5f15e46c) , [PrintLine](Methods#group___base_methods_1ga822f62333ad62e9e0bc861a12da07f9f) и [WideLoadLineData](#group___unimplemented_1gafcea40ff13608bb6532f189d6693da45).
+Используется методами:## [LoadLineData](Unimplemented-Methods#group___unimplemented_1ga0bd1c880b992c2c7a79a2e6726e94751), [LoadLineDataEx](Unimplemented-Methods#group___unimplemented_1gaf2684f884f889663b3fc5f7d5f15e46c) , [PrintLine](Methods#group___base_methods_1ga822f62333ad62e9e0bc861a12da07f9f) и [WideLoadLineData](Unimplemented-Methods#group___unimplemented_1gafcea40ff13608bb6532f189d6693da45).
 
 ####  std::string LineDataHex<a name="group___properties_1gabdb1e9f5fa20d7d572f0eed25d08d155"></a>  
 
@@ -1802,11 +1802,11 @@ TRUE – крышка корпуса не установлена; FALSE – кр
 
 Номер линии
 
-В случае, когда используется методами [LoadLineData](#group___unimplemented_1ga0bd1c880b992c2c7a79a2e6726e94751) и [LoadLineDataEx](#group___unimplemented_1gaf2684f884f889663b3fc5f7d5f15e46c), свойство содержит номер линии при записи графического изображения в ККМ. В случае, если используется методом [WideLoadLineData](#group___unimplemented_1gafcea40ff13608bb6532f189d6693da45), свойство содержит адрес строки памяти ККТ, с которой начнётся запись изображения. В том случае, если используется методами [PrintBarcodeGraph](#group___unimplemented_1gab194de7288cd6808c801f96b3470d412) или [PrintBarcodeLine](Methods#group___base_methods_1ga5a19e7e0593b11752c67db3ed75acf63), свойство задает высоту штрих-кода в точках. Диапазон значений: для метода [LoadLineData](#group___unimplemented_1ga0bd1c880b992c2c7a79a2e6726e94751) 0..199, в остальных случаях 0..1199.
+В случае, когда используется методами [LoadLineData](Unimplemented-Methods#group___unimplemented_1ga0bd1c880b992c2c7a79a2e6726e94751) и [LoadLineDataEx](Unimplemented-Methods#group___unimplemented_1gaf2684f884f889663b3fc5f7d5f15e46c), свойство содержит номер линии при записи графического изображения в ККМ. В случае, если используется методом [WideLoadLineData](Unimplemented-Methods#group___unimplemented_1gafcea40ff13608bb6532f189d6693da45), свойство содержит адрес строки памяти ККТ, с которой начнётся запись изображения. В том случае, если используется методами [PrintBarcodeGraph](Unimplemented-Methods#group___unimplemented_1gab194de7288cd6808c801f96b3470d412) или [PrintBarcodeLine](Methods#group___base_methods_1ga5a19e7e0593b11752c67db3ed75acf63), свойство задает высоту штрих-кода в точках. Диапазон значений: для метода [LoadLineData](Unimplemented-Methods#group___unimplemented_1ga0bd1c880b992c2c7a79a2e6726e94751) 0..199, в остальных случаях 0..1199.
 
 Методы доступа: [Get_LineNumber](Getters_Setters#group___properties_1ga704cc019267a7dd005517612683ae6f6) , [Set_LineNumber](Getters_Setters#group___properties_1gaf9b328f180a01e1e37390c248d651dd2)
 
-Используется методами: [LoadLineData](#group___unimplemented_1ga0bd1c880b992c2c7a79a2e6726e94751), [LoadLineDataEx](#group___unimplemented_1gaf2684f884f889663b3fc5f7d5f15e46c), [WideLoadLineData](#group___unimplemented_1gafcea40ff13608bb6532f189d6693da45), [PrintBarcodeGraph](#group___unimplemented_1gab194de7288cd6808c801f96b3470d412), [PrintBarcodeLine](Methods#group___base_methods_1ga5a19e7e0593b11752c67db3ed75acf63)
+Используется методами: [LoadLineData](Unimplemented-Methods#group___unimplemented_1ga0bd1c880b992c2c7a79a2e6726e94751), [LoadLineDataEx](Unimplemented-Methods#group___unimplemented_1gaf2684f884f889663b3fc5f7d5f15e46c), [WideLoadLineData](Unimplemented-Methods#group___unimplemented_1gafcea40ff13608bb6532f189d6693da45), [PrintBarcodeGraph](Unimplemented-Methods#group___unimplemented_1gab194de7288cd6808c801f96b3470d412), [PrintBarcodeLine](Methods#group___base_methods_1ga5a19e7e0593b11752c67db3ed75acf63)
 
 ####  bool LineSwapBytes<a name="group___properties_1gad1556a7bba81b678e3e89292f30ce367"></a> 
 
@@ -2126,7 +2126,7 @@ FALSE – десятичная точка отделяет 0 разрядов, T
 
 0 - не печатать 1 - печатать снизу 2 - печатать сверху 3 - печатать сверху и снизу
 
-Используется методами: [PrintBarcodeGraph](#group___unimplemented_1gab194de7288cd6808c801f96b3470d412), [PrintBarcodeLine](Methods#group___base_methods_1ga5a19e7e0593b11752c67db3ed75acf63).
+Используется методами: [PrintBarcodeGraph](Unimplemented-Methods#group___unimplemented_1gab194de7288cd6808c801f96b3470d412), [PrintBarcodeLine](Methods#group___base_methods_1ga5a19e7e0593b11752c67db3ed75acf63).
 
 Методы доступа: [Get_PrintBarcodeText](Getters_Setters#group___properties_1gaf9f56f089c7e1ee76cd51953c1367f55), [Set_PrintBarcodeText](Getters_Setters#group___properties_1gac3050343302219015207d745c33e58dd)
 
@@ -2351,7 +2351,7 @@ TRUE – чековая лента проходит под оптическим 
 
 * 10 символов (5 байт) при использовании методами [Fiscalization](Methods#group___base_methods_1ga782341fd90da3bbd1eab920a3b288e5e) и [GetFiscalizationParameters](Methods#group___base_methods_1gaea0f85e87da3d497040b42d3b973e6aa) и
 
-* 14 (7 байт) при использовании методами [FiscalizationWithLongRNM](#group___unimplemented_1gadd6f52d087cb131517e69ee7a7628018) и [GetLongSerialNumberAndLongRNM](#group___unimplemented_1ga9f639c1ee6b92c097e8ebf3105eab12f).
+* 14 (7 байт) при использовании методами [FiscalizationWithLongRNM](Unimplemented-Methods#group___unimplemented_1gadd6f52d087cb131517e69ee7a7628018) и [GetLongSerialNumberAndLongRNM](Unimplemented-Methods#group___unimplemented_1ga9f639c1ee6b92c097e8ebf3105eab12f).
 Разрешены только символы «0», «1», «2», «3», «4», «5», «6», «7», «8» и «9» (WIN1251-коды цифр).
 Если строка короче 10/14 символов, то она дополняется символами «0» слева до 10/14 символов.
 
