@@ -1788,7 +1788,7 @@ TRUE – крышка корпуса не установлена; FALSE – кр
 
 Методы доступа: [Get_LineData](Getters_Setters#group___properties_1gabe0f946f83ac70ced0973aae8dbe0466), [Set_LineData](Getters_Setters#group___properties_1gad7f7a3f5cc77a700e4f96fc1396964ce)
 
-Используется методами:## [LoadLineData](Unimplemented-Methods#group___unimplemented_1ga0bd1c880b992c2c7a79a2e6726e94751), [LoadLineDataEx](Unimplemented-Methods#group___unimplemented_1gaf2684f884f889663b3fc5f7d5f15e46c) , [PrintLine](Methods#group___base_methods_1ga822f62333ad62e9e0bc861a12da07f9f) и [WideLoadLineData](Unimplemented-Methods#group___unimplemented_1gafcea40ff13608bb6532f189d6693da45).
+Используется методами: [LoadLineData](Unimplemented-Methods#group___unimplemented_1ga0bd1c880b992c2c7a79a2e6726e94751), [LoadLineDataEx](Unimplemented-Methods#group___unimplemented_1gaf2684f884f889663b3fc5f7d5f15e46c) , [PrintLine](Methods#group___base_methods_1ga822f62333ad62e9e0bc861a12da07f9f) и [WideLoadLineData](Unimplemented-Methods#group___unimplemented_1gafcea40ff13608bb6532f189d6693da45).
 
 ####  std::string LineDataHex<a name="group___properties_1gabdb1e9f5fa20d7d572f0eed25d08d155"></a>  
 
