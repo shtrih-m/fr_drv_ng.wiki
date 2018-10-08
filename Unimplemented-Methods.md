@@ -1,6 +1,4 @@
-# group `Unimplemented` <a name="group___unimplemented"></a>
-
-Это группа содержит методы, которые не реализованы
+### Методы класса [`classic_interface`](), которые не реализованы ###
 
 #### `public int `[`AboutBox`](#group___unimplemented_1gabdc8f8e2214a8da8b445e64c74e120f3)`()` <a name="group___unimplemented_1gabdc8f8e2214a8da8b445e64c74e120f3"></a>
 
