@@ -3,7 +3,7 @@
 - [Как получить описание ошибки, которую вернул ФР](#Error)
 - [Как узнать состояние ФР](#Mode)
 - [Как напечатать чек продажи](#Sale)
-- [Как напечатать отчет с гашением](#Report)
+- [Как напечатать отчет с гашением/без гашения](#Report)
 - [Как сделать внесение/выплату на ФР](#Income)
 - [В каком случае необходимо дожидаться окончания печати](#WaitForPrint)
 - [Печать текстовых строк до, после и внутри чека](#PrintString)
@@ -94,6 +94,8 @@ if (ret != 0){
 }
 ci.WaitForPrinting(); //дожидаемся окончания печати отчета
 ```
+Аналогично метод [PrintReportWithoutCleaning](Methods#group___base_methods_1gaa306f96fa4aa2de814c0aac58e30a951) снимает X-отчет. Предварительно необходимо заполнить пароль системного администратора в свойстве [SysAdminPassword](Properties#group___properties_1gad42a337ed27635456e0329b2836ea2fa).
+
 ### <a name="Income">Как сделать внесение/выплату на ФР</a>
 Внесение и выплата денежных сумм в ФР делаются методами [CashIncome](Methods#group___base_methods_1gaba64200fc90b64fb648e68cb896b16d8) и [CashOutcome](Methods#group___base_methods_1gac7642930fa3edd9c110de355233631ef) соответственно.  
 Предварительно нужно заполнить сумму внесения/выплаты (свойство [Summ1](Properties#group___properties_1ga3b78ea2fbea5d412d5a1b8e1c64f1d29)) и пароль оператора (свойство [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1)).  
