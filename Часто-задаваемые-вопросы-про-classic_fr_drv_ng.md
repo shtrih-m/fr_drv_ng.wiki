@@ -10,11 +10,11 @@
 - [Как поменять значение в таблицах ФР](#EditTable)
 
 ### <a name="Connect">Как установить связь с ФР</a>
- Связь с ФР устанавливается методом [Connect](connect)  
+ Связь с ФР устанавливается методом [Connect](Methods#group___base_methods_1ga7f085c5c6bf3ece7d6ed2b7c61f7bcdf)  
 Предварительно нужно заполнить свойства, отвечающие за параметры связи по TCP или COM-порту.  
 [Пример](Пример.-Установить-связь.)
 ### <a name="Disconnect">Как разорвать связь с ФР</a>
-Связь с ФР разрывается методом [Disconnect](disconnect).  
+Связь с ФР разрывается методом [Disconnect](Methods#group___base_methods_1ga11d8f7dc7749e3c5a2513621c1fc05e9).  
 ```C++
 classic_interface ci;
 int ret = ci.Disconnect();
