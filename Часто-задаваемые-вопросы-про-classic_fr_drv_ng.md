@@ -22,8 +22,8 @@ if (ci.Get_Connected() == false)
     cout << "Связь с ФР разорвана";
 ```
 ### <a name="Error">Как получить описание ошибки, которую вернул ФР</a>
-Код ошибки возвращается вызванным методом, а также его содержит свойство [ResultCode](ResultCode).  
-Описании ошибки, произошедшей в последнем вызванном методе, содержит свойство [ResultCodeDescription](ResultCodeDescription).
+Код ошибки возвращается вызванным методом, а также его содержит свойство [ResultCode](Properties#group___properties_1gaa80cbc9da382cd9be76d05f400556cf5).  
+Описании ошибки, произошедшей в последнем вызванном методе, содержит свойство [ResultCodeDescription](Properties#group___properties_1ga21bb38376b6409821ac21acdc1e7a311).
 ```C++
 classic_interface ci;
 int ret = ci.Beep();
@@ -33,7 +33,7 @@ if (ret != 0){
 }
 ```
 ### <a name="Mode">Как узнать состояние ФР</a>
-Короткий и полный запросы состояния можно узнать с помощью методов [GetShortECRStatus](Methods#group___base_methods_1ga0ae84596264552b7ce95a10acecc8225) и [GetECRStatus](Methods#group___base_methods_1ga31aa02120c0f37c11cb49a130f8cbccc) соответственно, предварительно заполнив свойство [Password](Password) (пароль оператора).  
+Короткий и полный запросы состояния можно узнать с помощью методов [GetShortECRStatus](Methods#group___base_methods_1ga0ae84596264552b7ce95a10acecc8225) и [GetECRStatus](Methods#group___base_methods_1ga31aa02120c0f37c11cb49a130f8cbccc) соответственно, предварительно заполнив свойство [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) (пароль оператора).  
 ```C++
 classic_interface ci;
 ci.Set_Password(1);
@@ -83,7 +83,7 @@ if (ret != 0){
 ci.WaitForPrinting(); //дожидаемся окончания печати чека
 ```
 ### <a name="Report">Как напечатать отчет с гашением</a>
-Метод [PrintReportWithCleaning](Methods#group___base_methods_1gaff1205a0c87d915ef16fc71eb517e8cb) снимает Z-отчет. Предварительно необходимо заполнить пароль системного администратора в свойстве [SysAdminPassword](SysAdminPassword).
+Метод [PrintReportWithCleaning](Methods#group___base_methods_1gaff1205a0c87d915ef16fc71eb517e8cb) снимает Z-отчет. Предварительно необходимо заполнить пароль системного администратора в свойстве [SysAdminPassword](Properties#group___properties_1gad42a337ed27635456e0329b2836ea2fa).
 ```C++
 classic_interface ci;
 ci.Set_SysAdminPassword(30);
@@ -96,7 +96,7 @@ ci.WaitForPrinting(); //дожидаемся окончания печати о�
 ```
 ### <a name="Income">Как сделать внесение/выплату на ФР</a>
 Внесение и выплата денежных сумм в ФР делаются методами [CashIncome](Methods#group___base_methods_1gaba64200fc90b64fb648e68cb896b16d8) и [CashOutcome](Methods#group___base_methods_1gac7642930fa3edd9c110de355233631ef) соответственно.  
-Предварительно нужно заполнить сумму внесения/выплаты (свойство [Summ1](Summ1)) и пароль оператора (свойство [Password](Password)).  
+Предварительно нужно заполнить сумму внесения/выплаты (свойство [Summ1](Properties#group___properties_1ga3b78ea2fbea5d412d5a1b8e1c64f1d29)) и пароль оператора (свойство [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1)).  
 Внесение:
 ```C++
 classic_interface ci;
@@ -133,18 +133,18 @@ ret = ci.WaitForPrinting();
 По умолчанию перед чеком печатается так называемое "клише", внутри чека печатается по строке перед каждой операцией и перед закрытием чека, а после чека печатается т.н. рекламный текст.  
 Текст клише и рекламного текста задается в Таблице4 (первые три поля для рекламного текста, 4-14 - для клише). Настройки их печати задаются в Таблице1 (см. [Как поменять значение в таблицах ФР](#EditTable)).  
   
-Текст строки перед операцией и перед закрытием чека задается с помощью свойства [StringForPrinting](StringForPrinting). Если это значение пустое, то строка в чеке отсутствует.  
+Текст строки перед операцией и перед закрытием чека задается с помощью свойства [StringForPrinting](Properties#group___properties_1ga6464258ce5e87133cb41f79db27213b5). Если это значение пустое, то строка в чеке отсутствует.  
   
 Если возникает необходимость напечатать дополнительные строки внутри чека или после него, то нужно применять методы печати строки [PrintString](Methods#group___base_methods_1ga0d640642449312dabb64a9387d69b062)/[PrintWideString](Methods#group___base_methods_1ga725eaca6dddeb76eb900288ddde19cb4)/[PrintStringWithFont](Methods#group___base_methods_1gac5e40ec05a7e39f02513805a6f7ca0e6).
 
 ### <a name="EditTable">Как поменять значение в таблицах ФР</a>
 Для того, чтобы изменить значение в таблице ФР, нужно воспользоваться методом [WriteTable](Methods#group___base_methods_1ga83df009f846e41e399a47f4e2c843a97), предварительно заполнив свойства: 
-- номер таблицы [TableNumber](TableNumber), 
-- номер ряда таблицы [RowNumber](RowNumber), 
-- номер поля таблицы [FieldNumber](FieldNumber), 
+- номер таблицы [TableNumber](Properties#group___properties_1gad68b86360e0bb5c873486657593dc0d2), 
+- номер ряда таблицы [RowNumber](Properties#group___properties_1gac048d4ec406d94f795937f6c98cef123), 
+- номер поля таблицы [FieldNumber](Properties#group___properties_1ga4cb689bda2268d0f61303793ed83d373), 
 - новое значение поля.  
   
-Значения у полей бывают строкового и целого типа, типы полей таблиц указано в документации на ФР. Для строкового типа заполняется свойство [ValueOfFieldString](ValueOfFieldString), а для целого - [ValueOfFieldInteger](ValueOfFieldInteger) соответственно.  
+Значения у полей бывают строкового и целого типа, типы полей таблиц указано в документации на ФР. Для строкового типа заполняется свойство [ValueOfFieldString](Properties#group___properties_1ga1fdc714fb8b2e2b9bcbb46693df3f0b7), а для целого - [ValueOfFieldInteger](Properties#group___properties_1ga05a9bf198ba74a0e9a073c6b1b98a950) соответственно.  
   
 Пример. Установить значение "3" в 7-ое поле 1-го ряда Таблицы17
 ```C++
