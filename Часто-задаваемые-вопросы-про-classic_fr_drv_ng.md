@@ -33,7 +33,7 @@ if (ret != 0){
 }
 ```
 ### <a name="Mode">Как узнать состояние ФР</a>
-Короткий и полный запросы состояния можно узнать с помощью методов [GetShortECRStatus](GetShortECRStatus) и [GetECRStatus](GetECRStatus) соответственно, предварительно заполнив свойство [Password](Password) (пароль оператора).  
+Короткий и полный запросы состояния можно узнать с помощью методов [GetShortECRStatus](Methods#group___base_methods_1ga0ae84596264552b7ce95a10acecc8225) и [GetECRStatus](Methods#group___base_methods_1ga31aa02120c0f37c11cb49a130f8cbccc) соответственно, предварительно заполнив свойство [Password](Password) (пароль оператора).  
 ```C++
 classic_interface ci;
 ci.Set_Password(1);
@@ -44,7 +44,7 @@ if (ret == 0){
 }
 ```
 ### <a name="Sale">Как напечатать чек продажи</a>  
-Если этот чек продажи - первый в смене, то нужно предварительно открыть смену методом [OpenSession](OpenSession).
+Если этот чек продажи - первый в смене, то нужно предварительно открыть смену методом [OpenSession](Methods#group___base_methods_1ga5131b3e335c894a1cfbc6e43e25467b4).
 ```C++
 classic_interface ci;
 ci.Set_Password(1);
@@ -57,7 +57,7 @@ int mode = ci.Get_ECRMode();
 if (mode == 4)
     ret = ci.OpenSession();
 ```
-Для того, чтобы напечатать чек продажи в открытой смене, нужно использовать методы [Sale](Sale) и [CloseCheck](CloseCheck), заполнив используемые ими свойства.
+Для того, чтобы напечатать чек продажи в открытой смене, нужно использовать методы [Sale](Methods#group___base_methods_1ga224d999af97b43dbdb7073998c385d2f) и [CloseCheck](Methods#group___base_methods_1ga766411b6ec3bfb6be20c26fcd48dd306), заполнив используемые ими свойства.
 ```C++
 classic_interface ci;
 ci.Set_Password(1);
@@ -83,7 +83,7 @@ if (ret != 0){
 ci.WaitForPrinting(); //дожидаемся окончания печати чека
 ```
 ### <a name="Report">Как напечатать отчет с гашением</a>
-Метод [PrintReportWithCleaning](PrintReportWithCleaning) снимает Z-отчет. Предварительно необходимо заполнить пароль системного администратора в свойстве [SysAdminPassword](SysAdminPassword).
+Метод [PrintReportWithCleaning](Methods#group___base_methods_1gaff1205a0c87d915ef16fc71eb517e8cb) снимает Z-отчет. Предварительно необходимо заполнить пароль системного администратора в свойстве [SysAdminPassword](SysAdminPassword).
 ```C++
 classic_interface ci;
 ci.Set_SysAdminPassword(30);
@@ -95,7 +95,7 @@ if (ret != 0){
 ci.WaitForPrinting(); //дожидаемся окончания печати отчета
 ```
 ### <a name="Income">Как сделать внесение/выплату на ФР</a>
-Внесение и выплата денежных сумм в ФР делаются методами [CashIncome](CashIncome) и [CashOutcome](CashOutcome) соответственно.  
+Внесение и выплата денежных сумм в ФР делаются методами [CashIncome](Methods#group___base_methods_1gaba64200fc90b64fb648e68cb896b16d8) и [CashOutcome](Methods#group___base_methods_1gac7642930fa3edd9c110de355233631ef) соответственно.  
 Предварительно нужно заполнить сумму внесения/выплаты (свойство [Summ1](Summ1)) и пароль оператора (свойство [Password](Password)).  
 Внесение:
 ```C++
@@ -124,10 +124,10 @@ ret = ci.WaitForPrinting();
 ### <a name="WaitForPrint">В каком случае необходимо дожидаться окончания печати</a>
 При выполнении ряда команд, ФР на некоторое время занят печатью.  
 И если в этот момент ФР дать новую команду, то он вернет ошибку 80 "Идет печать результатов выполнения предыдущей команды".  
-Для того, чтобы этого не произошло, необходимо дождаться окончания печати документа с помощью метода [WaitForPrinting](WaitForPrinting).  
-Это необходимо делать после команд закрытия чека [CloseCheck](CloseCheck), [CloseCheckEx](CloseCheck), [FnCloseCheckEx](FnCloseCheckEx), после печати отчетов [PrintReportWithCleaning](PrintReportWithCleaning), [PrintReportWithoutCleaning](PrintReportWithoutCleaning), операций внесения/выплаты [CashIncome](CashIncome), [CashOutcome](CashOutcome).
+Для того, чтобы этого не произошло, необходимо дождаться окончания печати документа с помощью метода [WaitForPrinting](Methods#group___base_methods_1ga932a7701315c342a59dd7c065a3a9dbc).  
+Это необходимо делать после команд закрытия чека [CloseCheck](Methods#group___base_methods_1ga766411b6ec3bfb6be20c26fcd48dd306), [CloseCheckEx](Methods#group___base_methods_1ga6f4ca677f977482f36bafbd1288891f6), [FnCloseCheckEx](Methods#group___base_methods_1ga8f0dab763204209edd8f164f9ef5493b), после печати отчетов [PrintReportWithCleaning](Methods#group___base_methods_1gaff1205a0c87d915ef16fc71eb517e8cb), [PrintReportWithoutCleaning](Methods#group___base_methods_1gaa306f96fa4aa2de814c0aac58e30a951), операций внесения/выплаты [CashIncome](Methods#group___base_methods_1gaba64200fc90b64fb648e68cb896b16d8), [CashOutcome](Methods#group___base_methods_1gac7642930fa3edd9c110de355233631ef).
   
-Для команд открытия смены [OpenSession](OpenSession), открытия чека [OpenCheck](OpenSession), продажи [Sale](Sale) или [FnOperation](FnOperation), печати строки [PrintString](PrintString)/[PrintWideString](PrintWideString)/[PrintStringWithFont](PrintStringWithFont) и др., подавать команду [WaitForPrinting](WaitForPrinting) не нужно. После вызова OpenCheck касса все печатающие команды складывает в буфер, и печать начинается только после вызова CloseCheck.
+Для команд открытия смены [OpenSession](Methods#group___base_methods_1ga5131b3e335c894a1cfbc6e43e25467b4), открытия чека [OpenCheck](Methods#group___base_methods_1ga9e42bf3304c2d0851258c305b8a6d817), продажи [Sale](Methods#group___base_methods_1ga224d999af97b43dbdb7073998c385d2f) или [FnOperation](Methods#group___base_methods_1ga213cfe07a2309cb0bfc00ca58f984ab4), печати строки [PrintString](Methods#group___base_methods_1ga0d640642449312dabb64a9387d69b062)/[PrintWideString](Methods#group___base_methods_1ga725eaca6dddeb76eb900288ddde19cb4)/[PrintStringWithFont](Methods#group___base_methods_1gac5e40ec05a7e39f02513805a6f7ca0e6) и др., подавать команду [WaitForPrinting](Methods#group___base_methods_1ga932a7701315c342a59dd7c065a3a9dbc) не нужно. После вызова OpenCheck касса все печатающие команды складывает в буфер, и печать начинается только после вызова CloseCheck.
 
 ### <a name="PrintString">Печать текстовых строк до, после и внутри чека</a>
 По умолчанию перед чеком печатается так называемое "клише", внутри чека печатается по строке перед каждой операцией и перед закрытием чека, а после чека печатается т.н. рекламный текст.  
@@ -135,10 +135,10 @@ ret = ci.WaitForPrinting();
   
 Текст строки перед операцией и перед закрытием чека задается с помощью свойства [StringForPrinting](StringForPrinting). Если это значение пустое, то строка в чеке отсутствует.  
   
-Если возникает необходимость напечатать дополнительные строки внутри чека или после него, то нужно применять методы печати строки [PrintString](PrintString)/[PrintWideString](PrintWideString)/[PrintStringWithFont](PrintStringWithFont).
+Если возникает необходимость напечатать дополнительные строки внутри чека или после него, то нужно применять методы печати строки [PrintString](Methods#group___base_methods_1ga0d640642449312dabb64a9387d69b062)/[PrintWideString](Methods#group___base_methods_1ga725eaca6dddeb76eb900288ddde19cb4)/[PrintStringWithFont](Methods#group___base_methods_1gac5e40ec05a7e39f02513805a6f7ca0e6).
 
 ### <a name="EditTable">Как поменять значение в таблицах ФР</a>
-Для того, чтобы изменить значение в таблице ФР, нужно воспользоваться методом [WriteTable](WriteTable), предварительно заполнив свойства: 
+Для того, чтобы изменить значение в таблице ФР, нужно воспользоваться методом [WriteTable](Methods#group___base_methods_1ga83df009f846e41e399a47f4e2c843a97), предварительно заполнив свойства: 
 - номер таблицы [TableNumber](TableNumber), 
 - номер ряда таблицы [RowNumber](RowNumber), 
 - номер поля таблицы [FieldNumber](FieldNumber), 
