@@ -82,6 +82,7 @@ if (ret != 0){
 }
 ci.WaitForPrinting(); //дожидаемся окончания печати чека
 ```
+Вместо методов [Sale](Methods#group___base_methods_1ga224d999af97b43dbdb7073998c385d2f) /[ReturnSale](Methods#group___base_methods_1ga45e2bebe8f9b98a46ce2e00654eb9419) можно использовать более современный метод [FnOperation](), а для закрытия чека - методы  [CloseCheckEx](Methods#group___base_methods_1ga6f4ca677f977482f36bafbd1288891f6), [FnCloseCheckEx](Methods#group___base_methods_1ga8f0dab763204209edd8f164f9ef5493b). [Пример](https://github.com/shtrih-m/fr_drv_ng_examples/blob/dcbc5e75ad27c670479c135a57dcd989dd31277e/classic_interface/main.cpp#L242).
 ### <a name="Report">Как напечатать отчет с гашением</a>
 Метод [PrintReportWithCleaning](Methods#group___base_methods_1gaff1205a0c87d915ef16fc71eb517e8cb) снимает Z-отчет. Для успешного выполнения метода необходимо в свойстве [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) указать пароль системного администратора. По умолчанию он - 30. На всякий случай, можно предварительно заполнить пароль системного администратора в свойстве [SysAdminPassword](Properties#group___properties_1gad42a337ed27635456e0329b2836ea2fa).
 ```C++
@@ -147,7 +148,7 @@ ret = ci.WaitForPrinting();
 - номер поля таблицы [FieldNumber](Properties#group___properties_1ga4cb689bda2268d0f61303793ed83d373), 
 - новое значение поля.  
   
-Значения у полей бывают строкового и целого типа, типы полей таблиц указано в документации на ФР. Для строкового типа заполняется свойство [ValueOfFieldString](Properties#group___properties_1ga1fdc714fb8b2e2b9bcbb46693df3f0b7), а для целого - [ValueOfFieldInteger](Properties#group___properties_1ga05a9bf198ba74a0e9a073c6b1b98a950) соответственно.  
+Значения у полей бывают строкового и целого типа, типы полей таблиц указаны в документации на ФР. Для строкового типа заполняется свойство [ValueOfFieldString](Properties#group___properties_1ga1fdc714fb8b2e2b9bcbb46693df3f0b7), а для целого - [ValueOfFieldInteger](Properties#group___properties_1ga05a9bf198ba74a0e9a073c6b1b98a950) соответственно.  
   
 Пример. Установить значение "3" в 7-ое поле 1-го ряда Таблицы17
 ```C++
