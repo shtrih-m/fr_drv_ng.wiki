@@ -63,7 +63,7 @@ classic_interface ci;
 ci.Set_Password(1);
 ci.Set_Quantity(1); //задаем количество товара в единицах или кг
 ci.Set_Price(3000); //задаем цену в копейках
-ci.Set_Tax1(0); //задаем налоги
+ci.Set_Tax1(0); //задаем номера налогов
 ci.Set_Tax2(0);
 ci.Set_Tax3(0);
 ci.Set_Tax4(0);
@@ -82,7 +82,7 @@ if (ret != 0){
 }
 ci.WaitForPrinting(); //дожидаемся окончания печати чека
 ```
-Вместо методов [Sale](Methods#group___base_methods_1ga224d999af97b43dbdb7073998c385d2f) /[ReturnSale](Methods#group___base_methods_1ga45e2bebe8f9b98a46ce2e00654eb9419) можно использовать более современный метод [FnOperation](), а для закрытия чека - методы  [CloseCheckEx](Methods#group___base_methods_1ga6f4ca677f977482f36bafbd1288891f6), [FnCloseCheckEx](Methods#group___base_methods_1ga8f0dab763204209edd8f164f9ef5493b). [Пример](https://github.com/shtrih-m/fr_drv_ng_examples/blob/dcbc5e75ad27c670479c135a57dcd989dd31277e/classic_interface/main.cpp#L242).
+Вместо методов [Sale](Methods#group___base_methods_1ga224d999af97b43dbdb7073998c385d2f) / [ReturnSale](Methods#group___base_methods_1ga45e2bebe8f9b98a46ce2e00654eb9419) можно использовать более современный метод [FnOperation](Methods#group___base_methods_1ga213cfe07a2309cb0bfc00ca58f984ab4), а для закрытия чека - методы  [CloseCheckEx](Methods#group___base_methods_1ga6f4ca677f977482f36bafbd1288891f6), [FnCloseCheckEx](Methods#group___base_methods_1ga8f0dab763204209edd8f164f9ef5493b). [Пример](https://github.com/shtrih-m/fr_drv_ng_examples/blob/dcbc5e75ad27c670479c135a57dcd989dd31277e/classic_interface/main.cpp#L242).
 ### <a name="Report">Как напечатать отчет с гашением</a>
 Метод [PrintReportWithCleaning](Methods#group___base_methods_1gaff1205a0c87d915ef16fc71eb517e8cb) снимает Z-отчет. Для успешного выполнения метода необходимо в свойстве [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) указать пароль системного администратора. По умолчанию он - 30. На всякий случай, можно предварительно заполнить пароль системного администратора в свойстве [SysAdminPassword](Properties#group___properties_1gad42a337ed27635456e0329b2836ea2fa).
 ```C++
