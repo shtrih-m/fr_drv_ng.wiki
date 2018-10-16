@@ -83,10 +83,11 @@ if (ret != 0){
 ci.WaitForPrinting(); //дожидаемся окончания печати чека
 ```
 ### <a name="Report">Как напечатать отчет с гашением</a>
-Метод [PrintReportWithCleaning](Methods#group___base_methods_1gaff1205a0c87d915ef16fc71eb517e8cb) снимает Z-отчет. Предварительно необходимо заполнить пароль системного администратора в свойстве [SysAdminPassword](Properties#group___properties_1gad42a337ed27635456e0329b2836ea2fa).
+Метод [PrintReportWithCleaning](Methods#group___base_methods_1gaff1205a0c87d915ef16fc71eb517e8cb) снимает Z-отчет. Для успешного выполнения метода необходимо в свойстве [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) указать пароль системного администратора. По умолчанию он - 30. На всякий случай, можно предварительно заполнить пароль системного администратора в свойстве [SysAdminPassword](Properties#group___properties_1gad42a337ed27635456e0329b2836ea2fa).
 ```C++
 classic_interface ci;
 ci.Set_SysAdminPassword(30);
+ci.Set_Password(30);
 int ret = ci.PrintReportWithCleaning();
 if (ret != 0){
     cout << "Ошибка снятия отчета с гашением" << ret;
@@ -94,7 +95,7 @@ if (ret != 0){
 }
 ci.WaitForPrinting(); //дожидаемся окончания печати отчета
 ```
-Аналогично метод [PrintReportWithoutCleaning](Methods#group___base_methods_1gaa306f96fa4aa2de814c0aac58e30a951) снимает X-отчет. Предварительно необходимо заполнить пароль системного администратора в свойстве [SysAdminPassword](Properties#group___properties_1gad42a337ed27635456e0329b2836ea2fa).
+Аналогично метод [PrintReportWithoutCleaning](Methods#group___base_methods_1gaa306f96fa4aa2de814c0aac58e30a951) снимает X-отчет.
 
 ### <a name="Income">Как сделать внесение/выплату на ФР</a>
 Внесение и выплата денежных сумм в ФР делаются методами [CashIncome](Methods#group___base_methods_1gaba64200fc90b64fb648e68cb896b16d8) и [CashOutcome](Methods#group___base_methods_1gac7642930fa3edd9c110de355233631ef) соответственно.  
