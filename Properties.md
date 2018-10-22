@@ -2022,8 +2022,9 @@ Moдифицируется методом:[ReadModelParamValue](Methods#group___
 8  |Выигрыш лотереи
 9  |Предоставление РИД
 10  |Платеж
-11  |Составной предмет расчета
-12  |Иной предмет расчета
+11  |Агентское вознаграждение
+12  |Составной предмет расчета
+13  |Иной предмет расчета
 
 Методы доступа: [Get_PaymentItemSign](Getters_Setters#group___properties_1ga0cd894a21e10e839b080ffb9eca0610a), [Set_PaymentItemSign](Getters_Setters#group___properties_1ga784c49eac571f4759c4354d6912cfa6f)
 
