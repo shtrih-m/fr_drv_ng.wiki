@@ -51,6 +51,7 @@
 `int `[`Department`](#group___properties_1ga25e8f3455a02458e60cbd624000c751b) | Номер отдела (секции)
 `int `[`DeviceCode`](#group___properties_1gad7c51d2b274bf1494a0d60720ac94d10) | Код устройства
 `std::string `[`DeviceCodeDescription`](#group___properties_1gac11c8c2af183bd1fc41730ce208a908a) | Описание устройства
+`std::string `[`DigitalSign`](#group___properties_1ga8de7cd22e91402260155f7fff1c936bb) | Цифровая подпись лицензии
 `double `[`DiscountOnCheck`](#group___properties_1ga72dd817a0379223b6386aab0a6f31154) | Скидка на чек
 `int `[`DocumentCount`](#group___properties_1gaf0473f99633d93f45b98a0ea09440ac5) | Количество документов
 `std::string `[`DocumentName`](#group___properties_1ga23255d12354d740aa5950ae7c319ccaf) | Наименование документа
@@ -188,6 +189,7 @@
 `std::string `[`SerialNumber`](#group___properties_1gaa32777d960697ab6c945a6501b1827fe) | Заводской номер
 `int `[`SessionNumber`](#group___properties_1gaf553f965df1812894895877cb4d43da0) | Номер смены
 `bool `[`ShowProgress`](#group___properties_1gaaefa0960a59890f92368f03fb796e26b) | Показывать прогресс
+`bool `[`ShowTagNumber`](#group___properties_1ga4338eb757715a10703cedd0e8677e0d7) | Выводить номер тэга
 `bool `[`SkipPrint`](#group___properties_1ga4e67b10329adca88a8f624588db0f850) | Не печатать чек
 `int `[`SKNOStatus`](#group___properties_1ga2ee36a0c5ea7bdc08ec9227bfded5964) | Статус СКНО
 `bool `[`SlipDocumentIsMoving`](#group___properties_1ga3bc36beefe338b84037d611151520c58) | Подкладной документ проходит
@@ -266,6 +268,8 @@
 `enum `[`BarcodeTextPosition`](#classclassic__interface_1a564410b88723f47b06580380f8a67b16) | The BarcodeTextPosition enum Положение текста при печати штрих-кода. Используется методами [PrintBarcodeLine](Methods#group___base_methods_1ga5a19e7e0593b11752c67db3ed75acf63).
 `enum `[`DevicePropertiesEnumeration`](#classclassic__interface_1a766483e95fd887b05fe1b450b817089a) | The DevicePropertiesEnumeration enum целые можно передавать в Set_ModelParamNumber.
 `enum `[`ESwapBytesMode`](#classclassic__interface_1a82c61c6fe2c4c098b6442df76bf93d08) | 
+`enum `[`PrinterMode`](#classclassic__interface_1a527f37e2a8a8e345d1f6ac9e40ef3bf5) | The PrinterMode enum Режим ФР
+`enum `[`PrinterSubmode`](#classclassic__interface_1ac50b424e849df3d81bb607092ed0747f) | 
 `enum `[`TBarcodeAlignment`](#classclassic__interface_1aea44d022b388983319024d29f2b5db21) | The TBarcodeAlignment enum Выравнивание штрих-кода
 `enum `[`TBinaryConversion`](#classclassic__interface_1a15d177de579453fd56df8a0fd14b1675) | Режим конвертации двоичных данных
 `enum `[`TCodePage`](#classclassic__interface_1a54229567e7ad319b95fe0d0d09c28f66) | 
@@ -640,15 +644,14 @@ URI для соединения с ККТ
 
 Общие параметры: 
 
-параметр  |описание  |возможные значения
---------- | --------- | ---------
-protocol  |тип протокола  |v1 - стандартный протокол ФР, v2 - альтернативный протокол.  |v1
-timeout  |таймаут соединения/исполнения команды в миллисекундах  |число  |3000
-byte_timeout  |таймаут приёма байта по протоколу в миллисекундах  |число  |500
+параметр  |описание  |возможные значения  |По умолчанию  |спец. параметры
+--------- | --------- | --------- | --------- | ---------
+protocol  |тип протокола  |v1 - стандартный протокол ФР, v2 - альтернативный протокол.  |v1  |enq_mode в 0 - без ENQ перед каждой команды(по умолчанию), 1 - посылать ENQ перед каждой командой
+timeout  |таймаут соединения/исполнения команды в миллисекундах  |число  |15000  |
 
-Поддерживаемые схемы: 
+Поддерживаемые схемы:
 
-схема  |описание  |путь  |спец. пар
+схема  |описание  |путь  |спец. параметры
 --------- | --------- | --------- | ---------
 tcp  |tcp сокет  |ip:[port] по умолчанию порт 7778  |
 serial  |последовательный(COM/tty) порт  |для Windows COM#. для UNIX - полный путь или имя устройства в /dev/  |baudrate=115200 - скорость порта
@@ -657,13 +660,13 @@ cdcacm  |соединение по cdcacm средствами драйвера 
 
 Примеры:
 
-* serial://ttyUSB0?baudrate=115200&byte_timeout=1000&timeout=2000&protocol=v1
+* serial://ttyUSB0?baudrate=115200&timeout=20000&protocol=v1
 
-* tcp://192.168.1.120:7778?timeout=1000&protocol=v1
+* tcp://192.168.1.120:7778?timeout=30000&protocol=v1
 
-* btserial://000190C55E78?timeout=5000&protocol=v2
+* btserial://000190C55E78?timeout=10000&protocol=v2
 
-* cdcacm://shtrihfr?byte_timeout=500&timeout=2000&protocol=v1
+* cdcacm://shtrihfr?timeout=4000&protocol=v1
 
 Методы доступа: [Get_ConnectionURI](Getters_Setters#group___properties_1ga47e996fe47f0ce1295c7e9766d5d2444), [Set_ConnectionURI](Getters_Setters#group___properties_1gaf2781315bada43fbbbb523ea419c67b9)
 
@@ -826,6 +829,14 @@ EmailПользователя
 Модифицируется методами: [GetData](Methods#group___base_methods_1ga5c4e6bdc276abc65fb1c077f08fd0202)
 
 Методы доступа: [Get_DeviceCodeDescription](Getters_Setters#group___properties_1gaf5d18dfe7f574936c985e9f7b525fc93)
+
+#### `{property} std::string `[`DigitalSign`](#group___properties_1ga8de7cd22e91402260155f7fff1c936bb) 
+
+Цифровая подпись лицензии
+
+Методы доступа:[Get_DigitalSign](#group___properties_1ga4ae31a6447f8c5e20bece009f6c49ab3), [Set_DigitalSign](#group___properties_1ga1ca6df9458f143445768c29ba90e0dde)
+
+Используется методами:[WriteFeatureLicenses](#group___base_methods_1gab0c71eb95f9b1a5625eaa8b52d879711)
 
 ####  double DiscountOnCheck<a name="group___properties_1ga72dd817a0379223b6386aab0a6f31154"></a> 
 
@@ -2302,16 +2313,13 @@ TRUE – чековая лента проходит под оптическим 
 
 Тип отчет регистрации КТТ.
 
-Битовое поле
+Возможные значения:
 
-Бит5 - Бит0  |Режим работы
+Значение  |Тип отчета
 --------- | ---------
-000001  |шифрование
-000010  |автономный режим
-000100  |автоматический режим
-001000  |применение в сфере услуг
-010000  |режим БСО
-100000  |применение в Интернет
+0  |Отчет о регистрации КТТ
+1  |Отчет об изменении параметров регистрации ККТ, в связи с заменой ФН
+2  |Отчет об изменении параметров регистрации ККТ без замены ФНМетоды доступа:[Get_ReportTypeInt](#group___properties_1ga4bb08e043d3027a61d41c33710b2b5d4), [Set_ReportTypeInt](#group___properties_1gabe25b35144dfd37c8a9b1412ef61bb73)
 
 Используется методом: [FNBeginRegistrationReport](Methods#group___base_methods_1gaf0dcdcbccb949e6435e77c4684d9e4b4)
 
@@ -2443,6 +2451,16 @@ TRUE – чековая лента проходит под оптическим 
 Используется методом: [LoadImage](Methods#group___base_methods_1gad0d6f3a68c245eb2f2344538ccf9e11b)
 
 Методы доступа: [Get_ShowProgress](Getters_Setters#group___properties_1ga2dc99841848f41f9af8b899f9067cb46), [Set_ShowProgress](Getters_Setters#group___properties_1ga795df7b481d1133197a6472dfde84fb4)
+
+#### bool ShowTagNumber<a name="group___properties_1ga4338eb757715a10703cedd0e8677e0d7"></a> 
+
+Выводить номер тэга
+
+Если установлен, при выводе данных чека по ФД в строку добавляется номер тэга.
+
+Методы доступа:[Get_ShowTagNumber](Getters_Setters#group___properties_1gaec0bc433151179b9183d5a72ec97e719), [Set_ShowTagNumber](Getters_Setters#group___properties_1ga38594983ab525c0bf52367b1757fc51f)
+
+Используется методами:[FNGetDocumentAsString](Methods#group___base_methods_1gab312593abe7ee165aa1dc31fb3687954)
 
 ####  bool SkipPrint<a name="group___properties_1ga4e67b10329adca88a8f624588db0f850"></a> 
 

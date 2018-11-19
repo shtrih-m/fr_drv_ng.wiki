@@ -1468,10 +1468,6 @@
 
 Метод не реализован
 
-#### `public bool `[`Get_ShowTagNumber`](#group___unimplemented_1gaf0a6c2d6990e30c9604095454aa061cf)`() const` <a name="group___unimplemented_1gaf0a6c2d6990e30c9604095454aa061cf"></a>
-
-Метод не реализован
-
 #### `public int `[`Get_SKNOError`](#group___unimplemented_1ga8a8fd362c7b8507249296387ae02f158)`() const` <a name="group___unimplemented_1ga8a8fd362c7b8507249296387ae02f158"></a>
 
 Метод не реализован
@@ -3441,10 +3437,6 @@
 Метод не реализован
 
 #### `public void `[`Set_SearchTimeout`](#group___unimplemented_1ga0144036263c4117b912759209fa2b589)`(int value)` <a name="group___unimplemented_1ga0144036263c4117b912759209fa2b589"></a>
-
-Метод не реализован
-
-#### `public void `[`Set_ShowTagNumber`](#group___unimplemented_1ga74c845128fd017291f4c64f53c81129a)`(bool value)` <a name="group___unimplemented_1ga74c845128fd017291f4c64f53c81129a"></a>
 
 Метод не реализован
 
