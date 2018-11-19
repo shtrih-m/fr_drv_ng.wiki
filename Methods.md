@@ -121,6 +121,7 @@
 `public int `[`PrintWideString`](#group___base_methods_1ga725eaca6dddeb76eb900288ddde19cb4)`()`            | Печать жирной cтроки.
 `public int `[`ReadCashDrawerSum`](#group___base_methods_1ga13369fcd90de62401e06cc26ddd38b4a)`()`            | Получить сумму денег в денежном ящике
 `public int `[`ReadErrorDescription`](#group___base_methods_1gada470d1804bdd31e21318258c21837c9)`()`            | Получить описание ошибки
+`public int `[`ReadFeatureLicenses`](#group___base_methods_1ga14f05053d75331956915a4cd046e7c63)`()`            | Прочитать лицензию из ККМ
 `public int `[`ReadLastErrorDescription`](#group___base_methods_1ga6c8d98f2e798352e2c3530d368579902)`()`            | Получить описание последней ошибки
 `public int `[`ReadLicense`](#group___base_methods_1ga7ff9ac1e449b278f8c79888b0b8e0e5b)`()`            | Прочитать лицензию.
 `public int `[`ReadModelParamDescription`](#group___base_methods_1gadcab51c5aa0dd81a16d5ffb92cc8c712)`()`            | Прочитать описание параметра модели
@@ -148,6 +149,7 @@
 `public int `[`SysAdminCancelCheck`](#group___base_methods_1ga2a018a7ab6cb289b1af74fb2048a6e76)`()`            | Отмена чека администратором.
 `public int `[`Test`](#group___base_methods_1ga3cb97243887804a7aa18772d26ad9a74)`()`            | Тестовый прогон.
 `public int `[`WaitForPrinting`](#group___base_methods_1ga932a7701315c342a59dd7c065a3a9dbc)`()`            | Ожидать завершения печати.
+`public int `[`WriteFeatureLicenses`](#group___base_methods_1gab0c71eb95f9b1a5625eaa8b52d879711)`()`            | Записать лицензию в ККМ
 `public int `[`WriteLicense`](#group___base_methods_1ga73ff138daa3ff998228b3f09fdf6bd21)`()`            | Записать лицензию
 `public int `[`WriteTable`](#group___base_methods_1ga83df009f846e41e399a47f4e2c843a97)`()`            | Записать таблицу.
 `public  `[`~classic_interface`](#group___base_methods_1gad82dc0137a0e5781039a2924d2d53409)`()`            | 
@@ -181,13 +183,14 @@
 
 2, 4, 7, 8 (если статус 8-го режима ККМ=1) и 9.Переводит ККМ в режим 8 подрежим 1 или 3.
 
+> Количество округляется до 3 знаков после запятой.
 Используемые свойства:
 
 * [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора,
 
-* [Quantity](Properties#group___properties_1gae814bb9f78a2fe4e9add2ddbec374975) - количество товара,
+* [Quantity](Properties#group___properties_1gae814bb9f78a2fe4e9add2ddbec374975) - количество товара(3 знака после запятой),
 
-* [Price](Properties#group___properties_1gac626984dc492a9261fe787c046582a29) - цена за единицу товара,
+* [Price](Properties#group___properties_1gac626984dc492a9261fe787c046582a29) - цена за единицу товара(в копейках),
 
 * [Department](Properties#group___properties_1ga25e8f3455a02458e60cbd624000c751b) - номер отдела (секции),
 
@@ -1389,7 +1392,7 @@
 
 * [DocumentNumber](Properties#group___properties_1gaccf93f1f9c3126d523ebfbb9a198ff59) - номер ФД.
 
-* #ShowTagNumber - Показывать номер тэга.
+* [ShowTagNumber](Properties#group___properties_1ga4338eb757715a10703cedd0e8677e0d7) - Показывать номер тэга.
 
 Модифицируемые свойства:
 
@@ -1697,6 +1700,7 @@
 
 Если строка начинается символами //, то она передаётся на сервер ОФД, но не печатается на кассе.
 
+Количество округляется до 6 знаков после запятой.
 Используемые свойства:
 
 * [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора,
@@ -3157,6 +3161,21 @@
 #### Returns
 Код ошибки
 
+#### `public int `[`ReadFeatureLicenses`](#group___base_methods_1ga14f05053d75331956915a4cd046e7c63)`()` <a name="#group___base_methods_1ga14f05053d75331956915a4cd046e7c63"></a>
+
+Прочитать лицензию из ККМ
+
+Позволяет прочитать лицензию из ККМ.
+
+Метод может вызываться в любом режиме. Не меняет режима ККМ.
+
+Модифицируемые свойства:
+
+* [License](#group___properties_1gac91d0ac1f858504fb2eb207c076ed95b) - лицензия.
+
+#### Returns
+Код ошибки
+
 #### `public int `[`ReadLastErrorDescription`](#group___base_methods_1ga6c8d98f2e798352e2c3530d368579902)`()` <a name="group___base_methods_1ga6c8d98f2e798352e2c3530d368579902"></a>
 
 Получить описание последней ошибки
@@ -3310,13 +3329,14 @@
 
 2, 4, 7, 8 (если статус 8-го режима ККМ=1) и 9.Переводит ККМ в режим 8 подрежим 1 или 3.
 
+> Количество округляется до 3 знаков после запятой.
 Используемые свойства:
 
 * [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора,
 
-* [Quantity](Properties#group___properties_1gae814bb9f78a2fe4e9add2ddbec374975) - количество товара,
+* [Quantity](Properties#group___properties_1gae814bb9f78a2fe4e9add2ddbec374975) - количество товара(3 знака после запятой),
 
-* [Price](Properties#group___properties_1gac626984dc492a9261fe787c046582a29) - цена за единицу товара,
+* [Price](Properties#group___properties_1gac626984dc492a9261fe787c046582a29) - цена за единицу товара(в копейках),
 
 * [Department](Properties#group___properties_1ga25e8f3455a02458e60cbd624000c751b) - номер отдела (секции),
 
@@ -3347,6 +3367,7 @@
 
 Работает в режимах 2 (проверка на окончание 24 часов производится запросом из ФП до выполнения операции), 4, 7, 8 (если статус 8-го режима ККМ=2) и 9. Переводит ККМ в режим 8 подрежим 2, или из режима 2 в режим 3 при истечении 24 часов смены.
 
+> Количество округляется до 3 знаков после запятой.
 Используемые свойства:
 
 * [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора,
@@ -3384,6 +3405,7 @@
 
 Работает в режимах 2, 4, 7, 8 (если статус 8-го режима ККМ = 0) и 9. Переводит ККМ в режим 8 подрежим 0, или из режима 2 в режим 3 при истечении 24 часов смены.
 
+> Количество округляется до 3 знаков после запятой.
 Используемые свойства:
 
 * [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора,
@@ -3713,6 +3735,23 @@ setPropertyChangedCallback Можно получать уведомления п
 * [WaitForPrintingDelay](Properties#group___properties_1gae78871457f286240fde576cd9be0602a) - задержка ожидания печати,
 
 * [ConnectionTimeout](Properties#group___properties_1ga6d5e4cd604542e3919fbb72c5d5d12b7) - таймаут подключения.
+
+#### Returns
+Код ошибки
+
+#### `public int `[`WriteFeatureLicenses`](#group___base_methods_1gab0c71eb95f9b1a5625eaa8b52d879711)`()` <a name="group___base_methods_1gab0c71eb95f9b1a5625eaa8b52d879711"></a>
+
+Записать лицензию в ККМ
+
+Записывает лицензию в ККМ. Для этого передается лицензия и цифровая подпись.
+
+Метод может вызываться в любом режиме. Не меняет режима ККМ.
+
+Используемые свойства:
+
+* [License](#group___properties_1gac91d0ac1f858504fb2eb207c076ed95b) - лицензия,
+
+* [DigitalSign](#group___properties_1ga8de7cd22e91402260155f7fff1c936bb) - цифровая подпись лицензии.
 
 #### Returns
 Код ошибки
