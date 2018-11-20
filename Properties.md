@@ -1117,7 +1117,7 @@ FALSE – ЭКЛЗ нет, TRUE – ЭКЛЗ есть.
 
 Методы доступа: [Get_EKLZResultCode](Getters_Setters#group___properties_1gaf5add2ea532a76920e942e788a651682), [Set_EKLZResultCode](Getters_Setters#group___properties_1gac0223fb00288815ada2a0a4504419ea8)
 
-####  std::string EmailAddress<a name="#group___properties_1gaa347e8c6af4cba7c29bc0758c368e9fe"></a>  
+####  std::string EmailAddress<a name="group___properties_1gaa347e8c6af4cba7c29bc0758c368e9fe"></a>  
 
 Еmail отправителя
 
