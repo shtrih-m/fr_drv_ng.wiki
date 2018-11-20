@@ -175,7 +175,7 @@
 #### Returns
 Код ошибки
 
-#### `public int `[`Buy`](#group___base_methods_1ga52404824a9fcd8b525b5ebeb64101310)`()` <a name="group___base_methods_1ga52404824a9fcd8b525b5ebeb64101310}
+#### `public int `[`Buy`](#group___base_methods_1ga52404824a9fcd8b525b5ebeb64101310)`()` <a name="group___base_methods_1ga52404824a9fcd8b525b5ebeb64101310"></a>
 
 Покупка.
 
@@ -1709,13 +1709,13 @@
 
 * [Quantity](Properties#group___properties_1gae814bb9f78a2fe4e9add2ddbec374975) - количество (до 6 знаков после запятой),
 
-* [Price](Properties#group___properties_1gac626984dc492a9261fe787c046582a29) - цена,
+* [Price](Properties#group___properties_1gac626984dc492a9261fe787c046582a29) - цена(в копейках),
 
-* [Summ1](Properties#group___properties_1ga3b78ea2fbea5d412d5a1b8e1c64f1d29) - сумма операции,
+* [Summ1](Properties#group___properties_1ga3b78ea2fbea5d412d5a1b8e1c64f1d29) - сумма операции(в копейках),
 
 * [Summ1Enabled](Properties#group___properties_1ga7ea720f192e5048458edfc4113c76387) - использовать сумму операции,
 
-* [TaxValue](Properties#group___properties_1ga1614328b324a50e74b7601e2255e84af) - сумма нолога,
+* [TaxValue](Properties#group___properties_1ga1614328b324a50e74b7601e2255e84af) - сумма нолога(в копейках),
 
 * [TaxValueEnabled](Properties#group___properties_1gab43c70068f2161777d97b26b7b586c52) - использовать сумму налога,
 
@@ -3372,9 +3372,9 @@
 
 * [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора,
 
-* [Quantity](Properties#group___properties_1gae814bb9f78a2fe4e9add2ddbec374975) - количество товара,
+* [Quantity](Properties#group___properties_1gae814bb9f78a2fe4e9add2ddbec374975) - количество товара(3 знака после запятой),
 
-* [Price](Properties#group___properties_1gac626984dc492a9261fe787c046582a29) - цена за единицу товара,
+* [Price](Properties#group___properties_1gac626984dc492a9261fe787c046582a29) - цена за единицу товара(в копейках),
 
 * [Department](Properties#group___properties_1ga25e8f3455a02458e60cbd624000c751b) - номер отдела(секции),
 
