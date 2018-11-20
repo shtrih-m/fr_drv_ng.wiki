@@ -129,6 +129,7 @@
 `public int `[`ReadTable`](#group___base_methods_1ga892e4751efdb0742f50ffa2482f60729)`()`            | Прочитать таблицу.
 `public int `[`RebootKKT`](#group___base_methods_1ga0b2475ae9bed3cc67336b401a50aeb67)`()`            | Перезагрузить ККТ.
 `public int `[`RepeatDocument`](#group___base_methods_1ga742cab8be28684bbaa13cddf7b0b8a78)`()`            | Повторить документ.
+`public int `[`ResetECR`](#group___base_methods_1ga6a03d7425c1b38a76f6f4e8626e779d9)`()`            | Сброс ККМ
 `public int `[`ResetSettings`](#group___base_methods_1ga3d8b1ad5e81a5739ff6826b1c855ee2b)`()`            | Технологическое обнуление.
 `public int `[`ResetSummary`](#group___base_methods_1ga9d1ed8a2fedbf18b62cc9697c4c53183)`()`            | Общее гашение.
 `public int `[`ReturnBuy`](#group___base_methods_1ga51e4d054109f48098fa6547867a1868e)`()`            | Возврат покупки.
@@ -3291,6 +3292,25 @@
 Модифицируемые свойства:
 
 * [OperatorNumber](Properties#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован.
+
+#### Returns
+Код ошибки
+
+#### `public int `[`ResetECR`](#group___base_methods_1ga6a03d7425c1b38a76f6f4e8626e779d9)`()` <a name="group___base_methods_1ga6a03d7425c1b38a76f6f4e8626e779d9"></a>
+
+Сброс ККМ
+
+Метод выполняет следующую последовательность действий* Выполняет команду ожидания печати ([WaitForPrinting](#group___base_methods_1ga932a7701315c342a59dd7c065a3a9dbc) ).
+
+* Запрашивает состояние ККТ и анализирует режим ККТ: Далее приведены значения режимов и действия программы: 1 (Выдача данных): Прерывает выдачу данных ([InterruptDataStream](#group___base_methods_1ga389b74d603745cfd985c2d97223564e6)). 6 (Ожидание подтверждения вводе даты): Подтверждает дату ([ConfirmDate](#group___base_methods_1ga8bd2df0f81dea3ff16235b171bd3f31d)). 8 (Открытый документ): Отменяет чек ([CancelCheck](#group___base_methods_1gaae87ee5687c54e26fde7a2ba1dc8525f)) 10 (Тестовый прогон): Прерывает тестовый прогон ([InterruptTest](#group___base_methods_1ga7a21d8b0d62d76f3c01c944ff889d8ce)). 11, 12, 14: Ничего не делает. Другие значения режима ККТ: Выход из метода
+
+* В случае вознкновения ошибки возвращает значение -35. Устанавливает значения свойств: ResultCode = -35, ResultCodeDescription = «Не удалось сбросить ККМ».
+
+* Если цикл повторился менее или равно 10 раз, возвращается к пункту 1)
+
+Используемые свойства:
+
+* [Password](#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
 
 #### Returns
 Код ошибки

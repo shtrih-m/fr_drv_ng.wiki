@@ -2556,10 +2556,6 @@
 
 Метод не реализован
 
-#### `public int `[`ResetECR`](#group___unimplemented_1ga6a03d7425c1b38a76f6f4e8626e779d9)`()` <a name="group___unimplemented_1ga6a03d7425c1b38a76f6f4e8626e779d9"></a>
-
-Метод не реализован
-
 #### `public int `[`ResetRK`](#group___unimplemented_1gadaace86573b636ccb7b9f6032c295c4f)`()` <a name="group___unimplemented_1gadaace86573b636ccb7b9f6032c295c4f"></a>
 
 Метод не реализован
