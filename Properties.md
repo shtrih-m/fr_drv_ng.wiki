@@ -830,13 +830,13 @@ EmailПользователя
 
 Методы доступа: [Get_DeviceCodeDescription](Getters_Setters#group___properties_1gaf5d18dfe7f574936c985e9f7b525fc93)
 
-#### `{property} std::string `[`DigitalSign`](#group___properties_1ga8de7cd22e91402260155f7fff1c936bb) 
+####  std::string DigitalSign<a name="group___properties_1ga8de7cd22e91402260155f7fff1c936bb"></a> 
 
 Цифровая подпись лицензии
 
-Методы доступа:[Get_DigitalSign](#group___properties_1ga4ae31a6447f8c5e20bece009f6c49ab3), [Set_DigitalSign](#group___properties_1ga1ca6df9458f143445768c29ba90e0dde)
+Методы доступа:[Get_DigitalSign](Getters_Setters#group___properties_1ga4ae31a6447f8c5e20bece009f6c49ab3), [Set_DigitalSign](Getters_Setters#group___properties_1ga1ca6df9458f143445768c29ba90e0dde)
 
-Используется методами:[WriteFeatureLicenses](#group___base_methods_1gab0c71eb95f9b1a5625eaa8b52d879711)
+Используется методами:[WriteFeatureLicenses](Methods#group___base_methods_1gab0c71eb95f9b1a5625eaa8b52d879711)
 
 ####  double DiscountOnCheck<a name="group___properties_1ga72dd817a0379223b6386aab0a6f31154"></a> 
 
