@@ -855,7 +855,7 @@
 
 Используемые свойства:
 
-* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль системного администратора..
 
 #### Returns
 Код ошибки
@@ -870,7 +870,7 @@
 
 Используемые свойства:
 
-* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1)  - пароль системного администратора.
 
 #### Returns
 Код ошибки
@@ -885,7 +885,7 @@
 
 Используемые свойства:
 
-* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1)  - пароль системного администратора.
 
 #### Returns
 Код ошибки
@@ -904,7 +904,7 @@
 
 Используемые свойства:
 
-* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль системного администратора.
 
 #### Returns
 Код ошибки
@@ -919,7 +919,7 @@
 
 Используемые свойства:
 
-* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль системного администратора.
 
 #### Returns
 Код ошибки
@@ -984,7 +984,7 @@
 
 Используемые свойства:
 
-* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора,
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль системного администратора.
 
 Модифицируемые свойства:
 
@@ -1011,7 +1011,7 @@
 
 Используемые свойства:
 
-* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора,
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль системного администратора,
 
 * [Summ1](Properties#group___properties_1ga3b78ea2fbea5d412d5a1b8e1c64f1d29) - итог чека,
 
@@ -1095,7 +1095,7 @@
 
 Используемые свойства:
 
-* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора,
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль системного администратора,
 
 * [INN](Properties#group___properties_1ga6b484429951e9fc28bd16b9cd87776ab) - ИНН,
 
@@ -1126,7 +1126,7 @@
 
 Используемые свойства:
 
-* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора,
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль системного администратора,
 
 * [INN](Properties#group___properties_1ga6b484429951e9fc28bd16b9cd87776ab) - ИНН,
 
@@ -1249,7 +1249,7 @@
 
 Используемые свойства:
 
-* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль системного администратора.
 
 #### Returns
 Код ошибки
@@ -1368,7 +1368,7 @@
 
 Используемые свойства:
 
-* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) пароль системного администратора.
 
 Модифицируемые свойства:
 
@@ -1513,7 +1513,7 @@
 
 Используемые свойства:
 
-* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль системного администратора.
 
 Модифицируемые свойства:
 
@@ -1561,7 +1561,7 @@
 
 Используемые свойства:
 
-* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора,
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль системного администратора,
 
 * [DocumentNumber](Properties#group___properties_1gaccf93f1f9c3126d523ebfbb9a198ff59) - номер ФД.
 
@@ -1640,7 +1640,7 @@
 
 Используемые свойства:
 
-* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль системного администратора.
 
 Модифицируемые свойства:
 
@@ -1741,7 +1741,7 @@
 
 Используемые свойства:
 
-* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль системного администратора.
 
 Модифицируемые свойства:
 
@@ -1758,7 +1758,7 @@
 
 Используемые свойства:
 
-* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора,
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль системного администратора,
 
 * [DocumentNumber](Properties#group___properties_1gaccf93f1f9c3126d523ebfbb9a198ff59) - номер ФД.
 
@@ -1785,7 +1785,7 @@
 
 Используемые свойства:
 
-* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль пользователя.
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль системного администратора.
 
 * [RegistrationNumber](Properties#group___properties_1gad883d00ab08f0c16eabfbb842524a7d6) - порядковый номер отчета о регистрации/перерегистрации
 
@@ -1802,7 +1802,7 @@
 
 Используемые свойства:
 
-* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора,
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль системного администратора,
 
 * [RequestType](Properties#group___properties_1ga4f02124cd8c40b0f3b37bb0b79977941) - тип запроса,
 
@@ -2236,7 +2236,7 @@
 
 Используемые свойства:
 
-* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль для исполнения метода драйвера,
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора,
 
 * [PortNumber](Properties#group___properties_1ga9ae86a3514cba0e464401a23bea14be8) - порт ККМ, через который она подключена к ПК.
 
@@ -3430,9 +3430,9 @@
 
 * [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора,
 
-* [Quantity](Properties#group___properties_1gae814bb9f78a2fe4e9add2ddbec374975) - количество товара,
+* [Quantity](Properties#group___properties_1gae814bb9f78a2fe4e9add2ddbec374975) - количество товара(3 знака после запятой),
 
-* [Price](Properties#group___properties_1gac626984dc492a9261fe787c046582a29) - цена за единицу товара,
+* [Price](Properties#group___properties_1gac626984dc492a9261fe787c046582a29) - цена за единицу товара(в копейках),
 
 * [Department](Properties#group___properties_1ga25e8f3455a02458e60cbd624000c751b) - номер отдела (секции),
 
