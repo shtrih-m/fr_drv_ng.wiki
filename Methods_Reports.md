@@ -4,6 +4,7 @@
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
 `public int `[`FNBeginOpenSession`](#group___reports_1gacde488123f6650b7ea651bb938fcad08)`()`            | Начать открытие смены.
+`public int `[`FNBeginCloseSession`](#group___reports_1ga1106b3effbb84252ce1886ef2ee96db1)`()`            | Начать закрытие смены.
 `public int `[`FNCloseSession`](#group___reports_1gaf138744ecd03bb056156194f2acaf9c5)`()`            | Закрыть смену.
 `public int `[`OpenSession`](#group___reports_1ga5131b3e335c894a1cfbc6e43e25467b4)`()`            | Открыть смену.
 `public int `[`PrintCashierReport`](#group___reports_1ga83e2d07d835321b52d293518de414488)`()`            | Снять отчет по кассирам.
@@ -40,6 +41,22 @@
 
 #### Returns
 Код ошибки
+#### `public int `[`FNBeginCloseSession`](#group___reports_1ga1106b3effbb84252ce1886ef2ee96db1)`()` <a name="group___reports_1ga1106b3effbb84252ce1886ef2ee96db1"></a>
+
+Начать закрытие смены.
+
+После вызова данного метода возможна отправка дополнительных TLV-Тегов (согласно документу ФНС «Форматы фискальных документов») при помощи метода [FNSendTLV](Methods_Receipt#group___receipt_1gaf50ce7dab01716c3e031b4f97e2f3371). Далее для завершения закрытия смены необходимо вызвать метод [FNCloseSession](Methods_Receipt#group___reports_1gaf138744ecd03bb056156194f2acaf9c5)
+
+Работает только с онлайн-кассами.
+
+Используемые свойства:
+
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль системного администратора.
+
+#### Returns
+Код ошибки
+
+**See also**: [FNCloseSession](#group___reports_1gaf138744ecd03bb056156194f2acaf9c5), [FNSendTLV](#group___receipt_1gaf50ce7dab01716c3e031b4f97e2f3371)
 
 #### `public int `[`FNBeginOpenSession`](#group___reports_1gacde488123f6650b7ea651bb938fcad08)`()` <a name="group___reports_1gacde488123f6650b7ea651bb938fcad08"></a>
 
