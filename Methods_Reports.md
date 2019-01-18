@@ -36,7 +36,7 @@
 
 Используемые свойства:
 
-* [Password](Propertis#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль системного администратора.
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль системного администратора.
 
 #### Returns
 Код ошибки
@@ -51,7 +51,7 @@
 
 Используемые свойства:
 
-* [Password](Propertis#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль системного администратора.
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль системного администратора.
 
 #### Returns
 Код ошибки
@@ -70,9 +70,9 @@
 
 Используемые свойства:
 
-* [Password](Propertis#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль системного администратора,
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль системного администратора,
 
-* [ReportTypeInt](Propertis#group___properties_1gafa398ecf9159c774cc9d6bac7589d1c7) - тип отчета.
+* [ReportTypeInt](Properties#group___properties_1gafa398ecf9159c774cc9d6bac7589d1c7) - тип отчета.
 
 #### Returns
 Код ошибки
@@ -87,19 +87,19 @@
 
 Используемые свойства:
 
-* [Password](Propertis#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль системного администратора.
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль системного администратора.
 
 Модифицируемые свойства:
 
-* [DocumentNumber](Propertis#group___properties_1gaccf93f1f9c3126d523ebfbb9a198ff59) - номер ФД,
+* [DocumentNumber](Properties#group___properties_1gaccf93f1f9c3126d523ebfbb9a198ff59) - номер ФД,
 
-* [FiscalSign](Propertis#group___properties_1ga13904644ef4bed7bb13650de7e453896) - фискальный признак,
+* [FiscalSign](Properties#group___properties_1ga13904644ef4bed7bb13650de7e453896) - фискальный признак,
 
-* [FiscalSignAsString](Propertis#group___properties_1ga26eabd86b4ca8d1d04fb94731d661803) - фискальный признак документа в виде строки,
+* [FiscalSignAsString](Properties#group___properties_1ga26eabd86b4ca8d1d04fb94731d661803) - фискальный признак документа в виде строки,
 
-* [DocumentCount](Propertis#group___properties_1gaf0473f99633d93f45b98a0ea09440ac5) - количество неподтвержденных документов,
+* [DocumentCount](Properties#group___properties_1gaf0473f99633d93f45b98a0ea09440ac5) - количество неподтвержденных документов,
 
-* [Date](Propertis#group___properties_1gac615d3fb1b2a7b1b4c27516bcfbe73ff) - дата первого неподтверждённого документа.
+* [Date](Properties#group___properties_1gac615d3fb1b2a7b1b4c27516bcfbe73ff) - дата первого неподтверждённого документа.
 
 #### Returns
 Код ошибки
@@ -114,23 +114,23 @@
 
 Используемые свойства:
 
-* [Password](Propertis#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль системного администратора,
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль системного администратора,
 
-* [INN](Propertis#group___properties_1ga6b484429951e9fc28bd16b9cd87776ab) - ИНН,
+* [INN](Properties#group___properties_1ga6b484429951e9fc28bd16b9cd87776ab) - ИНН,
 
-* [KKTRegistrationNumber](Propertis#group___properties_1ga222bf2fe1ebe04dd720ef0d67671d285) - регистрационный номер ККТ,
+* [KKTRegistrationNumber](Properties#group___properties_1ga222bf2fe1ebe04dd720ef0d67671d285) - регистрационный номер ККТ,
 
-* [TaxType](Propertis#group___properties_1ga9d77bd41c785a8738cb015c4824b342f) - код системы налогообложения,
+* [TaxType](Properties#group___properties_1ga9d77bd41c785a8738cb015c4824b342f) - код системы налогообложения,
 
-* [WorkMode](Propertis#group___properties_1ga74ca576dec504e454333aacb1bd40f1f) - режим работы.
+* [WorkMode](Properties#group___properties_1ga74ca576dec504e454333aacb1bd40f1f) - режим работы.
 
 Модифицируемые свойства:
 
-* [DocumentNumber](Propertis#group___properties_1gaccf93f1f9c3126d523ebfbb9a198ff59) - номер ФД,
+* [DocumentNumber](Properties#group___properties_1gaccf93f1f9c3126d523ebfbb9a198ff59) - номер ФД,
 
-* [FiscalSign](Propertis#group___properties_1ga13904644ef4bed7bb13650de7e453896) - фискальный признак,
+* [FiscalSign](Properties#group___properties_1ga13904644ef4bed7bb13650de7e453896) - фискальный признак,
 
-* [FiscalSignAsString](Propertis#group___properties_1ga26eabd86b4ca8d1d04fb94731d661803) - фискальный признак документа в виде строки.
+* [FiscalSignAsString](Properties#group___properties_1ga26eabd86b4ca8d1d04fb94731d661803) - фискальный признак документа в виде строки.
 
 #### Returns
 Код ошибки
@@ -145,25 +145,25 @@
 
 Используемые свойства:
 
-* [Password](Propertis#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль системного администратора,
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль системного администратора,
 
-* [INN](Propertis#group___properties_1ga6b484429951e9fc28bd16b9cd87776ab) - ИНН,
+* [INN](Properties#group___properties_1ga6b484429951e9fc28bd16b9cd87776ab) - ИНН,
 
-* [KKTRegistrationNumber](Propertis#group___properties_1ga222bf2fe1ebe04dd720ef0d67671d285) - регистрационный номер ККТ,
+* [KKTRegistrationNumber](Properties#group___properties_1ga222bf2fe1ebe04dd720ef0d67671d285) - регистрационный номер ККТ,
 
-* [TaxType](Propertis#group___properties_1ga9d77bd41c785a8738cb015c4824b342f) - код системы налогообложения,
+* [TaxType](Properties#group___properties_1ga9d77bd41c785a8738cb015c4824b342f) - код системы налогообложения,
 
-* [WorkMode](Propertis#group___properties_1ga74ca576dec504e454333aacb1bd40f1f) - режим работы,
+* [WorkMode](Properties#group___properties_1ga74ca576dec504e454333aacb1bd40f1f) - режим работы,
 
-* [RegistrationReasonCode](Propertis#group___properties_1ga01f90fa001f9c26aaa176822b79e13a1) - код причины перерегистрации.
+* [RegistrationReasonCode](Properties#group___properties_1ga01f90fa001f9c26aaa176822b79e13a1) - код причины перерегистрации.
 
 Модифицируемые свойства:
 
-* [DocumentNumber](Propertis#group___properties_1gaccf93f1f9c3126d523ebfbb9a198ff59) - номер ФД,
+* [DocumentNumber](Properties#group___properties_1gaccf93f1f9c3126d523ebfbb9a198ff59) - номер ФД,
 
-* [FiscalSign](Propertis#group___properties_1ga13904644ef4bed7bb13650de7e453896) - фискальный признак,
+* [FiscalSign](Properties#group___properties_1ga13904644ef4bed7bb13650de7e453896) - фискальный признак,
 
-* [FiscalSignAsString](Propertis#group___properties_1ga26eabd86b4ca8d1d04fb94731d661803) - фискальный признак документа в виде строки.
+* [FiscalSignAsString](Properties#group___properties_1ga26eabd86b4ca8d1d04fb94731d661803) - фискальный признак документа в виде строки.
 
 #### Returns
 Код ошибки
@@ -182,11 +182,11 @@
 
 Используемые свойства:
 
-* [Password](Propertis#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
 
 Модифицируемые свойства:
 
-* [OperatorNumber](Propertis#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован.
+* [OperatorNumber](Properties#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован.
 
 #### Returns
 Код ошибки
@@ -201,7 +201,7 @@
 
 Используемые свойства:
 
-* [Password](Propertis#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
 
 #### Returns
 Код ошибки
@@ -214,11 +214,11 @@
 
 Используемые свойства:
 
-* [Password](Propertis#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора,
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора,
 
 Модифицируемые свойства:
 
-* [OperatorNumber](Propertis#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован,
+* [OperatorNumber](Properties#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован,
 
 #### Returns
 Код ошибки
@@ -229,11 +229,11 @@
 
 Используемые свойства:
 
-* [Password](Propertis#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
 
 Модифицируемые свойства:
 
-* [OperatorNumber](Propertis#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован.
+* [OperatorNumber](Properties#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован.
 
 #### Returns
 Код ошибки
@@ -248,11 +248,11 @@
 
 Используемые свойства:
 
-* [Password](Propertis#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
 
 Модифицируемые свойства:
 
-* [OperatorNumber](Propertis#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован.
+* [OperatorNumber](Properties#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован.
 
 #### Returns
 Код ошибки
@@ -269,11 +269,11 @@
 
 Используемые свойства:
 
-* [Password](Propertis#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
 
 Модифицируемые свойства:
 
-* [OperatorNumber](Propertis#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован.
+* [OperatorNumber](Properties#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован.
 
 #### Returns
 Код ошибки
@@ -288,11 +288,11 @@
 
 Используемые свойства:
 
-* [Password](Propertis#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
 
 Модифицируемые свойства:
 
-* [OperatorNumber](Propertis#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован.
+* [OperatorNumber](Properties#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован.
 
 #### Returns
 Код ошибки
@@ -307,11 +307,11 @@
 
 Используемые свойства:
 
-* [Password](Propertis#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
 
 Модифицируемые свойства:
 
-* [OperatorNumber](Propertis#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован.
+* [OperatorNumber](Properties#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован.
 
 #### Returns
 Код ошибки
