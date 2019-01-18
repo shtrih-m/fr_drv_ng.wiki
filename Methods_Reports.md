@@ -191,7 +191,7 @@
 
 Метод закрывает смену и печатает сменный отчет с гашением.
 
-Предварительно можно вызвать [FNBeginCloseSession](#group___information_1ga1106b3effbb84252ce1886ef2ee96db1) и передать дополнительные TLV-Теги при помощи метода [FNSendTLV](Methods_Receipt#group___receipt_1gaf50ce7dab01716c3e031b4f97e2f3371).
+Предварительно можно вызвать [FNBeginCloseSession](#group___reports_1ga1106b3effbb84252ce1886ef2ee96db1) и передать дополнительные TLV-Теги при помощи метода [FNSendTLV](Methods_Receipt#group___receipt_1gaf50ce7dab01716c3e031b4f97e2f3371).
 
 Работает в режимах 2 и 3. Переводит ККМ в режим 4.
 
@@ -208,7 +208,7 @@
 #### Returns
 Код ошибки
 
-**See also**: [FNBeginCloseSession](#group___information_1ga1106b3effbb84252ce1886ef2ee96db1), [FNSendTLV](Methods_Receipt#group___receipt_1gaf50ce7dab01716c3e031b4f97e2f3371)
+**See also**: [FNBeginCloseSession](#group___reports_1ga1106b3effbb84252ce1886ef2ee96db1), [FNSendTLV](Methods_Receipt#group___receipt_1gaf50ce7dab01716c3e031b4f97e2f3371)
 
 #### `public int `[`OpenSession`](#group___reports_1ga5131b3e335c894a1cfbc6e43e25467b4)`()` <a name="group___reports_1ga5131b3e335c894a1cfbc6e43e25467b4"></a>
 
