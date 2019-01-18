@@ -28,7 +28,7 @@
 
 Начать формирование отчета о состоянии расчетов.
 
-После вызова данного метода возможна отправка дополнительных TLV-Тегов (согласно документу ФНС «Форматы фискальных документов») при помощи метода [FNSendTLV](Receipt#group___receipt_1gaf50ce7dab01716c3e031b4f97e2f3371). Далее для проведения отчета необходимо вызвать метод [FNBuildCalculationStateReport](#group___reports_1gaa3146b4324fe3ec4a86631838896e234)
+После вызова данного метода возможна отправка дополнительных TLV-Тегов (согласно документу ФНС «Форматы фискальных документов») при помощи метода [FNSendTLV](Methods_Receipt#group___receipt_1gaf50ce7dab01716c3e031b4f97e2f3371). Далее для проведения отчета необходимо вызвать метод [FNBuildCalculationStateReport](#group___reports_1gaa3146b4324fe3ec4a86631838896e234)
 
 Работает только с онлайн-кассами.
 
@@ -45,7 +45,7 @@
 
 Начать открытие смены.
 
-После вызова данного метода возможна отправка дополнительных TLV-Тегов (согласно документу ФНС «Форматы фискальных документов») при помощи метода [FNSendTLV](Receipt#group___receipt_1gaf50ce7dab01716c3e031b4f97e2f3371). Далее необходимо вызвать метод [FNOpenSession](#group___information_1ga1ace1270f87bd2364e6727901daea519).
+После вызова данного метода возможна отправка дополнительных TLV-Тегов (согласно документу ФНС «Форматы фискальных документов») при помощи метода [FNSendTLV](Methods_Receipt#group___receipt_1gaf50ce7dab01716c3e031b4f97e2f3371). Далее необходимо вызвать метод [FNOpenSession](#group___information_1ga1ace1270f87bd2364e6727901daea519).
 
 Работает только с онлайн-кассами.
 
@@ -56,13 +56,13 @@
 #### Returns
 Код ошибки
 
-**See also**: [FNBeginOpenSession](#group___reports_1gacde488123f6650b7ea651bb938fcad08), [FNSendTLV](Receipt#group___receipt_1gaf50ce7dab01716c3e031b4f97e2f3371)
+**See also**: [FNBeginOpenSession](#group___reports_1gacde488123f6650b7ea651bb938fcad08), [FNSendTLV](Methods_Receipt#group___receipt_1gaf50ce7dab01716c3e031b4f97e2f3371)
 
 #### `public int `[`FNBeginRegistrationReport`](#group___reports_1gaf0dcdcbccb949e6435e77c4684d9e4b4)`()` <a name="group___reports_1gaf0dcdcbccb949e6435e77c4684d9e4b4"></a>
 
 Начать формирование отчета о регистрации ККТ.
 
-После вызова данного метода возможна отправка дополнительных TLV-Тегов (согласно документу ФНС «Форматы фискальных документов») при помощи метода [FNSendTLV](Receipt#group___receipt_1gaf50ce7dab01716c3e031b4f97e2f3371). Далее для проведения отчета необходимо вызвать метод [FNBuildRegistrationReport](#group___reports_1ga4c9c962a4a14b89e7e7fd88ab1ec0ba2).
+После вызова данного метода возможна отправка дополнительных TLV-Тегов (согласно документу ФНС «Форматы фискальных документов») при помощи метода [FNSendTLV](Methods_Receipt#group___receipt_1gaf50ce7dab01716c3e031b4f97e2f3371). Далее для проведения отчета необходимо вызвать метод [FNBuildRegistrationReport](#group___reports_1ga4c9c962a4a14b89e7e7fd88ab1ec0ba2).
 
 Работает только с онлайн-кассами.
 
@@ -174,7 +174,7 @@
 
 Метод закрывает смену и печатает сменный отчет с гашением.
 
-Предварительно можно вызвать [FNBeginCloseSession](#group___information_1ga1106b3effbb84252ce1886ef2ee96db1) и передать дополнительные TLV-Теги при помощи метода [FNSendTLV](Receipt#group___receipt_1gaf50ce7dab01716c3e031b4f97e2f3371).
+Предварительно можно вызвать [FNBeginCloseSession](#group___information_1ga1106b3effbb84252ce1886ef2ee96db1) и передать дополнительные TLV-Теги при помощи метода [FNSendTLV](Methods_Receipt#group___receipt_1gaf50ce7dab01716c3e031b4f97e2f3371).
 
 Работает в режимах 2 и 3. Переводит ККМ в режим 4.
 
@@ -191,7 +191,7 @@
 #### Returns
 Код ошибки
 
-**See also**: [FNBeginCloseSession](#group___information_1ga1106b3effbb84252ce1886ef2ee96db1), [FNSendTLV](Receipt#group___receipt_1gaf50ce7dab01716c3e031b4f97e2f3371)
+**See also**: [FNBeginCloseSession](#group___information_1ga1106b3effbb84252ce1886ef2ee96db1), [FNSendTLV](Methods_Receipt#group___receipt_1gaf50ce7dab01716c3e031b4f97e2f3371)
 
 #### `public int `[`OpenSession`](#group___reports_1ga5131b3e335c894a1cfbc6e43e25467b4)`()` <a name="group___reports_1ga5131b3e335c894a1cfbc6e43e25467b4"></a>
 
