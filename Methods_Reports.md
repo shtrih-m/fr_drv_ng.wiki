@@ -6,6 +6,7 @@
 `public int `[`FNBeginOpenSession`](#group___reports_1gacde488123f6650b7ea651bb938fcad08)`()`            | Начать открытие смены.
 `public int `[`FNBeginCloseSession`](#group___reports_1ga1106b3effbb84252ce1886ef2ee96db1)`()`            | Начать закрытие смены.
 `public int `[`FNCloseSession`](#group___reports_1gaf138744ecd03bb056156194f2acaf9c5)`()`            | Закрыть смену.
+`public int `[`FNOpenSession`](#group___reports_1ga1ace1270f87bd2364e6727901daea519)`()`            | Открыть смену ФН.
 `public int `[`OpenSession`](#group___reports_1ga5131b3e335c894a1cfbc6e43e25467b4)`()`            | Открыть смену.
 `public int `[`PrintCashierReport`](#group___reports_1ga83e2d07d835321b52d293518de414488)`()`            | Снять отчет по кассирам.
 `public int `[`PrintDepartmentReport`](#group___reports_1ga8115ee07f37048ef17338a9167282c93)`()`            | Напечатать отчет по отделам.
@@ -62,7 +63,7 @@
 
 Начать открытие смены.
 
-После вызова данного метода возможна отправка дополнительных TLV-Тегов (согласно документу ФНС «Форматы фискальных документов») при помощи метода [FNSendTLV](Methods_Receipt#group___receipt_1gaf50ce7dab01716c3e031b4f97e2f3371). Далее необходимо вызвать метод [FNOpenSession](#group___information_1ga1ace1270f87bd2364e6727901daea519).
+После вызова данного метода возможна отправка дополнительных TLV-Тегов (согласно документу ФНС «Форматы фискальных документов») при помощи метода [FNSendTLV](Methods_Receipt#group___receipt_1gaf50ce7dab01716c3e031b4f97e2f3371). Далее необходимо вызвать метод [FNOpenSession](#group___reports_1ga1ace1270f87bd2364e6727901daea519).
 
 Работает только с онлайн-кассами.
 
@@ -210,6 +211,25 @@
 
 **See also**: [FNBeginCloseSession](#group___reports_1ga1106b3effbb84252ce1886ef2ee96db1), [FNSendTLV](Methods_Receipt#group___receipt_1gaf50ce7dab01716c3e031b4f97e2f3371)
 
+#### `public int `[`FNOpenSession`](#group___reports_1ga1ace1270f87bd2364e6727901daea519)`()` <a name="group___reports_1ga1ace1270f87bd2364e6727901daea519"></a>
+
+Открыть смену ФН.
+
+Если при открытии смены необходимо передать дополнительные теги, то можно предварительно вызвать [FNBeginOpenSession](#group___reports_1gacde488123f6650b7ea651bb938fcad08), передать теги с помощью [FNSendTLV](#group___receipt_1gaf50ce7dab01716c3e031b4f97e2f3371) и в заключение вызвать [FNOpenSession](#group___reports_1ga1ace1270f87bd2364e6727901daea519).
+
+Работает в режиме 4. Переводит ККМ в режим 2.
+
+Работает только с онлайн-кассами.
+
+Используемые свойства:
+
+* [Password](Properties#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
+
+#### Returns
+Код ошибки
+
+**See also**: [FNBeginOpenSession](#group___reports_1gacde488123f6650b7ea651bb938fcad08), [FNSendTLV](#group___receipt_1gaf50ce7dab01716c3e031b4f97e2f3371)
+
 #### `public int `[`OpenSession`](#group___reports_1ga5131b3e335c894a1cfbc6e43e25467b4)`()` <a name="group___reports_1ga5131b3e335c894a1cfbc6e43e25467b4"></a>
 
 Открыть смену.
@@ -223,7 +243,7 @@
 #### Returns
 Код ошибки
 
-> Deprecated: Для онлайн-касс лучше использовать метод [FNOpenSession](#group___information_1ga1ace1270f87bd2364e6727901daea519).
+> Deprecated: Для онлайн-касс лучше использовать метод [FNOpenSession](#group___reports_1ga1ace1270f87bd2364e6727901daea519).
 
 #### `public int `[`PrintCashierReport`](#group___reports_1ga83e2d07d835321b52d293518de414488)`()` <a name="group___reports_1ga83e2d07d835321b52d293518de414488"></a>
 
