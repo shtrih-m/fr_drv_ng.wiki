@@ -1,7 +1,6 @@
 ## Методы, служащие для получения и изменения различной информации из ФР
 
-
- Members                        | Descriptions                                
+ Members&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Descriptions                      
 --------------------------------|---------------------------------------------
 `public int `[`FNBeginCloseFiscalMode`](#group___information_1ga1a88292e807bc154aeeac23ec1cf718b)`()`            | Начать закрытие фискального режима.
 `public int `[`FNCloseFiscalMode`](#group___information_1gadfa7f174b091ae36eaa03c3262b977b5)`()`            | Закрыть фискальный режим ФН.
