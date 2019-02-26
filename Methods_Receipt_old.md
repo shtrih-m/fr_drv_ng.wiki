@@ -54,7 +54,7 @@
 #### Returns
 Код ошибки
 
-> Deprecated: Для онлайн-касс лучше использовать метод [FNOperation](Receipt#group___receipt_1ga213cfe07a2309cb0bfc00ca58f984ab4).
+> Deprecated: Для онлайн-касс лучше использовать метод [FNOperation](Methods_receipt#group___receipt_1ga213cfe07a2309cb0bfc00ca58f984ab4).
 
 #### `public int `[`Charge`](#group___receipt__old_1ga1f9b0598060c53a6cb2c0d413d389548)`()` <a name="group___receipt__old_1ga1f9b0598060c53a6cb2c0d413d389548"></a>
 
@@ -128,7 +128,7 @@
 #### Returns
 Код ошибки
 
-> Deprecated: Для онлайн-касс лучше использовать метод [FNCloseCheckEx](#group___receipt_1ga8f0dab763204209edd8f164f9ef5493b).
+> Deprecated: Для онлайн-касс лучше использовать метод [FNCloseCheckEx](Methods_receipt#group___receipt_1ga8f0dab763204209edd8f164f9ef5493b).
 
 #### `public int `[`CloseCheckEx`](#group___receipt__old_1ga6f4ca677f977482f36bafbd1288891f6)`()` <a name="group___receipt__old_1ga6f4ca677f977482f36bafbd1288891f6"></a>
 
@@ -195,7 +195,7 @@
 #### Returns
 Код ошибки
 
-> Deprecated: Для онлайн-касс лучше использовать метод [FNCloseCheckEx](Receipt#group___receipt_1ga8f0dab763204209edd8f164f9ef5493b).
+> Deprecated: Для онлайн-касс лучше использовать метод [FNCloseCheckEx](Methods_receipt#group___receipt_1ga8f0dab763204209edd8f164f9ef5493b).
 
 #### `public int `[`Discount`](#group___receipt__old_1ga2b3b351f6d672365a82f2426a8a26d27)`()` <a name="group___receipt__old_1ga2b3b351f6d672365a82f2426a8a26d27"></a>
 
@@ -284,7 +284,7 @@
 #### Returns
 Код ошибки
 
-> Deprecated: Для онлайн-касс лучше использовать метод [FNOperation](Receipt#group___receipt_1ga213cfe07a2309cb0bfc00ca58f984ab4).
+> Deprecated: Для онлайн-касс лучше использовать метод [FNOperation](Methods_receipt#group___receipt_1ga213cfe07a2309cb0bfc00ca58f984ab4).
 
 #### `public int `[`ReturnSale`](#group___receipt__old_1ga45e2bebe8f9b98a46ce2e00654eb9419)`()` <a name="group___receipt__old_1ga45e2bebe8f9b98a46ce2e00654eb9419"></a>
 
@@ -323,7 +323,7 @@
 #### Returns
 Код ошибки
 
-> Deprecated: Для онлайн-касс лучше использовать метод [FNOperation](Receipt#group___receipt_1ga213cfe07a2309cb0bfc00ca58f984ab4).
+> Deprecated: Для онлайн-касс лучше использовать метод [FNOperation](Methods_receipt#group___receipt_1ga213cfe07a2309cb0bfc00ca58f984ab4).
 
 #### `public int `[`Sale`](#group___receipt__old_1ga224d999af97b43dbdb7073998c385d2f)`()` <a name="group___receipt__old_1ga224d999af97b43dbdb7073998c385d2f"></a>
 
@@ -362,7 +362,7 @@
 #### Returns
 Код ошибки
 
-> Deprecated: Для онлайн-касс лучше использовать метод [FNOperation](Receipt#group___receipt_1ga213cfe07a2309cb0bfc00ca58f984ab4).
+> Deprecated: Для онлайн-касс лучше использовать метод [FNOperation](Methods_receipt#group___receipt_1ga213cfe07a2309cb0bfc00ca58f984ab4).
 
 #### `public int `[`Storno`](#group___receipt__old_1ga9a93b6de070866fbe1ad5bdae13341bc)`()` <a name="group___receipt__old_1ga9a93b6de070866fbe1ad5bdae13341bc"></a>
 
