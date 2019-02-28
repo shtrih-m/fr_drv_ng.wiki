@@ -14,6 +14,7 @@
 `public int `[`PrintReportWithoutCleaning`](#group___reports_1gaa306f96fa4aa2de814c0aac58e30a951)`()`            | Снять отчёт без гашения.
 `public int `[`PrintZReportFromBuffer`](#group___reports_1ga2b37b6ccff29588715bd97c1d11f034f)`()`            | Распечатать отчет из буфера.
 `public int `[`PrintZReportInBuffer`](#group___reports_1gaec8d55822c6fd7f2d1e358660da21d5e)`()`            | Суточный отчет с гашением в буфер.
+`public int `[`PrintTaxReport`](#group___reports_1ga6d17d69da06ad188a9a9b66bac42c32d)`()`            | Напечатать отчет по налогам
 
 ### Отчеты ФН
  Members                        | Descriptions                                
@@ -315,9 +316,24 @@
 #### Returns
 Код ошибки
 
+#### `public int `[`PrintTaxReport`](#group___reports_1ga6d17d69da06ad188a9a9b66bac42c32d)`()` {#group___reports_1ga6d17d69da06ad188a9a9b66bac42c32d}
+
+Напечатать отчет по налогам
+
+Используемые свойства:
+
+* [Password](#group___properties_1ga9f54fb61915a823ad4c60a3a5698baa1) - пароль оператора.
+
+Модифицируемые свойства:
+
+* [OperatorNumber](#group___properties_1ga3a66e87b5b90efab035ce356125493bb) - порядковый номер оператора, чей пароль был использован.
+
+#### Returns
+Код ошибки
+
 #### `public int `[`PrintZReportFromBuffer`](#group___reports_1ga2b37b6ccff29588715bd97c1d11f034f)`()` <a name="group___reports_1ga2b37b6ccff29588715bd97c1d11f034f"></a>
 
-Распечатать отчет из буфера.
+Распечатать отчёт с гашением из буфера.
 
 Метод печатает предварительно сохраненный в буфер методом [PrintZReportInBuffer](#group___reports_1gaec8d55822c6fd7f2d1e358660da21d5e) отчет с гашением. Если в буфере нет сохраненного отчета, выдается ошибка(209) "Нет данных в буфере".
 
@@ -336,11 +352,12 @@
 
 #### `public int `[`PrintZReportInBuffer`](#group___reports_1gaec8d55822c6fd7f2d1e358660da21d5e)`()` <a name="group___reports_1gaec8d55822c6fd7f2d1e358660da21d5e"></a>
 
-Суточный отчет с гашением в буфер.
+Снять отчёт с гашением в буфер.
 
-Метод сохраняет суточный отчет с гашением в буфер. Если внутренний буфер ККТ заполнен, выдается ошибка 75 (4Bh), “Буфер чека переполнен”
+Метод выполняет отчет с гашением и сохраняет его в буфер. Если внутренний буфер ККТ заполнен, выдается ошибка 75 (4Bh), “Буфер чека переполнен” Распечатать отчет из буфера можно методом 
+**See also**: [PrintZReportFromBuffer](#group___reports_1ga2b37b6ccff29588715bd97c1d11f034f)
 
-Работает в режимах 2 и 3. Переводит ККМ в режим 4. Для печати сохраненного отчета используется метод [PrintZReportFromBuffer](#group___reports_1ga2b37b6ccff29588715bd97c1d11f034f)
+Работает в режимах 2 и 3. Переводит ККМ в режим 4.
 
 Используемые свойства:
 

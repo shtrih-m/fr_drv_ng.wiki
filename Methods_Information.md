@@ -315,7 +315,7 @@
 
 Работает только с онлайн-кассами.
 
-Необнуляемые суммы обновляются после снятия отчета с гашением([PrintReportWithCleaning](Reports#group___reports_1gaff1205a0c87d915ef16fc71eb517e8cb))
+Необнуляемые суммы обновляются после снятия отчета с гашением([PrintReportWithCleaning](Methods_reports#group___reports_1gaff1205a0c87d915ef16fc71eb517e8cb))
 
 Модифицируемые свойства:
 

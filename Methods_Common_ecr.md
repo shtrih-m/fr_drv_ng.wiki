@@ -44,10 +44,11 @@
 `public int `[`ReadLastErrorDescription`](#group___common__ecr_1ga6c8d98f2e798352e2c3530d368579902)`()`            | Получить описание последней ошибки
 
 ### Другие методы
- Members                        | Descriptions                                
+ Members&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Descriptions                                
 --------------------------------|---------------------------------------------
 `public int `[`Beep`](#group___common__ecr_1ga209f29394221e34ca507e69e697c2902)`()`            | Гудок.
 `public int `[`ExchangeBytes`](#group___common__ecr_1ga3cc822739a36fc4ea2027dc435c44dcb)`()`            | Метод посылает последовательность байтов от хоста в ККТ и получает ответ.
+`public int `[`OFDExchange`](#group___common__ecr_1ga748255929ae029c07e360d124d528197)`()`            | Выполнить единичный обмен с ОФД средствами драйвера(EoD)
 `public int `[`RebootKKT`](#group___common__ecr_1ga0b2475ae9bed3cc67336b401a50aeb67)`()`            | Перезагрузить ККТ.
 `public int `[`ResetECR`](#group___common__ecr_1ga6a03d7425c1b38a76f6f4e8626e779d9)`()`            | Сброс ККМ
 `public int `[`WaitForPrinting`](#group___common__ecr_1ga932a7701315c342a59dd7c065a3a9dbc)`()`            | Ожидать завершения печати.
@@ -442,6 +443,23 @@
 #### Returns
 Код ошибки
 
+#### `public int `[`OFDExchange`](#group___common__ecr_1ga748255929ae029c07e360d124d528197)`()` <a name="group___common__ecr_1ga748255929ae029c07e360d124d528197"></a>
+
+Выполнить единичный обмен с ОФД средствами драйвера(EoD)
+
+Работает только с онлайн-кассами.
+
+Работает во всех режимах. Не меняет режима ККМ.
+
+Используемые свойства:
+
+* #OFDServer - сервер ОФД
+
+* #OFDPort - порт сервера ОФД
+
+#### Returns
+Код ошибки
+
 #### `public int `[`OpenDrawer`](#group___common__ecr_1ga6154abb8ebc47e8ff5d0c0e29d81c7ef)`()` <a name="group___common__ecr_1ga6154abb8ebc47e8ff5d0c0e29d81c7ef"></a>
 
 Открыть денежный ящик.
@@ -555,13 +573,24 @@
 
 #### `public int `[`ResetECR`](#group___common__ecr_1ga6a03d7425c1b38a76f6f4e8626e779d9)`()` <a name="group___common__ecr_1ga6a03d7425c1b38a76f6f4e8626e779d9"></a>
 
-Сброс ККМ
+Сброс ККМ.
 
-Метод выполняет следующую последовательность действий* Выполняет команду ожидания печати ([WaitForPrinting](#group___common__ecr_1ga932a7701315c342a59dd7c065a3a9dbc) ).
+Метод выполняет следующую последовательность действий
 
-* Запрашивает состояние ККТ и анализирует режим ККТ: Далее приведены значения режимов и действия программы: 1 (Выдача данных): Прерывает выдачу данных ([InterruptDataStream](#group___old_1ga389b74d603745cfd985c2d97223564e6)). 6 (Ожидание подтверждения вводе даты): Подтверждает дату ([ConfirmDate](#group___programming_1ga8bd2df0f81dea3ff16235b171bd3f31d)). 8 (Открытый документ): Отменяет чек ([CancelCheck](#group___receipt_1gaae87ee5687c54e26fde7a2ba1dc8525f)) 10 (Тестовый прогон): Прерывает тестовый прогон ([InterruptTest](#group___common__ecr_1ga7a21d8b0d62d76f3c01c944ff889d8ce)). 11, 12, 14: Ничего не делает. Другие значения режима ККТ: Выход из метода
+* Выполняет команду ожидания печати ([WaitForPrinting](#group___common__ecr_1ga932a7701315c342a59dd7c065a3a9dbc)).
 
-* В случае вознкновения ошибки возвращает значение -35. Устанавливает значения свойств: ResultCode = -35, ResultCodeDescription = «Не удалось сбросить ККМ».
+* Запрашивает состояние ККТ и анализирует режим ККТ. Далее приведены значения режимов и действия программы:
+
+Режим  |Действие  |Название команды
+--------- | --------- | ---------
+1 (Выдача данных)  |Прерывает выдачу данных  |[InterruptDataStream](Methods_old#group___old_1ga389b74d603745cfd985c2d97223564e6)
+6 (Ожидание подтверждения вводе даты)  |Подтверждает дату  |[ConfirmDate](Methods_programming#group___programming_1ga8bd2df0f81dea3ff16235b171bd3f31d)
+8 (Открытый документ)  |Отменяет чек  |[CancelCheck](Methods_Receipt#group___receipt_1gaae87ee5687c54e26fde7a2ba1dc8525f)
+10 (Тестовый прогон)  |Прерывает тестовый прогон  |[InterruptTest](#group___common__ecr_1ga7a21d8b0d62d76f3c01c944ff889d8ce)
+11, 12, 14  |Ничего не делает  |.
+Другие значения режима ККТ  |Выход из метода  |.
+
+* В случае возникновения ошибки возвращает значение -35. Устанавливает значения свойств: [ResultCode](Properties#group___properties_1gaa80cbc9da382cd9be76d05f400556cf5) = -35, [ResultCodeDescription](Properties#group___properties_1ga21bb38376b6409821ac21acdc1e7a311) = «Не удалось сбросить ККМ».
 
 * Если цикл повторился менее или равно 10 раз, возвращается к пункту 1)
 
