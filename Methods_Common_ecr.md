@@ -453,9 +453,11 @@
 
 Используемые свойства:
 
-* #OFDServer - сервер ОФД
+* [OFDServer](Properties#group___properties_1ga165a1630151648125e00824c63c0dee5) - сервер ОФД
 
-* #OFDPort - порт сервера ОФД
+* [OFDPort](Properties#group___properties_1ga98a0ffdc090ba0ab280b91fe617e8fb8) - порт сервера ОФД
+
+* [Timeout](Properties#group___properties_1gaff72342cdd17b70e3492fea137e098a2) - таймаут обмена с ОФД в миллисекундах
 
 #### Returns
 Код ошибки
@@ -547,7 +549,7 @@
 
 #### `public int `[`ReadModelParamValue`](#group___common__ecr_1ga3c9fe3b111bb75f4122c6e3bef1fafda)`()` <a name="group___common__ecr_1ga3c9fe3b111bb75f4122c6e3bef1fafda"></a>
 
-Прочитать параметр модели
+Прочитать параметр модели.
 
 Метод записывает значение параметра [ModelParamNumber](Properties#group___properties_1ga124f79ea58fdb420bc4a1437f9b9efbe) модели ККТ в свойство [ModelParamValue](Properties#group___properties_1ga6f731a277019bd7407d1a3d64946f2b1).
 
@@ -585,10 +587,10 @@
 --------- | --------- | ---------
 1 (Выдача данных)  |Прерывает выдачу данных  |[InterruptDataStream](Methods_old#group___old_1ga389b74d603745cfd985c2d97223564e6)
 6 (Ожидание подтверждения вводе даты)  |Подтверждает дату  |[ConfirmDate](Methods_programming#group___programming_1ga8bd2df0f81dea3ff16235b171bd3f31d)
-8 (Открытый документ)  |Отменяет чек  |[CancelCheck](Methods_Receipt#group___receipt_1gaae87ee5687c54e26fde7a2ba1dc8525f)
+8 (Открытый документ)  |Отменяет чек  |[CancelCheck](Methods_receipt#group___receipt_1gaae87ee5687c54e26fde7a2ba1dc8525f)
 10 (Тестовый прогон)  |Прерывает тестовый прогон  |[InterruptTest](#group___common__ecr_1ga7a21d8b0d62d76f3c01c944ff889d8ce)
-11, 12, 14  |Ничего не делает  |.
-Другие значения режима ККТ  |Выход из метода  |.
+11, 12, 14  |Ничего не делает  |
+Другие значения режима ККТ  |Выход из метода  |
 
 * В случае возникновения ошибки возвращает значение -35. Устанавливает значения свойств: [ResultCode](Properties#group___properties_1gaa80cbc9da382cd9be76d05f400556cf5) = -35, [ResultCodeDescription](Properties#group___properties_1ga21bb38376b6409821ac21acdc1e7a311) = «Не удалось сбросить ККМ».
 
