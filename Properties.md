@@ -51,6 +51,7 @@
 `int `[`Department`](#group___properties_1ga25e8f3455a02458e60cbd624000c751b) | Номер отдела (секции)
 `int `[`DeviceCode`](#group___properties_1gad7c51d2b274bf1494a0d60720ac94d10) | Код устройства
 `std::string `[`DeviceCodeDescription`](#group___properties_1gac11c8c2af183bd1fc41730ce208a908a) | Описание устройства
+`int `[`DeviceFunctionNumber`](#group___properties_1ga4463bf93339a1df07a4c3d096071151d) | Номер функции устройства
 `std::string `[`DigitalSign`](#group___properties_1ga8de7cd22e91402260155f7fff1c936bb) | Цифровая подпись лицензии
 `double `[`DiscountOnCheck`](#group___properties_1ga72dd817a0379223b6386aab0a6f31154) | Скидка на чек
 `int `[`DocumentCount`](#group___properties_1gaf0473f99633d93f45b98a0ea09440ac5) | Количество документов
@@ -142,13 +143,16 @@
 `int `[`MessageState`](#group___properties_1ga3199f997c149048e5a26e34b69515de6) | Состояние сообщения
 `int `[`MINValueOfField`](#group___properties_1ga741a2b3527352092cbf617f4061fcf59) | Минимальное значение поля
 `int `[`ModelParamCount`](#group___properties_1ga08bcb3317351607f50aac6bba79abbbd) | Количество параметров модели
-`bool `[`ModelParamNumber`](#group___properties_1ga124f79ea58fdb420bc4a1437f9b9efbe) | Номер параметра модели
-`bool `[`ModelParamValue`](#group___properties_1ga6f731a277019bd7407d1a3d64946f2b1) | Значение параметра модели.
+`int `[`ModelParamNumber`](#group___properties_1gab05637186120f1fb36fa09090ba19304) | Номер параметра модели
+`int `[`ModelParamValue`](#group___properties_1ga3c63f0ffb0fbfd727386cff075c5ac2c) | Значение параметра модели.
 `std::string `[`NameCashReg`](#group___properties_1gaea5e9e703d3bf84f9471879ceb880ef0) | Название денежного регистра
 `std::string `[`NameCashRegEx`](#group___properties_1ga6a65974f3f3bdaf8033e2910168dca09) | Имя расширенного денежного регистра
 `std::string `[`NameOperationReg`](#group___properties_1gaf64f749f1820789668fb70294a9236d2) | Название операционного регистра
 `int `[`NewPasswordTI`](#group___properties_1ga0bde93863a3542c7504c547c8eebd0c5) | Новый пароль НИ
 `uint32_t `[`NewSCPassword`](#group___properties_1gaeaedc9765c92a31541173e1ae5a90927) | Новый пароль ЦТО
+`int `[`OFDPollPeriod`](#group___properties_1ga045cbe670e913ab95c483c7912b42e5c) | Пауза между сессиями обмена с ОФД
+`int `[`OFDPort`](#group___properties_1ga98a0ffdc090ba0ab280b91fe617e8fb8) | Порт ОФД
+`std::string `[`OFDServer`](#group___properties_1ga165a1630151648125e00824c63c0dee5) | Адрес сервера ОФД
 `bool `[`OFDTicketReceived`](#group___properties_1ga9308989079a8e3e92638c64adff668d4) | Получена ли квитанция из ОФД
 `int `[`OpenDocumentNumber`](#group___properties_1ga082b090db914cc21878bc6b4fa5f429a) | Сквозной номер документа
 `int `[`OperationType`](#group___properties_1gac8de020d0736a035e36292c47458858e) | Тип операции
@@ -261,11 +265,14 @@
 `bool `[`UseSlipDocument`](#group___properties_1gaaf34291bc156ce429d52a6d11c4a39d3) | Использовать подкладной документ
 `int `[`ValueOfFieldInteger`](#group___properties_1ga05a9bf198ba74a0e9a073c6b1b98a950) | Значение поля целое
 `std::string `[`ValueOfFieldString`](#group___properties_1ga1fdc714fb8b2e2b9bcbb46693df3f0b7) | Значение поля строка
+`int `[`ValueOfFunctionInteger`](#group___properties_1ga57f9af4b51bc01456abc36c73004ea35) | Значение фунции устройства, в зависимости от свойства
+`std::string `[`ValueOfFunctionString`](#group___properties_1gac511c370e60605a9eb1ae2de9db2b23f) | Значение функции устройства строковое
 `int `[`WaitForPrintingDelay`](#group___properties_1gae78871457f286240fde576cd9be0602a) | Задержка ожидания печати.
 `int `[`WorkMode`](#group___properties_1ga74ca576dec504e454333aacb1bd40f1f) | Режим работы
 `enum `[`Barcode2DType`](#classclassic__interface_1a0288d8d3ab3c5b4a1fc256414a6b6cb8) | The Barcode2DType enum.
 `enum `[`BarcodeLineType`](#classclassic__interface_1a5c1f7e49f3f600dc822a4ce86f452b41) | The BarcodeLineType enum Тип штрих-кода для метода PrintBacodeLine.
 `enum `[`BarcodeTextPosition`](#classclassic__interface_1a564410b88723f47b06580380f8a67b16) | The BarcodeTextPosition enum Положение текста при печати штрих-кода. Используется методами [PrintBarcodeLine](Methods#group___base_methods_1ga5a19e7e0593b11752c67db3ed75acf63).
+`enum `[`DeviceFunctionEnumeration`](#classclassic__interface_1ae7a20684dc499519c5320949a0dd9f1b) | 
 `enum `[`DevicePropertiesEnumeration`](#classclassic__interface_1a766483e95fd887b05fe1b450b817089a) | The DevicePropertiesEnumeration enum целые можно передавать в Set_ModelParamNumber.
 `enum `[`ESwapBytesMode`](#classclassic__interface_1a82c61c6fe2c4c098b6442df76bf93d08) | 
 `enum `[`PrinterMode`](#classclassic__interface_1a527f37e2a8a8e345d1f6ac9e40ef3bf5) | The PrinterMode enum Режим ФР
@@ -830,6 +837,14 @@ EmailПользователя
 
 Методы доступа: [Get_DeviceCodeDescription](Getters_Setters#group___properties_1gaf5d18dfe7f574936c985e9f7b525fc93)
 
+#### int DeviceFunctionNumber<a name="group___properties_1ga4463bf93339a1df07a4c3d096071151d"></a> 
+
+Номер функции устройства
+
+Методы доступа:[Get_DeviceFunctionNumber](Getters_Setters#group___properties_1gade63420300e0c7297d5a86ba25c3a2d3), [Set_DeviceFunctionNumber](Getters_Setters#group___properties_1gac0d13ef256ba86563422bf706a98028b)
+
+Используется методами:[SetDeviceFunction](Methods_programming#group___programming_1gad38c0338a5f5b00ead549886180a122f), [GetDeviceFunction](Methods_programming#group___programming_1gab37e3173f41c4b596e4ea4468749f5bb)
+
 ####  std::string DigitalSign<a name="group___properties_1ga8de7cd22e91402260155f7fff1c936bb"></a> 
 
 Цифровая подпись лицензии
@@ -1008,7 +1023,7 @@ Cтрока с версией драйвера.
 
 Режим ККМ – одно из состояний ККМ, в котором она может находиться. Переход от режима к режиму производится автоматически при вызове того или иного метода
 
-Номер режима  |Назначение режима
+Номер режима  |Описание режима
 --------- | ---------
 0  |Принтер в рабочем режиме
 1  |Выдача данных
@@ -1905,7 +1920,7 @@ TRUE – крышка корпуса не установлена; FALSE – кр
 
 Методы доступа: [Get_ModelParamCount](Getters_Setters#group___properties_1gad6bc31cdccf416e1e7257c23f825fe49)
 
-####  bool ModelParamNumber<a name="group___properties_1ga124f79ea58fdb420bc4a1437f9b9efbe"></a>  
+####  int ModelParamNumber<a name="group___properties_1ga124f79ea58fdb420bc4a1437f9b9efbe"></a>  
 
 Номер параметра модели
 
@@ -1913,7 +1928,7 @@ TRUE – крышка корпуса не установлена; FALSE – кр
 
 Используется методом: [ReadModelParamValue](Methods#group___base_methods_1ga3c9fe3b111bb75f4122c6e3bef1fafda)
 
-####  bool ModelParamValue<a name="group___properties_1ga6f731a277019bd7407d1a3d64946f2b1"></a> 
+####  int ModelParamValue<a name="group___properties_1ga6f731a277019bd7407d1a3d64946f2b1"></a> 
 
 Значение параметра модели.
 
@@ -1968,6 +1983,37 @@ Moдифицируется методом:[ReadModelParamValue](Methods#group___
 Методы доступа: [Get_NewSCPassword](Getters_Setters#group___properties_1ga38a3535c21c657eb45e8d2835bf0e657), [Set_NewSCPassword](Getters_Setters#group___properties_1ga2a23d6d3be8f3ed5588217f56ac869c0)
 
 Используется методами:SetNewSCPassword
+
+####  int OFDPollPeriod<a name="group___properties_1ga045cbe670e913ab95c483c7912b42e5c"></a>   
+
+Пауза между сессиями обмена с ОФД
+
+Время в секундах между попытками связи с ОФД
+
+Методы доступа:[Get_OFDPollPeriod](Getters_Setters#group___properties_1gabb940039891d8b7830f5d23fb794ccee), [Set_OFDPollPeriod](Getters_Setters#group___properties_1gaad7689d1389ff3fb7c7f9e67699549db)
+
+Используется при фоновом обмене с ОФД средствами драйвера 
+**See also**: [AutoEoD](#group___properties_1gae17ff90b0d20fbdac4f125047c20744d)
+
+#### int OFDPort<a name="group___properties_1ga98a0ffdc090ba0ab280b91fe617e8fb8"></a>   
+
+Порт ОФД
+
+TCP порт сервера ОФД
+
+Методы доступа:[Get_OFDPort](Getters_Setters#group___properties_1ga5f32a8a911f6f0a76c86cd6fb80d13df), [Set_OFDPort](Getters_Setters#group___properties_1gafb1d77edcc4eb48f0dfee5fbdc851ed2)
+
+Используется методами:[OFDExchange](Methods_common_ecr#group___common__ecr_1ga748255929ae029c07e360d124d528197)
+
+#### std::string OFDServer<a name="group___properties_1ga165a1630151648125e00824c63c0dee5"></a>  
+
+Адрес сервера ОФД
+
+IP или DNS адрес сервера ОФД
+
+Методы доступа:[Get_OFDServer](Getters_Setters#group___properties_1gad5942bd300baa065346f5fb72fbdc067), [Set_OFDServer](Getters_Setters#group___properties_1gae748b003172b592c7b07bd00e2a268d6)
+
+Используется методами:[OFDExchange](Methods_common_ecr#group___common__ecr_1ga748255929ae029c07e360d124d528197)
 
 ####  bool OFDTicketReceived<a name="group___properties_1ga9308989079a8e3e92638c64adff668d4"></a>  
 
@@ -2321,9 +2367,11 @@ TRUE – чековая лента проходит под оптическим 
 --------- | ---------
 0  |Отчет о регистрации КТТ
 1  |Отчет об изменении параметров регистрации ККТ, в связи с заменой ФН
-2  |Отчет об изменении параметров регистрации ККТ без замены ФНМетоды доступа:[Get_ReportTypeInt](#group___properties_1ga4bb08e043d3027a61d41c33710b2b5d4), [Set_ReportTypeInt](#group___properties_1gabe25b35144dfd37c8a9b1412ef61bb73)
+2  |Отчет об изменении параметров регистрации ККТ без замены ФН
 
-Используется методом: [FNBeginRegistrationReport](Methods#group___base_methods_1gaf0dcdcbccb949e6435e77c4684d9e4b4)
+Методы доступа:[Get_ReportTypeInt](#group___properties_1ga4bb08e043d3027a61d41c33710b2b5d4), [Set_ReportTypeInt](#group___properties_1gabe25b35144dfd37c8a9b1412ef61bb73)
+
+Используется методом:[FNBeginRegistrationReport](Methods#group___base_methods_1gaf0dcdcbccb949e6435e77c4684d9e4b4)
 
 ####  int RequestType<a name="group___properties_1ga4f02124cd8c40b0f3b37bb0b79977941"></a> 
 
@@ -2468,11 +2516,11 @@ TRUE – чековая лента проходит под оптическим 
 
 Не печатать чек
 
-Если установлено в true, то чек на бумажной ленте не печатается и формируется только в электронном виде.
+> Deprecated: для отключения печати стоит использовать метод
+
+**See also**: [SetDeviceFunction](Methods_programming#group___programming_1gad38c0338a5f5b00ead549886180a122f) с [DFE_SkipAllPrinting](#classclassic__interface_1ae7a20684dc499519c5320949a0dd9f1ba1b68af921c63a316074062164fa648b0)
 
 Методы доступа: [Get_SkipPrint](Getters_Setters#group___properties_1gaaeb3321070e2ccd010c005bd3ed77c8f), [Set_SkipPrint](Getters_Setters#group___properties_1ga5382c2f5768dc264f6b02f79d337f827)
-
-Используется методами: [OpenCheck](Methods#group___base_methods_1ga9e42bf3304c2d0851258c305b8a6d817)
 
 ####  int SKNOStatus<a name="group___properties_1ga2ee36a0c5ea7bdc08ec9227bfded5964"></a> 
 
@@ -3306,6 +3354,22 @@ FALSE – не производить операцию над подкладны
 Модифицируется методом: [ReadTable](Methods#group___base_methods_1ga892e4751efdb0742f50ffa2482f60729)
 
 Методы доступа: [Get_ValueOfFieldString](Getters_Setters#group___properties_1gae6c31861a80b31b511ca65c8b2d3cb93), [Set_ValueOfFieldString](Getters_Setters#group___properties_1ga10316f08b6afc7700e137688d2a2ef45)
+
+#### int ValueOfFunctionInteger<a name="group___properties_1ga57f9af4b51bc01456abc36c73004ea35"></a>  
+
+Значение фунции устройства, в зависимости от свойства
+
+Модифицируется методом:[GetDeviceFunction](Methods_programming#group___programming_1gab37e3173f41c4b596e4ea4468749f5bb)
+
+Методы доступа:[Get_ValueOfFunctionInteger](Getters_Setters#group___properties_1ga3b44517a7cdc8f6f8fb3a6bcbeb80447), [Set_ValueOfFunctionInteger](Getters_Setters#group___properties_1ga92651e37c6887be63642b64edd424d66)
+
+#### std::string ValueOfFunctionString<a name="group___properties_1gac511c370e60605a9eb1ae2de9db2b23f"></a>  
+
+Значение функции устройства строковое
+
+Модифицируется методом:[GetDeviceFunction](Methods_programming#group___programming_1gab37e3173f41c4b596e4ea4468749f5bb)
+
+Методы доступа:[Get_ValueOfFunctionString](Getters_Setters#group___properties_1gaee352cf7a079e5c7b45399dd09a459e1), [Set_ValueOfFunctionString](Getters_Setters#group___properties_1ga9bb75432cb1ce9896e56df95280aefb2)
 
 ####  int WaitForPrintingDelay<a name="group___properties_1gae78871457f286240fde576cd9be0602a"></a> 
 
